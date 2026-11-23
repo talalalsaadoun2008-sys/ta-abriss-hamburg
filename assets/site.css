@@ -155,6 +155,15 @@ section{padding-block:var(--s6)}
 .direct{display:grid;gap:var(--s3)}
 .direct div{display:grid;gap:.1rem}
 .direct strong{font-family:var(--f-display);font-size:1.75rem}
+.gmap{margin-top:var(--s4);border:1px solid var(--line);border-radius:12px;background:var(--surface);aspect-ratio:16/11;display:grid;place-content:center;justify-items:center;gap:var(--s3);padding:var(--s4);text-align:center;overflow:hidden}
+.gmap p{margin:0;color:var(--muted);font-size:.95rem;max-width:36ch}
+.gmap p strong{color:var(--ink)}
+.gmap.is-on{display:block;padding:0}
+.band .gmap{background:color-mix(in srgb,var(--band-ink) 6%,transparent);border-color:color-mix(in srgb,var(--band-ink) 22%,transparent)}
+.band .gmap p{color:color-mix(in srgb,var(--band-ink) 75%,transparent)}
+.band .gmap p strong,.band .gmap a{color:var(--band-ink)}
+.band .gmap .btn.alt{color:var(--band-ink);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--band-ink) 40%,transparent)}
+.gmap iframe{display:block;width:100%;height:100%;border:0}
 form{background:var(--surface);color:var(--ink);border-radius:12px;padding:var(--s4);display:grid;gap:var(--s3);min-width:0;box-shadow:var(--shadow)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3)}
 label{display:grid;gap:.3rem;font-weight:600;font-size:.95rem}

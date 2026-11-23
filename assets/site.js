@@ -241,4 +241,17 @@
     box.hidden = false;
     render();
   })();
+  /* Google-Karte erst nach Klick laden: vorher keine Verbindung zu Google (Datenschutz) */
+  (function(){
+    var box = document.getElementById('gmap'); if (!box) return;
+    var b = box.querySelector('button'); if (!b) return;
+    b.addEventListener('click', function(){
+      var f = document.createElement('iframe');
+      f.src = box.getAttribute('data-src');
+      f.title = 'Karte: T&A Abriss, Rückbau & Entrümpelung, Dosestraße 11, 22767 Hamburg';
+      f.setAttribute('allowfullscreen', '');
+      f.referrerPolicy = 'no-referrer-when-downgrade';
+      box.textContent = ''; box.classList.add('is-on'); box.appendChild(f);
+    });
+  })();
 })();
