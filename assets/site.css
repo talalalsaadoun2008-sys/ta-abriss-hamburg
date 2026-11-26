@@ -305,6 +305,8 @@ html.menu-open .fab{opacity:0;visibility:hidden;pointer-events:none}
 .subhero .lead{max-width:38rem;font-size:1.15rem;color:rgba(255,255,255,.9);animation:rise .8s .12s var(--ease-out) both}
 .subhero .ctas{display:flex;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s2);animation:rise .8s .22s var(--ease-out) both}
 .subhero .facts{margin-top:0;animation-delay:.32s}
+.subhero .erfahrung{display:flex;align-items:flex-start;gap:.55rem;max-width:38rem;padding:.6rem .9rem;border-left:3px solid var(--accent);background:rgba(12,16,19,.42);color:var(--on-photo);font-weight:600;font-size:1rem;line-height:1.45;animation:rise .8s .17s var(--ease-out) both}
+.subhero .erfahrung svg{width:18px;height:18px;flex:none;margin-top:.15rem;stroke:var(--accent);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 
 /* Inhalt + mitlaufende Karte */
 .page{display:grid;gap:var(--s5);padding-block:var(--s6);align-items:start}

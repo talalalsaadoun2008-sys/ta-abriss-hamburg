@@ -391,6 +391,12 @@
     {"slug": "ueber-uns", "name": "Über uns"},
     {"slug": "unsere-arbeiten", "name": "Unsere Arbeiten"}
   ],
+  "erfahrung": {
+    "hinweis": "Satz zur Erfahrung im Kopf der Ortsseiten. Grundlage: Talal am 26.11.2026 (fast alle Hamburger Stadtteile, vor allem Entrümpelung, Gartenarbeit, Abriss; Abriss oft in Dörfern rund um Hamburg). Einzelne Seiten können im Inhalt mit \"erfahrung\" abweichen.",
+    "bezirk": "Wir waren schon in fast allen Hamburger Stadtteilen im Einsatz, vor allem für Entrümpelungen, Gartenarbeiten und Abrisse.",
+    "stadtteil": "Wir waren schon in fast allen Hamburger Stadtteilen im Einsatz, vor allem für Entrümpelungen, Gartenarbeiten und Abrisse.",
+    "umland": "Abrisse haben wir schon oft gemacht, gerade in den Dörfern rund um Hamburg."
+  },
   "rechtliches": [
     {"slug": "impressum", "name": "Impressum", "title": "Impressum · T&A Abriss, Rückbau & Entrümpelung"},
     {"slug": "datenschutz", "name": "Datenschutz", "title": "Datenschutz · T&A Abriss, Rückbau & Entrümpelung"}

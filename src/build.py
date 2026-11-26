@@ -76,7 +76,7 @@ INLINE_TAGS = {"strong", "em", "a"}
 A_ATTRS = {"href", "title", "rel"}
 REQUIRED = ("slug", "type", "menu", "title", "description", "label", "h1", "lead", "facts",
             "image", "form_leistung", "form_ort", "sections", "faq")
-KNOWN = set(REQUIRED) | {"stadtteile", "sources", "notes_for_review", "note_stellen", "leistung", "bezirk", "galerie"}
+KNOWN = set(REQUIRED) | {"stadtteile", "sources", "notes_for_review", "note_stellen", "leistung", "bezirk", "galerie", "erfahrung"}
 MAX_WEITERE_ORTE = 8
 
 CHECK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>'
@@ -515,6 +515,8 @@ def validate(c, path, site, errors, warn):
             e("'stadtteile' muss eine Liste mit Texten sein (darf leer sein)")
         elif st and c["type"] == "stadtteil":
             warn(f"{where}: 'stadtteile' wird bei Stadtteil-Seiten nicht angezeigt")
+    if "erfahrung" in c and not is_str(c["erfahrung"]):
+        e("erfahrung: Text erwartet (Satz zur Erfahrung im Seitenkopf)")
     gal = c.get("galerie")  # eigene Arbeitsfotos: [{"bild": Schlüssel aus site.json bilder, "text": Bildunterschrift}]
     if gal is not None:
         if not (isinstance(gal, list) and gal and all(isinstance(g, dict) and g.get("bild") in site.bilder
@@ -1080,8 +1082,9 @@ def dazu_zeile(ctx, le, bezirk=None):
     return f'<p class="dazu"><span>Aus einer Hand dazu:</span> {"&nbsp;· ".join(links)}{kombi}</p>'
 
 
-def subhero(ctx, image, label, h1, lead, facts=None, dazu=""):
+def subhero(ctx, image, label, h1, lead, facts=None, dazu="", erfahrung=""):
     f = ctx.site.firma
+    erf = f'\n    <p class="erfahrung">{CHECK_SVG}{esc(erfahrung)}</p>' if erfahrung else ""
     img = ctx.site.bilder[image]
     facts_div = f'''
     <div class="facts">
@@ -1096,7 +1099,7 @@ def subhero(ctx, image, label, h1, lead, facts=None, dazu=""):
   <div class="wrap">
     <p class="label">{esc(label)}</p>
     <h1>{esc(h1)}</h1>
-    <p class="lead">{esc(lead)}</p>
+    <p class="lead">{esc(lead)}</p>{erf}
     <div class="ctas">
       <a class="btn" href="#anfrage">Kostenlose Besichtigung {ARR}</a>
       <a class="btn line" href="tel:{esc(f["telefon_link"])}">{PHONE_SVG}{esc(f["telefon"])}</a>
@@ -1582,7 +1585,8 @@ def render_content_page(ctx, c):
 
     crumbs = crumbs_html([(n, h) for n, h, _ in trail] + [(entry["name"], None)])
     dazu = dazu_zeile(ctx, entry) if kind == "leistung" else dazu_zeile(ctx, lo_le, lo_bz) if kind == LEISTUNG_ORT else ""
-    hero = subhero(ctx, c["image"], c["label"], c["h1"], c["lead"], c["facts"], dazu)
+    erfahrung = c.get("erfahrung") or (ctx.site.raw.get("erfahrung") or {}).get(kind, "")
+    hero = subhero(ctx, c["image"], c["label"], c["h1"], c["lead"], c["facts"], dazu, erfahrung)
     body = "\n\n".join([
         render_header(ctx, slug, False, "#anfrage"),
         '<main id="start">\n' + crumbs + "\n" + hero + '\n\n<div class="wrap page">\n  <div class="prose">\n    '
