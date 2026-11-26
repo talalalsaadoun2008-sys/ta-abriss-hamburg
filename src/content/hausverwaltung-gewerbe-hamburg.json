@@ -49,6 +49,18 @@
       "a": "Ja. Schicken Sie uns eine Liste mit Adressen, dann stimmen wir die Reihenfolge mit Ihnen ab."
     },
     {
+      "q": "Muss für den Rückbau eine Wand raus?",
+      "a": "Bei nicht tragenden Wänden machen wir das direkt. Bei tragenden Wänden bringen wir einen Statiker mit. Mehr dazu im Ratgeber <a href=\"tragende-wand-entfernen-hamburg.html\">Tragende Wand entfernen</a>."
+    },
+    {
+      "q": "Das Haus hat keine Zufahrt für Container. Geht das trotzdem?",
+      "a": "Ja. Wir zerlegen alles und tragen es selbst heraus. Das kostet einen Aufpreis, der vorher im Festpreis steht."
+    },
+    {
+      "q": "Holen Sie auch nur Schutt oder Sperrmüll ab?",
+      "a": "Ja, auch ohne vorherigen Abriss. Den Festpreis gibt es nach der Besichtigung. Mehr unter <a href=\"schuttabholung-hamburg.html\">Schuttabholung</a>."
+    },
+    {
       "q": "Wie schnell melden Sie sich?",
       "a": "Innerhalb eines Werktags."
     }

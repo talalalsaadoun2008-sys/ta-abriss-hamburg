@@ -78,6 +78,7 @@ REQUIRED = ("slug", "type", "menu", "title", "description", "label", "h1", "lead
             "image", "form_leistung", "form_ort", "sections", "faq")
 KNOWN = set(REQUIRED) | {"stadtteile", "sources", "notes_for_review", "note_stellen", "leistung", "bezirk", "galerie", "erfahrung"}
 MAX_WEITERE_ORTE = 8
+MAX_STADTTEIL_LINKS = 6  # Stadtteil-Seiten: so viele Stadtteile anderer Bezirke unter „Weitere Hamburger Stadtteile“
 
 CHECK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>'
 PHONE_SVG = ('<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5'
@@ -1447,6 +1448,9 @@ def render_content_page(ctx, c):
         secs.append(f'<section>\n      <h2>{esc(entry["name"])} in Ihrem Bezirk</h2>\n      <div class="chips">{chips}</div>\n    </section>')
     elif kind == "leistung" and ctx.pages(s.bezirke):
         secs.append(f'<section>\n      <h2>In diesen Bezirken sind wir im Einsatz</h2>\n      <div class="chips">{chip_links(ctx.pages(s.bezirke))}</div>\n    </section>')
+        # Alle Stadtteil-Seiten verlinken (27.11.2026): Stadtteile hatten nur 4–8 interne Links, Google nahm sie nicht auf.
+        if ctx.pages(s.stadtteile):
+            secs.append(f'<section>\n      <h2>{esc(entry["name"])} in diesen Stadtteilen</h2>\n      <div class="chips">{chip_links(ctx.pages(s.stadtteile))}</div>\n    </section>')
     if kind == "ratgeber" and c.get("sources"):
         items = []
         for src in c["sources"]:
@@ -1555,6 +1559,11 @@ def render_content_page(ctx, c):
             chips += f'<a class="chip-all" href="{esc(bezirk["slug"])}.html">Ganzer Bezirk {esc(bezirk["name"])}</a>'
         if chips:
             after.append(nav_section("Einsatzgebiet", f"Weitere Stadtteile im Bezirk {bezirk['name']}", chips))
+        # Stadtteile anderer Bezirke, gleichmäßig verteilt (jede Seite gleich oft verlinkt), 27.11.2026
+        alle_st = ctx.pages(s.stadtteile)
+        andere = [x for x in _nachbarn(alle_st, entry) if x["bezirk"] != bezirk["slug"]][:MAX_STADTTEIL_LINKS] if entry in alle_st else []
+        if andere:
+            after.append(nav_section("Einsatzgebiet", "Weitere Hamburger Stadtteile", chip_links(andere)))
     if kind == LEISTUNG_ORT:
         # Andere Bezirke derselben Leistung und weitere Leistungen im Bezirk; gibt es dazu (noch) keine Seiten,
         # stehen die Links auf Leistung und Bezirk zusammen in einem Abschnitt „Mehr zu …“.
