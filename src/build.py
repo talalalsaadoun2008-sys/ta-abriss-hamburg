@@ -656,6 +656,7 @@ def render_header(ctx, current, on_home, contact_href):
     {nav}
   </nav>
   <div class="tools">
+    <a class="header-tel" href="tel:{esc(ctx.site.firma["telefon_link"])}" aria-label="Anrufen: {esc(ctx.site.firma["telefon"])}">{PHONE_SVG}<span>{esc(ctx.site.firma["telefon"])}</span></a>
     <a class="btn header-cta" href="{esc(contact_href)}">Anfrage {ARR}</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen">{bars}</button>
     <noscript><a class="burger" href="#menu" aria-label="Menü öffnen">{bars}</a></noscript>
@@ -1406,6 +1407,7 @@ def render_content_page(ctx, c):
     # Inhalt; Kombi-Seite: Abschnitte mit Schritten (<ol> mit Leistungslinks) bekommen Anker, Sprungliste und Knopf,
     # der die Leistungen im Formular ankreuzt (assets/site.js, data-kombi; ohne Skript nur Sprung zum Formular)
     secs, sprung = [], []
+    klappen = kind in ORTSTYPEN or kind in ("leistung", LEISTUNG_ORT)
     for sec in c["sections"]:
         attr = cta = ""
         schritte = kombi_schritte(ctx, sec["html"]) if slug == KOMBI else []
@@ -1416,7 +1418,11 @@ def render_content_page(ctx, c):
             werte = "|".join(s.form_label(x) for x in schritte if s.form_label(x))
             cta = (f'\n      <p class="kombi-cta"><a class="btn" href="#anfrage" data-kombi="{esc(werte)}">'
                    f'Diese Kombination anfragen {ARR}</a></p>')
-        secs.append(f'<section{attr}>\n      <h2>{esc(sec["h2"])}</h2>\n      {ctx.content_html(sec["html"].strip())}{cta}\n    </section>')
+        if klappen and secs:
+            secs.append(f'<section class="klapp"{attr}>\n      <details>\n      <summary><h2>{esc(sec["h2"])}</h2></summary>\n      '
+                        f'{ctx.content_html(sec["html"].strip())}{cta}\n      </details>\n    </section>')
+        else:
+            secs.append(f'<section{attr}>\n      <h2>{esc(sec["h2"])}</h2>\n      {ctx.content_html(sec["html"].strip())}{cta}\n    </section>')
     if sprung:
         secs.insert(0, '<nav class="chips kombi-nav" aria-label="Kombinationen auf dieser Seite">' + "".join(sprung) + '</nav>')
     if kind == "leistung":
@@ -1593,7 +1599,7 @@ def render_content_page(ctx, c):
         + "\n    ".join(secs) + "\n  </div>\n  " + side + "\n</div>\n\n" + "\n\n".join(after) + "\n</main>",
         render_footer(ctx, slug, False, "#anfrage"),
     ])
-    return doc(head, body, f"{ctx.content_rel}/{slug}.json")
+    return doc(head, body, f"{ctx.content_rel}/{slug}.json", farbe_fuer(kind, slug, entry))
 
 
 def render_einsatzgebiet(ctx):
@@ -1758,9 +1764,39 @@ def render_404(ctx):
     return out
 
 
-def doc(head, body, source):
+# Farbwelten je Seitengruppe (Talal, 26.11.2026: nicht jede Seite gleich). Ohne Eintrag bleibt die Hausfarbe Orange.
+# Stadtteile tragen die Farbe ihres Bezirks, Umland-Orte die ihres Bundeslands. Das Logo bleibt immer orange.
+FARBE_LEISTUNG = {"entruempelung-hamburg": "blau", "hof-raeumen-hamburg": "blau",
+                  "gartenraeumung-hamburg": "gruen", "pflaster-entfernen-hamburg": "gruen",
+                  "gruenschnitt-hecke-hamburg": "gruen", "baumfaellung-hamburg": "gruen", "gartenpflege-hamburg": "gruen",
+                  "laub-entfernen-hamburg": "gruen", "garten-anlegen-hamburg": "gruen",
+                  "scheune-abreissen-hamburg": "ocker", "arbeiten-fuer-landwirte-hamburg": "ocker",
+                  "hausverwaltung-gewerbe-hamburg": "petrol"}
+FARBE_BEZIRK = {"abriss-hamburg-altona": "blau", "abriss-hamburg-eimsbuettel": "gruen", "abriss-hamburg-mitte": "rot",
+                "abriss-hamburg-nord": "petrol", "abriss-hamburg-wandsbek": "violett", "abriss-hamburg-harburg": "ocker"}
+FARBE_LAND = {"Schleswig-Holstein": "petrol", "Niedersachsen": "gruen", "Mecklenburg-Vorpommern": "violett"}
+
+
+def farbe_fuer(kind, slug, entry):
+    entry = entry or {}
+    if kind == "leistung":
+        return FARBE_LEISTUNG.get(slug, "")
+    if kind == LEISTUNG_ORT:
+        return FARBE_LEISTUNG.get(entry.get("leistung"), "")
+    if kind == "bezirk":
+        return FARBE_BEZIRK.get(slug, "")
+    if kind == "stadtteil":
+        return FARBE_BEZIRK.get(entry.get("bezirk"), "")
+    if kind == "umland":
+        return FARBE_LAND.get(entry.get("land"), "gruen")
+    if kind == "ratgeber" and slug not in (KOMBI, ABOUT, ARBEITEN):
+        return "blau"
+    return ""
+
+
+def doc(head, body, source, farbe=""):
     return (f'<!doctype html>\n<!-- Erzeugt von src/build.py aus {source} – Änderungen bitte dort vornehmen -->\n'
-            f'<html lang="de">\n<head>\n{head}\n</head>\n<body>\n\n{body}\n\n</body>\n</html>\n')
+            f'<html lang="de">\n<head>\n{head}\n</head>\n<body{f" data-farbe=\"{farbe}\"" if farbe else ""}>\n\n{body}\n\n</body>\n</html>\n')
 
 
 def fill_marker(src, name, content):

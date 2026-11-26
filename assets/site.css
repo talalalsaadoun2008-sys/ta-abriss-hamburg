@@ -663,3 +663,38 @@ footer .firma .foot-eh a{color:var(--accent-text)}
 @media (min-width:901px){footer .wrap.foot:has(> .foot-uml)>.firma{max-width:19rem}}
 .steps .step-ico{position:absolute;top:var(--s4);right:var(--s3);width:2.4rem;height:2.4rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;color:color-mix(in srgb,var(--band-ink) 70%,transparent)}
 .minis .mini img[src$=".svg"]{background:var(--bg)}
+
+/* Farbwelten je Seitengruppe (data-farbe am body, aus build.py) – Logo bleibt orange */
+body[data-farbe=blau]{--accent:#1f5fbf;--accent-ink:#fff}
+body[data-farbe=gruen]{--accent:#1f7a4d;--accent-ink:#fff}
+body[data-farbe=rot]{--accent:#c0352a;--accent-ink:#fff}
+body[data-farbe=petrol]{--accent:#0e6c76;--accent-ink:#fff}
+body[data-farbe=violett]{--accent:#6b3fc0;--accent-ink:#fff}
+body[data-farbe=ocker]{--accent:#a2560f;--accent-ink:#fff}
+:root[data-theme=dark] body[data-farbe=blau]{--accent:#6aa6f2;--accent-ink:#14191c}
+:root[data-theme=dark] body[data-farbe=gruen]{--accent:#4fc08a;--accent-ink:#14191c}
+:root[data-theme=dark] body[data-farbe=rot]{--accent:#f07a6e;--accent-ink:#14191c}
+:root[data-theme=dark] body[data-farbe=petrol]{--accent:#4cc3cc;--accent-ink:#14191c}
+:root[data-theme=dark] body[data-farbe=violett]{--accent:#b394f2;--accent-ink:#14191c}
+:root[data-theme=dark] body[data-farbe=ocker]{--accent:#e0a050;--accent-ink:#14191c}
+body[data-farbe] .brand b i+i{color:#e2571c}
+:root[data-theme=dark] body[data-farbe] .brand b i+i{color:#f2733a}
+
+/* Telefonnummer immer sichtbar im Kopf */
+.header-tel{display:inline-flex;align-items:center;gap:.45rem;font-weight:800;font-size:1.02rem;color:var(--ink);text-decoration:none;padding:.48rem .9rem;border:2px solid var(--accent);border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}
+.header-tel .ico{width:18px;height:18px;flex:none;stroke:var(--accent);fill:none;stroke-width:2.2}
+.header-tel:hover,.header-tel:focus-visible{background:var(--accent);color:var(--accent-ink)}
+.header-tel:hover .ico,.header-tel:focus-visible .ico{stroke:currentColor}
+@media (max-width:1240px){nav.links{display:none}}
+nav.links a{white-space:nowrap}
+@media (max-width:760px){.header-tel span{display:none}.header-tel{padding:0;width:44px;height:44px;justify-content:center}}
+@media (max-width:600px){header.top .brand span{white-space:normal;line-height:1.05}}
+
+/* Weniger Text auf einen Blick: weitere Abschnitte zum Aufklappen */
+.prose section.klapp details{border-top:1px solid var(--line)}
+.prose section.klapp summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding:var(--s3) 0}
+.prose section.klapp summary::-webkit-details-marker{display:none}
+.prose section.klapp summary h2{margin:0;font-size:clamp(1.35rem,2.6vw,1.7rem)}
+.prose section.klapp summary::after{content:"+";flex:none;display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:1.3rem;line-height:1}
+.prose section.klapp details[open] summary::after{content:"\2013"}
+.prose section.klapp details[open]{padding-bottom:var(--s3)}
