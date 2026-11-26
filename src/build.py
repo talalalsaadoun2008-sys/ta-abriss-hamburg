@@ -1103,7 +1103,7 @@ def subhero(ctx, image, label, h1, lead, facts=None, dazu="", erfahrung=""):
     <p class="lead">{esc(lead)}</p>{erf}
     <div class="ctas">
       <a class="btn" href="#anfrage">Kostenlose Besichtigung {ARR}</a>
-      <a class="btn line" href="tel:{esc(f["telefon_link"])}">{PHONE_SVG}{esc(f["telefon"])}</a>
+      <a class="btn line" href="tel:{esc(f["telefon_link"])}">{PHONE_SVG}Direkt anrufen: {esc(f["telefon"])}</a>
     </div>{facts_div}
   </div>
 </div>'''
@@ -1418,7 +1418,7 @@ def render_content_page(ctx, c):
             werte = "|".join(s.form_label(x) for x in schritte if s.form_label(x))
             cta = (f'\n      <p class="kombi-cta"><a class="btn" href="#anfrage" data-kombi="{esc(werte)}">'
                    f'Diese Kombination anfragen {ARR}</a></p>')
-        if klappen and secs:
+        if klappen:
             secs.append(f'<section class="klapp"{attr}>\n      <details>\n      <summary><h2>{esc(sec["h2"])}</h2></summary>\n      '
                         f'{ctx.content_html(sec["html"].strip())}{cta}\n      </details>\n    </section>')
         else:
