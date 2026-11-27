@@ -17,6 +17,10 @@
   "form_ort": "Stellingen",
   "sections": [
     {
+      "h2": "Unsere Aufträge in Stellingen",
+      "html": "<ul><li>Abrissarbeiten, Sportplatzring (Stellingen)</li></ul>"
+    },
+    {
       "h2": "Stellingen und Langenfelde: von der Zollstation zum Wohnstadtteil",
       "html": "<p>Stellingen wurde 1347 erstmals erwähnt. 1777 ließ der dänische König Christian VII. an der heutigen Kieler Straße eine Zollstation errichten, 1830 bis 1832 wurde die Straße zur Chaussee ausgebaut. 1927 kam die Gemeinde Stellingen-Langenfelde zu Altona, mit dem Groß-Hamburg-Gesetz von 1937 zu Hamburg. Heute gehört Stellingen zum Bezirk Eimsbüttel. Bekannt ist der Stadtteil vor allem durch Hagenbecks Tierpark, den Carl Hagenbeck 1907 eröffnete. Das alte Tor des Tierparks steht unter Denkmalschutz, ebenso das frühere Rathaus am Basselweg 73, 1912/13 nach einem Entwurf von Karl Zöllner gebaut.</p><p>Zu Stellingen gehört auch Langenfelde. Dort begann 1921 auf dem Gelände einer früheren Ziegelei eine Siedlungsgemeinschaft für Kriegsversehrte mit dem Bau der Gartenstadt Langenfelde. Im Zweiten Weltkrieg wurden in Langenfelde etwa 38 Prozent der Gebäude zerstört. In den 1960er Jahren bebaute die Wohnungsgenossenschaft Langenfelde eine Fläche zwischen den Bahngleisen, die vorher an Kleingärtner verpachtet war. Wegen ihrer Form heißt das Quartier „Die Linse“.</p>"
     },

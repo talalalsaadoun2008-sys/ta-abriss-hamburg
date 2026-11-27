@@ -17,6 +17,10 @@
   "form_ort": "Lohbrügge",
   "sections": [
     {
+      "h2": "Unsere Aufträge in Lohbrügge",
+      "html": "<ul><li>Gartenarbeit, Lohbrügger Landstraße (Lohbrügge)</li></ul>"
+    },
+    {
       "h2": "Lohbrügge: größter Stadtteil im Bezirk Bergedorf",
       "html": "<p>Lohbrügge liegt im Südosten Hamburgs am nördlichen Rand des Elbe-Urstromtals. Mit 41.400 gemeldeten Einwohnern Ende 2024 (Statistikamt Nord) ist es der einwohnerstärkste Stadtteil im Bezirk Bergedorf, noch vor Bergedorf selbst. 1929 schloss sich die Gemeinde Sande mit Boberg zusammen und hieß fortan Lohbrügge, 1937 kam sie zu Hamburg. Auf dem Waldrücken der Sander Tannen steht der Wasserturm Sander Dickkopp von 1907. Im Süden schützt das Naturschutzgebiet Boberger Niederung Binnendünen, Orchideenwiesen und ein Niedermoor.</p>"
     },
