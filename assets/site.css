@@ -714,3 +714,5 @@ nav.links a{white-space:nowrap}
 .projekte-link{display:flex;flex-direction:column;align-items:center;gap:.25rem;margin-top:var(--s5,2.5rem);padding:1.25rem;border:1px solid rgba(0,0,0,.12);border-radius:14px;text-align:center;color:inherit;text-decoration:none}
 .projekte-link strong{font-size:1.15rem}
 .projekte-link:hover{border-color:var(--accent)}
+.hero h1 .w:nth-child(6){animation-delay:.4s}
+.hero h1{max-width:16ch}
