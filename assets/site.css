@@ -716,3 +716,8 @@ nav.links a{white-space:nowrap}
 .projekte-link:hover{border-color:var(--accent)}
 .hero h1 .w:nth-child(6){animation-delay:.4s}
 .hero h1{max-width:16ch}
+
+/* Zeitlich begrenzte Aktion (site.json "aktion") */
+.aktion{background:var(--accent);color:#fff;font-weight:700;font-size:.95rem;text-align:center}
+.aktion .wrap{padding-block:.55rem}
+.aktion a{color:#fff;text-decoration:underline;white-space:nowrap;margin-left:.35rem}

@@ -657,6 +657,12 @@ def render_header(ctx, current, on_home, contact_href):
     out = []
     if ctx.preview:
         out.append('<div class="draft" role="note"><div class="wrap">Vorschau – noch nicht online</div></div>')
+    # Zeitlich begrenzte Aktion aus site.json "aktion": {"text", "bis": "JJJJ-MM-TT"}; nach dem Enddatum nicht mehr gebaut,
+    # zusätzlich blendet site.js die Leiste nach dem Enddatum aus (falls nicht rechtzeitig neu gebaut wird).
+    ak = s.raw.get("aktion")
+    if ak and datetime.date.today().isoformat() <= ak["bis"]:
+        out.append(f'<div class="aktion" role="note" data-bis="{esc(ak["bis"])}"><div class="wrap">{esc(ak["text"])} '
+                   f'<a href="{esc(contact_href)}">Jetzt anfragen {ARR}</a></div></div>')
     out.append(f'''<header class="top"><div class="wrap">
   <a class="brand" href="{esc(brand)}"><b><i>T&amp;A</i><i aria-hidden="true">T&amp;A</i></b><span>{esc(marke)}</span>{sub}</a>
   <nav class="links" aria-label="Hauptnavigation">

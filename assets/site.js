@@ -271,3 +271,11 @@ document.addEventListener('submit', function (e) {
     window.goatcounter.count({ path: 'formular-abgeschickt', title: location.pathname, event: true });
   }
 });
+
+/* Aktionsleiste nach dem Enddatum ausblenden */
+(function () {
+  var a = document.querySelector('.aktion[data-bis]');
+  if (!a) return;
+  var bis = new Date(a.getAttribute('data-bis') + 'T23:59:59');
+  if (new Date() > bis) a.remove();
+})();
