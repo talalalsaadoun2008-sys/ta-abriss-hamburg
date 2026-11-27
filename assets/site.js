@@ -255,3 +255,19 @@
     });
   })();
 })();
+
+/* Klickzähler: Anruf-, WhatsApp- und E-Mail-Klicks an GoatCounter melden (nur wenn GoatCounter geladen ist, keine Cookies). */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  var h = a.getAttribute('href'), name = '';
+  if (h.indexOf('tel:') === 0) name = 'klick-telefon';
+  else if (h.indexOf('https://wa.me/') === 0) name = h.indexOf('Fotos') > -1 ? 'klick-whatsapp-fotos' : 'klick-whatsapp';
+  else if (h.indexOf('mailto:') === 0) name = 'klick-email';
+  if (name) window.goatcounter.count({ path: name, title: location.pathname, event: true });
+});
+document.addEventListener('submit', function (e) {
+  if (window.goatcounter && window.goatcounter.count && e.target.closest && e.target.closest('#anfrage')) {
+    window.goatcounter.count({ path: 'formular-abgeschickt', title: location.pathname, event: true });
+  }
+});

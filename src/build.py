@@ -616,6 +616,12 @@ def head_assets(ctx, extra_noindex=False):
         '<script src="assets/site.js" defer></script>',
         '<noscript><style>button.burger{display:none}.menu:target{display:block}</style></noscript>',
     ]
+    # Klickzähler GoatCounter (ohne Cookies), nur wenn site.json "goatcounter" einen Code enthält und nicht in der Vorschau.
+    gc = ctx.site.raw.get("goatcounter", "")
+    if gc and not ctx.preview:
+        if not re.fullmatch(r"[a-z0-9-]{2,50}", gc):
+            raise BuildError("site.json: goatcounter muss der Code des GoatCounter-Kontos sein (nur a-z, 0-9, -)")
+        out.append(f'<script data-goatcounter="https://{gc}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
     if ctx.preview and extra_noindex:
         out.append('<meta name="robots" content="noindex">')
     return out
@@ -765,7 +771,6 @@ def render_footer(ctx, current, on_home, fab_href):
     <h3>{esc(f["name"])}</h3>
     <p>Inh. {esc(f["inhaber"])}<br>{esc(f["strasse"])}<br>{esc(f["plz"])} {esc(f["ort"])}</p>
     <ul><li><a href="tel:{esc(f["telefon_link"])}">Telefon: {esc(f["telefon"])}</a></li><li><a href="mailto:{esc(f["email"])}">{esc(f["email"])}</a></li>{maps_li(f)}</ul>{eh}
-    <p class="partner"><span>Partner für Entrümpelung:</span> <a href="https://hafenraeumer.de" rel="nofollow">HafenRäumer</a> · <a href="https://hinnerk-entruempelung.de/">Hinnerk – Entrümpelung Hamburg</a></p>
   </div>
 ''' + "\n".join(cols) + '\n</div></footer>']
     # Kontaktleiste auf jeder Seite und jeder Bildschirmgröße, immer sichtbar: Anrufen, WhatsApp, Anfrage.
