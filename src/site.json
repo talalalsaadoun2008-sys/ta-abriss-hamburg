@@ -41,6 +41,7 @@
     {"slug": "hausabriss-hamburg", "name": "Hausabriss", "bild": "hausabriss",
      "kurz": "Ganze Gebäude abreißen, vom Einfamilienhaus bis zum Hochhaus, nach Besichtigung und Planung.",
      "zusammen": [{"slug": "entruempelung-hamburg", "text": "Das Haus ist noch eingerichtet?"}, {"slug": "baumfaellung-hamburg", "text": "Ein Baum steht dem Abriss im Weg?"}, {"slug": "pflaster-entfernen-hamburg", "text": "Einfahrt und Terrasse gleich mit?"}, {"slug": "garten-anlegen-hamburg", "text": "Bleibt die Fläche frei? Rasen drauf?"}]},
+    {"slug": "rueckbau-hamburg", "name": "Rückbau", "bild": "abriss", "kurz": "Rückbau innen, außen und ganzer Gebäude, sortenrein getrennt und entsorgt.", "zusammen": [{"slug": "entruempelung-hamburg", "text": "Vorher noch alles ausräumen?"}, {"slug": "schuttabholung-hamburg", "text": "Nur Schutt abholen lassen?"}, {"slug": "trockenbau-hamburg", "text": "Danach neue Wände und Decken?"}]},
     {"slug": "entkernung-hamburg", "name": "Entkernung", "bild": "entkernung",
      "kurz": "Räume bis auf den Rohbau zurück, z. B. vor einer Sanierung.",
      "zusammen": [{"slug": "entruempelung-hamburg", "text": "Vorher noch alles ausräumen?"}, {"slug": "wanddurchbruch-hamburg", "text": "Eine neue Türöffnung gleich mit?"}, {"slug": "trockenbau-hamburg", "text": "Danach neue Wände und Decken?"}]},
@@ -533,7 +534,7 @@
     }
   },
   "formular_leistungen": [
-    {"gruppe": "Abriss & Bau", "leistungen": ["Kleinabriss", "Hausabriss", "Entkernung", "Innenabbruch", "Wanddurchbruch", "Trockenbau", "Rückbau nach Wasserschaden"]},
+    {"gruppe": "Abriss & Bau", "leistungen": ["Kleinabriss", "Hausabriss", "Rückbau", "Entkernung", "Innenabbruch", "Wanddurchbruch", "Trockenbau", "Rückbau nach Wasserschaden"]},
     {"gruppe": "Räumen & Entsorgen", "leistungen": ["Entrümpelung", "Schuttabholung", "Für Hausverwaltungen und Gewerbe"]},
     {"gruppe": "Garten", "leistungen": ["Gartenräumung", "Pflaster entfernen", "Hecke und Grünschnitt", "Baumfällung", "Gartenpflege", "Laub entfernen", "Garten anlegen"]},
     {"gruppe": "Hof & Landwirtschaft", "leistungen": ["Scheune abreißen", "Hof räumen", "Arbeiten für Landwirte"]}
