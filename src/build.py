@@ -621,7 +621,7 @@ def head_assets(ctx, extra_noindex=False):
     if gc and not ctx.preview:
         if not re.fullmatch(r"[a-z0-9-]{2,50}", gc):
             raise BuildError("site.json: goatcounter muss der Code des GoatCounter-Kontos sein (nur a-z, 0-9, -)")
-        out.append(f'<script data-goatcounter="https://{gc}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
+        out.append(f'<script data-goatcounter="https://{gc}.goatcounter.com/count" async src="assets/goatcounter-count.js"></script>')  # count.js (ISC) liegt lokal
     if ctx.preview and extra_noindex:
         out.append('<meta name="robots" content="noindex">')
     return out
