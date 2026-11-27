@@ -2,10 +2,10 @@
   "slug": "entruempelung-hamburg",
   "type": "leistung",
   "menu": "Entrümpelung",
-  "title": "Entrümpelung Hamburg ✓ Keller ab 150 € ✓ Festpreis | T&A",
-  "description": "Entrümpelung in Hamburg: Wohnung, Keller, Dachboden, Garage oder ganzer Haushalt, Entsorgung inklusive.",
+  "title": "Entrümpelung & Haushaltsauflösung Hamburg ✓ Festpreis | T&A",
+  "description": "Entrümpelung in Hamburg: Keller, Wohnung, Haushaltsauflösung oder Gewerbeauflösung, Entsorgung inklusive.",
   "label": "Leistung · Entrümpelung",
-  "h1": "Entrümpelung in Hamburg: Wohnung, Keller, Garage",
+  "h1": "Entrümpelung und Haushaltsauflösung in Hamburg",
   "lead": "Der Keller ist voll, der Dachboden zugestellt oder ein ganzer Haushalt muss aufgelöst werden? T&A Abriss, Rückbau & Entrümpelung entrümpelt selbst, in Hamburg und im Umland. Wir tragen alles heraus, trennen nach Sorten und übergeben die Räume besenrein. Zum Festpreis nach kostenloser Besichtigung, Abtransport und Entsorgung sind eingerechnet.",
   "facts": [
     "Kostenlose Besichtigung, auch per Video",
@@ -19,6 +19,10 @@
     {
       "h2": "Was wir bei einer Entrümpelung übernehmen",
       "html": "<p>Bei einer Entrümpelung räumen wir Räume leer, die Sie selbst nicht leeren können oder wollen. Das machen wir selbst. Typische Fälle sind:</p><ul><li><strong>Wohnung entrümpeln:</strong> einzelne Zimmer oder die ganze Wohnung, etwa vor einem Umzug, einer Renovierung oder der Rückgabe an den Vermieter.</li><li><strong>Keller und Dachboden:</strong> alte Möbel, Kisten, Regale und alles, was sich über Jahre angesammelt hat.</li><li><strong>Garage und Schuppen:</strong> Gerümpel, alte Möbel, Regale und Gartengeräte.</li><li><strong>Haushaltsauflösung:</strong> der komplette Hausstand, zum Beispiel nach einem Umzug ins Pflegeheim oder im Erbfall.</li></ul><p>Was bleiben soll, legen wir vorher fest. Markieren Sie Dinge, die Sie behalten, verschenken oder verkaufen möchten, am besten schon vor dem Termin.</p><p>Soll nach dem Ausräumen noch mehr raus, etwa Böden, Küche oder Bad, übernehmen wir das als <a href=\"entkernung-hamburg.html\">Entkernung</a> oder <a href=\"innenabbruch-hamburg.html\">Innenabbruch</a>. Liegt schon Bauschutt herum, nehmen wir ihn als <a href=\"schuttabholung-hamburg.html\">Schuttabholung</a> mit. Geht es um Garten oder Kleingarten, lesen Sie weiter unter <a href=\"gartenraeumung-hamburg.html\">Gartenräumung</a>.</p>"
+    },
+    {
+      "h2": "Haushaltsauflösung, Wohnungsauflösung und Gewerbeauflösung",
+      "html": "<h3>Haushaltsauflösung und Wohnungsauflösung</h3><p>Bei einer Haushaltsauflösung räumen wir den kompletten Hausstand: Möbel, Küche, Kleidung, Bücher und Kleinkram, dazu Keller und Dachboden. Eine Wohnungsauflösung ist dasselbe für eine einzelne Wohnung, oft nach einem Umzug ins Pflegeheim, im Erbfall oder vor der Rückgabe an den Vermieter. Am Ende ist die Wohnung leer und besenrein. Was nach einem Todesfall zu klären ist, steht im Ratgeber <a href=\"wohnung-aufloesen-todesfall-hamburg.html\">Wohnung auflösen nach einem Todesfall</a>, was bei der Übergabe zählt, unter <a href=\"wohnung-besenrein-uebergeben-hamburg.html\">Wohnung besenrein übergeben</a>.</p><h3>Kellerentrümpelung</h3><p>Ein voller Keller ist der häufigste kleine Auftrag. Wir tragen alles nach oben, laden direkt ein und fegen den Raum aus. Ein einzelner Kellerraum ist meist in wenigen Stunden erledigt. Die Richtpreise nach Kellergröße stehen weiter unten.</p><h3>Gewerbeauflösung</h3><p>Auch Büros, Praxen, Läden und Lager räumen wir leer: Möbel, Regale, Einbauten und Gerümpel. Sollen danach Tresen, Trennwände oder Bodenbeläge raus, machen wir das gleich mit als <a href=\"innenabbruch-hamburg.html\">Innenabbruch</a>. Für Vermieter und Verwalter gibt es die Seite <a href=\"hausverwaltung-gewerbe-hamburg.html\">Hausverwaltungen und Gewerbe</a>.</p>"
     },
     {
       "h2": "So läuft eine Entrümpelung in Hamburg ab",
@@ -49,7 +53,7 @@
   "faq": [
     {
       "q": "Entrümpeln Sie selbst oder vermitteln Sie nur?",
-      "a": "Wir entrümpeln selbst. T&amp;A Abriss, Rückbau &amp; Entrümpelung räumt Wohnung, Keller, Dachboden oder Garage leer, fährt alles ab und übergibt die Räume besenrein."
+      "a": "Wir entrümpeln selbst. T&A Abriss, Rückbau & Entrümpelung räumt Wohnung, Keller, Dachboden oder Garage leer, fährt alles ab und übergibt die Räume besenrein."
     },
     {
       "q": "Was kostet eine Entrümpelung in Hamburg?",
