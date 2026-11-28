@@ -735,6 +735,33 @@ def kern_leistungen(ctx):
     return kern or ctx.pages(s.leistungen)
 
 
+# Original-Logos der Plattformen (Simple Icons, CC0), nur als Link zu unseren eigenen Profilen
+SOCIAL_SVG = {
+    "google": "M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z",
+    "facebook": "M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z",
+    "tiktok": "M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z",
+}
+
+
+def social_icon(name):
+    return f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{SOCIAL_SVG[name]}"/></svg>'
+
+
+def social_row(f):
+    """Runde Logo-Knöpfe zu unseren Profilen (Google, Facebook, TikTok; Instagram folgt)."""
+    items = []
+    if f.get("maps"):
+        items.append(("google", f["maps"], "Google"))
+    if f.get("facebook"):
+        items.append(("facebook", f["facebook"], "Facebook"))
+    if f.get("tiktok"):
+        items.append(("tiktok", f["tiktok"], "TikTok"))
+    if not items:
+        return ""
+    links = "".join(f'<a class="soz soz-{n}" href="{esc(u)}" target="_blank" rel="noopener" aria-label="T&amp;A auf {t}" title="{t}">{social_icon(n)}</a>' for n, u, t in items)
+    return f'<div class="social">{links}</div>'
+
+
 def maps_li(f):
     """Link zum Google-Unternehmensprofil im Fußbereich, sobald es in site.json steht."""
     if not f.get("maps"):
@@ -782,7 +809,7 @@ def render_footer(ctx, current, on_home, fab_href):
   <div class="firma">
     <h3>{esc(f["name"])}</h3>
     <p>Inh. {esc(f["inhaber"])}<br>{esc(f["strasse"])}<br>{esc(f["plz"])} {esc(f["ort"])}</p>
-    <ul><li><a href="tel:{esc(f["telefon_link"])}">Telefon: {esc(f["telefon"])}</a></li><li><a href="mailto:{esc(f["email"])}">{esc(f["email"])}</a></li>{maps_li(f)}</ul>{eh}
+    <ul><li><a href="tel:{esc(f["telefon_link"])}">Telefon: {esc(f["telefon"])}</a></li><li><a href="mailto:{esc(f["email"])}">{esc(f["email"])}</a></li>{maps_li(f)}</ul>{social_row(f)}{eh}
   </div>
 ''' + "\n".join(cols) + '\n</div></footer>']
     # Kontaktleiste auf jeder Seite und jeder Bildschirmgröße, immer sichtbar: Anrufen, WhatsApp, Anfrage.
