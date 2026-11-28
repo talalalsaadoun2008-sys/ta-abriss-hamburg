@@ -76,7 +76,7 @@ INLINE_TAGS = {"strong", "em", "a"}
 A_ATTRS = {"href", "title", "rel"}
 REQUIRED = ("slug", "type", "menu", "title", "description", "label", "h1", "lead", "facts",
             "image", "form_leistung", "form_ort", "sections", "faq")
-KNOWN = set(REQUIRED) | {"stadtteile", "sources", "notes_for_review", "note_stellen", "leistung", "bezirk", "galerie", "erfahrung"}
+KNOWN = set(REQUIRED) | {"stadtteile", "sources", "notes_for_review", "note_stellen", "leistung", "bezirk", "galerie", "erfahrung", "galerie_frueher"}
 MAX_WEITERE_ORTE = 8
 MAX_STADTTEIL_LINKS = 6  # Stadtteil-Seiten: so viele Stadtteile anderer Bezirke unter „Weitere Hamburger Stadtteile“
 
@@ -523,6 +523,12 @@ def validate(c, path, site, errors, warn):
         if not (isinstance(gal, list) and gal and all(isinstance(g, dict) and g.get("bild") in site.bilder
                                                        and is_str(g.get("text")) for g in gal)):
             e("galerie: Liste von {bild (Schlüssel aus site.json bilder), text} erwartet")
+    gf = c.get("galerie_frueher")  # Fotos früherer Arbeiten außerhalb Hamburgs: {h2, intro, bilder: [{bild, text}]}
+    if gf is not None:
+        bl = gf.get("bilder") if isinstance(gf, dict) else None
+        if not (is_str(gf.get("h2")) and is_str(gf.get("intro")) and isinstance(bl, list) and bl
+                and all(isinstance(g, dict) and g.get("bild") in site.bilder and is_str(g.get("text")) for g in bl)):
+            e("galerie_frueher: {h2, intro, bilder: [{bild, text}]} erwartet")
     if c["type"] == "ratgeber" and (c["slug"] not in SONDERSEITEN or c.get("sources")):
         src = c.get("sources")
         if not (isinstance(src, list) and src):
@@ -1524,6 +1530,23 @@ def render_content_page(ctx, c):
   <div class="head reveal">
     <p class="label">Aus unserer Arbeit</p>
     <h2>So sieht es bei uns aus</h2>
+  </div>
+  <div class="galerie">
+    {"\n    ".join(figs)}
+  </div>
+</div></section>''')
+    gf = c.get("galerie_frueher")  # bewusst nicht in den strukturierten Daten: keine Hamburger Aufträge
+    if gf:
+        figs = []
+        for g in gf["bilder"]:
+            b = s.bilder[g["bild"]]
+            img = picture_html(s.bild_src(g["bild"]), {"width": b["w"], "height": b["h"], "alt": b["alt"], "loading": "lazy"})
+            figs.append(f'<figure class="reveal">{img}<figcaption>{esc(g["text"])}</figcaption></figure>')
+        after.append(f'''<section class="sec-tight" id="fruehere-arbeiten"><div class="wrap">
+  <div class="head reveal">
+    <p class="label">Vorher und nachher</p>
+    <h2>{esc(gf["h2"])}</h2>
+    <p>{esc(gf["intro"])}</p>
   </div>
   <div class="galerie">
     {"\n    ".join(figs)}

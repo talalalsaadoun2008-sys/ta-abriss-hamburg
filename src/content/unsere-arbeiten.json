@@ -65,5 +65,35 @@
     {"bild": "gartenpflege", "text": "Gartenpflege: Heckenschnitt mit der Akku-Heckenschere"},
     {"bild": "scheune", "text": "Scheune abreißen: Rückbau eines alten Dachstuhls"}
   ],
+  "galerie_frueher": {
+    "h2": "Beispiele aus früheren Arbeiten",
+    "intro": "Diese Arbeiten haben wir außerhalb von Hamburg erledigt. Sie zeigen, wie wir räumen, abreißen und aufräumen. Fotos von unseren Hamburger Aufträgen kommen nach und nach dazu.",
+    "bilder": [
+      {
+        "bild": "frueher-abstellraum",
+        "text": "Vorher und nachher: Abstellraum mit Brettern, Platten und Möbelresten geräumt und ausgefegt"
+      },
+      {
+        "bild": "frueher-garten-sperrmuell",
+        "text": "Vorher und nachher: Sperrmüll, Paletten und Kartons aus dem Garten abgeholt"
+      },
+      {
+        "bild": "frueher-einfahrt",
+        "text": "Vorher und nachher: Bauabfall und Kartons aus der Einfahrt abgeholt, Fläche gefegt"
+      },
+      {
+        "bild": "frueher-hofecke",
+        "text": "Vorher und nachher: Gerümpel und Kartons aus einer Hofecke geräumt"
+      },
+      {
+        "bild": "frueher-garage-schutt",
+        "text": "Vorher und nachher: Betonbruch und Steine aus einer Garage geräumt"
+      },
+      {
+        "bild": "frueher-fertiggarage",
+        "text": "Vorher und nachher: Fertiggarage aus Betonplatten abgerissen, die Bodenplatte bleibt stehen"
+      }
+    ]
+  },
   "notes_for_review": "Nur Fotos, die Talal als eigene bestätigt hat (Commits 1e98c35 und 3c14fd5, Bestätigung im Chat 05.11.). Fakten aus den verlinkten Leistungsseiten übernommen."
 }

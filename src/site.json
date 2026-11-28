@@ -496,6 +496,42 @@
       "h": 800,
       "alt": "Vorher und nachher: Kellerraum entrümpelt, der Schrank bleibt stehen"
     },
+    "frueher-abstellraum": {
+      "datei": "frueher-abstellraum.jpg",
+      "w": 1200,
+      "h": 800,
+      "alt": "Vorher und nachher: Abstellraum mit Brettern, Platten und Möbelresten geräumt und ausgefegt"
+    },
+    "frueher-garten-sperrmuell": {
+      "datei": "frueher-garten-sperrmuell.jpg",
+      "w": 1200,
+      "h": 800,
+      "alt": "Vorher und nachher: Sperrmüll, Paletten und Kartons aus dem Garten abgeholt"
+    },
+    "frueher-einfahrt": {
+      "datei": "frueher-einfahrt.jpg",
+      "w": 1200,
+      "h": 800,
+      "alt": "Vorher und nachher: Bauabfall und Kartons aus der Einfahrt abgeholt, Fläche gefegt"
+    },
+    "frueher-hofecke": {
+      "datei": "frueher-hofecke.jpg",
+      "w": 1200,
+      "h": 800,
+      "alt": "Vorher und nachher: Gerümpel und Kartons aus einer Hofecke geräumt"
+    },
+    "frueher-garage-schutt": {
+      "datei": "frueher-garage-schutt.jpg",
+      "w": 1200,
+      "h": 800,
+      "alt": "Vorher und nachher: Betonbruch und Steine aus einer Garage geräumt"
+    },
+    "frueher-fertiggarage": {
+      "datei": "frueher-fertiggarage.jpg",
+      "w": 1200,
+      "h": 800,
+      "alt": "Vorher und nachher: Fertiggarage aus Betonplatten abgerissen, die Bodenplatte bleibt stehen"
+    },
     "g-wohnzimmer": {
       "datei": "arbeit-entruempelung-wohnzimmer-vorher-nachher.jpg",
       "w": 1080,
