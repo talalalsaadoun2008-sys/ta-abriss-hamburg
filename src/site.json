@@ -1,5 +1,6 @@
 {
   "base_url": "https://ta-abriss-hamburg.de/",
+  "beispielbilder": ["frueher-abstellraum", "frueher-garten-sperrmuell", "frueher-einfahrt", "frueher-hofecke", "frueher-garage-schutt", "frueher-fertiggarage", "frueher-kiesflaeche", "frueher-weg-bauabfall"],
   "goatcounter": "ta-abriss",
   "aktion": {"text": "Black-Week-Aktion: 10 % Rabatt auf den Festpreis für alle Leistungen, bei Anfrage bis 30. November 2026.", "bis": "2026-11-30"},
   "firma": {
@@ -519,6 +520,18 @@
       "w": 1200,
       "h": 800,
       "alt": "Vorher und nachher: Gerümpel und Kartons aus einer Hofecke geräumt"
+    },
+    "frueher-kiesflaeche": {
+      "datei": "frueher-kiesflaeche.jpg",
+      "w": 1200,
+      "h": 800,
+      "alt": "Vorher und nachher: Alter Betontrog von einer Kiesfläche entfernt"
+    },
+    "frueher-weg-bauabfall": {
+      "datei": "frueher-weg-bauabfall.jpg",
+      "w": 1200,
+      "h": 800,
+      "alt": "Vorher und nachher: Bauabfall und Säcke vom Weg neben dem Haus abgeholt"
     },
     "frueher-garage-schutt": {
       "datei": "frueher-garage-schutt.jpg",

@@ -1552,6 +1552,23 @@ def render_content_page(ctx, c):
     {"\n    ".join(figs)}
   </div>
 </div></section>''')
+    beispiele = s.raw.get("beispielbilder") or []
+    if kind in ("bezirk", "stadtteil") and beispiele:
+        # Ein Foto früherer Arbeit (nicht aus Hamburg) je Ortsseite, reihum verteilt; klar als Beispiel beschriftet
+        orte = [x for x in s.kind if s.kind[x] in ("bezirk", "stadtteil")]
+        key = beispiele[orte.index(slug) % len(beispiele)]
+        if key not in s.bilder:
+            raise BuildError(f"site.json: beispielbilder: {key} fehlt in bilder")
+        b = s.bilder[key]
+        img = picture_html(s.bild_src(key), {"width": b["w"], "height": b["h"], "alt": b["alt"], "loading": "lazy"})
+        after.append(f'''<section class="sec-tight beispiel"><div class="wrap">
+  <div class="head reveal">
+    <p class="label">Beispiel aus unserer Erfahrung</p>
+    <h2>So sieht unsere Arbeit aus</h2>
+    <p>Dieses Foto zeigt eine frühere Arbeit von uns, nicht in {esc(entry["name"])}. So räumen wir auch bei Ihnen auf. <a href="{ARBEITEN}.html#fruehere-arbeiten">Weitere Beispiele {ARR}</a></p>
+  </div>
+  <figure class="reveal beispiel-bild">{img}<figcaption>{esc(b["alt"])}</figcaption></figure>
+</div></section>''')
     preise = preis_section(ctx, slug, entry["name"]) if kind == "leistung" else None
     if preise:
         after.append(preise)

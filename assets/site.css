@@ -723,3 +723,6 @@ nav.links a{white-space:nowrap}
 .aktion{background:var(--accent);color:#fff;font-weight:700;font-size:.95rem;text-align:center}
 .aktion .wrap{padding-block:.55rem}
 .aktion a{color:#fff;text-decoration:underline;white-space:nowrap;margin-left:.35rem}
+.beispiel-bild{margin:0;max-width:760px;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.beispiel-bild img{display:block;width:100%;height:auto}
+.beispiel-bild figcaption{padding:12px 16px;font-size:.95rem}
