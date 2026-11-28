@@ -1,7 +1,8 @@
 /* Layout: Foto-Hero mit Laufband, dann klare Abschnitte; Signalorange nur für Handlungen. Bewegung: Hero beim Laden, sanfte Einblendung beim Scrollen, Hover an Karten und Buttons */
+/* Orange #c04a18 (statt #e2571c, 28.11.2026): weiße Knopfschrift 5,0:1, orange Links 5,5:1 auf --bg. Auf dunklen Fotos bleibt das hellere #e2571c (--accent-photo), dort ist es besser lesbar. Logo, Favicon und Wortmarke bleiben #e2571c. */
 :root{
   --bg:#f3f4f2; --surface:#ffffff; --ink:#1c2328; --muted:#5b656c; --line:#d5d9d6;
-  --accent:#e2571c; --accent-ink:#ffffff; --band:#1c2328; --band-ink:#eef0ee;
+  --accent:#c04a18; --accent-photo:#e2571c; --accent-ink:#ffffff; --band:#1c2328; --band-ink:#eef0ee;
   --on-photo:#ffffff; --photo-shade:rgba(12,16,19,.78);
   --draft:#fff3c4; --draft-ink:#5a4600;
   --header:rgba(255,255,255,.82);
@@ -14,11 +15,11 @@
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#14191c;--surface:#1c2328;--ink:#e8ebe9;--muted:#9aa4aa;--line:#2f383e;
-  --accent:#f2733a;--accent-ink:#14191c;--band:#0d1113;--band-ink:#e8ebe9;
+  --accent:#f2733a;--accent-photo:#f2733a;--accent-ink:#14191c;--band:#0d1113;--band-ink:#e8ebe9;
   --draft:#3a3210;--draft-ink:#f3e3a0;--header:rgba(20,25,28,.82);--shadow:0 18px 40px -18px rgba(0,0,0,.7);color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#14191c;--surface:#1c2328;--ink:#e8ebe9;--muted:#9aa4aa;--line:#2f383e;
-  --accent:#f2733a;--accent-ink:#14191c;--band:#0d1113;--band-ink:#e8ebe9;
+  --accent:#f2733a;--accent-photo:#f2733a;--accent-ink:#14191c;--band:#0d1113;--band-ink:#e8ebe9;
   --draft:#3a3210;--draft-ink:#f3e3a0;--header:rgba(20,25,28,.82);--shadow:0 18px 40px -18px rgba(0,0,0,.7);color-scheme:dark}
 
 *{box-sizing:border-box}
@@ -71,12 +72,12 @@ nav.links a:hover::after{transform:scaleX(1)}
 .hero h1{font-size:clamp(2.9rem,8vw,5.6rem);font-weight:800;text-transform:uppercase;max-width:14ch}
 .hero h1 .w{display:inline-block;animation:rise .8s var(--ease-out) both}
 .hero h1 .w:nth-child(2){animation-delay:.08s}.hero h1 .w:nth-child(3){animation-delay:.16s}.hero h1 .w:nth-child(4){animation-delay:.24s}.hero h1 .w:nth-child(5){animation-delay:.32s}
-.hero h1 em{font-style:normal;color:var(--accent)}
+.hero h1 em{font-style:normal;color:var(--accent-photo)}
 .hero .lead{max-width:36rem;font-size:1.2rem;color:rgba(255,255,255,.9);animation:rise .8s .3s var(--ease-out) both}
 .hero .ctas{display:flex;gap:var(--s2);flex-wrap:wrap;animation:rise .8s .4s var(--ease-out) both}
 .facts{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s2);animation:rise .8s .5s var(--ease-out) both}
 .facts span{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:999px;padding:.4rem .85rem;font-weight:600;font-size:.95rem}
-.facts svg{width:16px;height:16px;flex:none;stroke:var(--accent);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.facts svg{width:16px;height:16px;flex:none;stroke:var(--accent-photo);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 @keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
 
@@ -305,8 +306,8 @@ html.menu-open .fab{opacity:0;visibility:hidden;pointer-events:none}
 .subhero .lead{max-width:38rem;font-size:1.15rem;color:rgba(255,255,255,.9);animation:rise .8s .12s var(--ease-out) both}
 .subhero .ctas{display:flex;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s2);animation:rise .8s .22s var(--ease-out) both}
 .subhero .facts{margin-top:0;animation-delay:.32s}
-.subhero .erfahrung{display:flex;align-items:flex-start;gap:.55rem;max-width:38rem;padding:.6rem .9rem;border-left:3px solid var(--accent);background:rgba(12,16,19,.42);color:var(--on-photo);font-weight:600;font-size:1rem;line-height:1.45;animation:rise .8s .17s var(--ease-out) both}
-.subhero .erfahrung svg{width:18px;height:18px;flex:none;margin-top:.15rem;stroke:var(--accent);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.subhero .erfahrung{display:flex;align-items:flex-start;gap:.55rem;max-width:38rem;padding:.6rem .9rem;border-left:3px solid var(--accent-photo);background:rgba(12,16,19,.42);color:var(--on-photo);font-weight:600;font-size:1rem;line-height:1.45;animation:rise .8s .17s var(--ease-out) both}
+.subhero .erfahrung svg{width:18px;height:18px;flex:none;margin-top:.15rem;stroke:var(--accent-photo);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 
 /* Inhalt + mitlaufende Karte */
 .page{display:grid;gap:var(--s5);padding-block:var(--s6);align-items:start}
@@ -665,6 +666,7 @@ footer .firma .foot-eh a{color:var(--accent-text)}
 .minis .mini img[src$=".svg"]{background:var(--bg)}
 
 /* Farbwelten je Seitengruppe (data-farbe am body, aus build.py) – Logo bleibt orange */
+body[data-farbe]{--accent-photo:var(--accent)}
 body[data-farbe=blau]{--accent:#1f5fbf;--accent-ink:#fff}
 body[data-farbe=gruen]{--accent:#1f7a4d;--accent-ink:#fff}
 body[data-farbe=rot]{--accent:#c0352a;--accent-ink:#fff}
