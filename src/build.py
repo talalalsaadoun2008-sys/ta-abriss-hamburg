@@ -1565,7 +1565,7 @@ def render_content_page(ctx, c):
   <div class="head reveal">
     <p class="label">Beispiel aus unserer Erfahrung</p>
     <h2>So sieht unsere Arbeit aus</h2>
-    <p>Dieses Foto zeigt eine frühere Arbeit von uns, nicht in {esc(entry["name"])}. So räumen wir auch bei Ihnen auf. <a href="{ARBEITEN}.html#fruehere-arbeiten">Weitere Beispiele {ARR}</a></p>
+    <p>Dieses Foto zeigt eine frühere Arbeit von uns. So räumen wir auch bei Ihnen auf. <a href="{ARBEITEN}.html#fruehere-arbeiten">Weitere Beispiele {ARR}</a></p>
   </div>
   <figure class="reveal beispiel-bild">{img}<figcaption>{esc(b["alt"])}</figcaption></figure>
 </div></section>''')
