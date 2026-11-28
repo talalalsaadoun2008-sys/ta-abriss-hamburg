@@ -1,0 +1,6 @@
+# GitHub Pages: Die Seiten sind fertiges HTML ohne Front Matter und werden unverändert ausgeliefert.
+# Diese Datei sorgt nur dafür, dass Quelltext und interne Notizen nicht öffentlich abrufbar sind.
+exclude:
+  - src
+  - README.md
+  - .gitignore

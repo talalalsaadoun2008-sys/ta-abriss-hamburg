@@ -1473,7 +1473,7 @@ def render_content_page(ctx, c):
 
     side = f'''<aside class="side" aria-labelledby="side-h">
     <p class="label">Kostenlos &amp; unverbindlich</p>
-    <h2 id="side-h">Besichtigung anfragen</h2>
+    <h2 id="side-h">Termin vereinbaren</h2>
     <div class="lines">
       <div><span class="label">Telefon</span><strong><a href="tel:{esc(f["telefon_link"])}">{esc(f["telefon"])}</a></strong></div>
       <div><span class="label">E-Mail</span><strong><a href="mailto:{esc(f["email"])}">{esc(f["email"])}</a></strong></div>
