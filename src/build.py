@@ -1649,13 +1649,20 @@ def render_content_page(ctx, c):
         else:
             after.append(f'<section><div class="wrap">{alle}\n</div></section>')
 
+    # Fotoseite: eigene Galerie direkt unter den Kopf (erst Fotos, dann Text, dann frühere Arbeiten)
+    top = ""
+    if slug == ARBEITEN:
+        for i, a in enumerate(after):
+            if '<div class="galerie">' in a and 'id="fruehere-arbeiten"' not in a:
+                top = "\n\n" + after.pop(i)
+                break
     crumbs = crumbs_html([(n, h) for n, h, _ in trail] + [(entry["name"], None)])
     dazu = dazu_zeile(ctx, entry) if kind == "leistung" else dazu_zeile(ctx, lo_le, lo_bz) if kind == LEISTUNG_ORT else ""
     erfahrung = c.get("erfahrung") or (ctx.site.raw.get("erfahrung") or {}).get(kind, "")
     hero = subhero(ctx, c["image"], c["label"], c["h1"], c["lead"], c["facts"], dazu, erfahrung)
     body = "\n\n".join([
         render_header(ctx, slug, False, "#anfrage"),
-        '<main id="start">\n' + crumbs + "\n" + hero + '\n\n<div class="wrap page">\n  <div class="prose">\n    '
+        '<main id="start">\n' + crumbs + "\n" + hero + top + '\n\n<div class="wrap page">\n  <div class="prose">\n    '
         + "\n    ".join(secs) + "\n  </div>\n  " + side + "\n</div>\n\n" + "\n\n".join(after) + "\n</main>",
         render_footer(ctx, slug, False, "#anfrage"),
     ])

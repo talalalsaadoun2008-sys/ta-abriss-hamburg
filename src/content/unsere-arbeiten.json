@@ -92,6 +92,14 @@
       {
         "bild": "frueher-fertiggarage",
         "text": "Vorher und nachher: Fertiggarage aus Betonplatten abgerissen, die Bodenplatte bleibt stehen"
+      },
+      {
+        "bild": "frueher-kiesflaeche",
+        "text": "Vorher und nachher: Alter Betontrog von einer Kiesfläche entfernt"
+      },
+      {
+        "bild": "frueher-weg-bauabfall",
+        "text": "Vorher und nachher: Bauabfall und Säcke vom Weg neben dem Haus abgeholt"
       }
     ]
   },
