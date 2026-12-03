@@ -279,3 +279,18 @@ document.addEventListener('submit', function (e) {
   var bis = new Date(a.getAttribute('data-bis') + 'T23:59:59');
   if (new Date() > bis) a.remove();
 })();
+
+/* Werbefilm auf der Startseite: stumm in Schleife, wenn sichtbar (nicht bei Datensparen/weniger Bewegung/kleinem Handy); Knopf startet mit Ton */
+(function(){
+  var v=document.getElementById('tafilm'); if(!v) return;
+  var fig=v.closest('.hero-film'), btn=fig&&fig.querySelector('.film-ton');
+  var spar=(navigator.connection&&navigator.connection.saveData)||window.matchMedia('(prefers-reduced-motion: reduce)').matches||window.innerWidth<700;
+  if(!spar&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(e){ if(v.muted){ if(e.isIntersecting){v.play().catch(function(){})} else {v.pause()} } })},{threshold:.4}).observe(v);
+  }
+  if(btn) btn.addEventListener('click',function(){
+    v.muted=false; v.loop=false; v.controls=true; try{v.currentTime=0}catch(e){}
+    v.play().catch(function(){}); fig.classList.add('spielt');
+  });
+  v.addEventListener('ended',function(){ fig.classList.remove('spielt'); v.controls=false; v.muted=true; v.loop=true; });
+})();

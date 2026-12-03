@@ -737,3 +737,17 @@ nav.links a{white-space:nowrap}
 .soz-google{background:#fff;color:#4285F4;border:1px solid var(--line)}
 .contact .social-gross{display:flex;flex-direction:row;flex-wrap:wrap;gap:.6rem;margin:.35rem 0}
 .contact .social-gross .soz{display:inline-flex;width:auto;flex:0 0 auto;padding:0 1rem 0 .8rem;height:42px;font-size:1rem;text-decoration:none;color:#fff}
+
+/* Film im Kopf der Startseite, Stil wie im Werbefilm (orange Balken, Kapitälchen) */
+.hero-grid{align-items:center}
+.hero-text{display:grid;gap:var(--s4);min-width:0}
+.hero .hero-text h1{border-left:6px solid var(--accent-photo);padding-left:.35em}
+.hero-film{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#0c1013;box-shadow:0 30px 70px rgba(0,0,0,.45);aspect-ratio:16/9;animation:rise .9s .35s var(--ease-out) both}
+.hero-film video{display:block;width:100%;height:100%;object-fit:cover}
+.film-ton{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:.5rem;border:0;border-radius:999px;padding:.6rem 1.1rem;background:#e2571c;color:#fff;font:inherit;font-weight:800;letter-spacing:.02em;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.35);transition:transform .2s var(--ease-out),filter .2s}
+.film-ton:hover,.film-ton:focus-visible{transform:translateY(-2px);filter:brightness(1.08)}
+.film-play{font-size:.85em}
+.hero-film figcaption{position:absolute;right:14px;top:12px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.85);background:rgba(12,16,19,.55);padding:.25rem .6rem;border-radius:999px}
+.hero-film.spielt .film-ton,.hero-film.spielt figcaption{display:none}
+@media (min-width:1000px){.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);column-gap:clamp(2rem,4vw,4rem)}.hero .hero-text h1{font-size:clamp(2.8rem,5vw,4.6rem)}}
+@media (prefers-reduced-motion:reduce){.hero-film{animation:none}}
