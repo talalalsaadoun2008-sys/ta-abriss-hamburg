@@ -734,6 +734,7 @@ nav.links a{white-space:nowrap}
 .soz:hover,.soz:focus-visible{transform:translateY(-2px);filter:brightness(1.08)}
 .soz-facebook{background:#0866FF}
 .soz-tiktok{background:#000;box-shadow:-2px -2px 0 #25F4EE inset,2px 2px 0 #FE2C55 inset}
+.soz-instagram{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
 .soz-google{background:#fff;color:#4285F4;border:1px solid var(--line)}
 .contact .social-gross{display:flex;flex-direction:row;flex-wrap:wrap;gap:.6rem;margin:.35rem 0}
 .contact .social-gross .soz{display:inline-flex;width:auto;flex:0 0 auto;padding:0 1rem 0 .8rem;height:42px;font-size:1rem;text-decoration:none;color:#fff}

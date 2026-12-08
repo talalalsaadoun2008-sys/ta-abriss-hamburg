@@ -743,7 +743,12 @@ SOCIAL_SVG = {
 }
 
 
+INSTAGRAM_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" style="fill:currentColor;stroke:none"/></svg>'
+
+
 def social_icon(name):
+    if name == "instagram":
+        return INSTAGRAM_SVG
     return f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{SOCIAL_SVG[name]}"/></svg>'
 
 
@@ -756,6 +761,8 @@ def social_row(f):
         items.append(("facebook", f["facebook"], "Facebook"))
     if f.get("tiktok"):
         items.append(("tiktok", f["tiktok"], "TikTok"))
+    if f.get("instagram"):
+        items.append(("instagram", f["instagram"], "Instagram"))
     if not items:
         return ""
     links = "".join(f'<a class="soz soz-{n}" href="{esc(u)}" target="_blank" rel="noopener" aria-label="T&amp;A auf {t}" title="{t}">{social_icon(n)}</a>' for n, u, t in items)
