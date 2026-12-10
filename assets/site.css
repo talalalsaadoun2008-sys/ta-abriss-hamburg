@@ -768,3 +768,4 @@ nav.links a{white-space:nowrap}
 .stimmen .pin{width:1em;height:1em;vertical-align:-.15em;margin-right:.3em;fill:none;stroke:#C5221F;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .stimmen-note a,.stimme figcaption a{color:inherit;text-decoration:none}
 .stimmen-note a:hover,.stimme figcaption a:hover{text-decoration:underline}
+.gmap-stimmen{aspect-ratio:21/9;margin-top:1.4rem}@media (max-width:600px){.gmap-stimmen{aspect-ratio:4/5}}

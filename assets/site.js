@@ -243,7 +243,7 @@
   })();
   /* Google-Karte erst nach Klick laden: vorher keine Verbindung zu Google (Datenschutz) */
   (function(){
-    var box = document.getElementById('gmap'); if (!box) return;
+    Array.prototype.forEach.call(document.querySelectorAll('.gmap[data-src]'), function(box){
     var b = box.querySelector('button'); if (!b) return;
     b.addEventListener('click', function(){
       var f = document.createElement('iframe');
@@ -252,6 +252,7 @@
       f.setAttribute('allowfullscreen', '');
       f.referrerPolicy = 'no-referrer-when-downgrade';
       box.textContent = ''; box.classList.add('is-on'); box.appendChild(f);
+    });
     });
   })();
 })();
