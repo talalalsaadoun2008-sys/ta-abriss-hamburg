@@ -139,6 +139,7 @@ class Site:
         self.form_gruppen, self.form_unklar, self.form_options = self._formular(d)
         self.uebersicht = d.get("einsatzgebiet") or {}
         self.menue_umland = d.get("menue_umland", [])
+        self.nicht_im_menue = set(d.get("nicht_im_menue", []))  # Leistungsseiten bleiben online, nur nicht im Menü
         self.startseite_umland = d.get("startseite_umland", [])
         # Umland-Orte, die Google anzeigen soll. Alle anderen Umland-Seiten bleiben erreichbar, bekommen aber
         # <meta name="robots" content="noindex"> und stehen nicht in der sitemap.xml (fehlt die Liste: alle im Index).
@@ -658,7 +659,7 @@ def render_header(ctx, current, on_home, contact_href):
         items = [((ctx.home_link(a["anker"], on_home), False), a["kopfzeile"]) for a in s.anker if a.get("kopfzeile")]
     nav = "".join(f'<a href="{esc(h)}"{cur(c)}>{esc(t)}</a>' for (h, c), t in items)
     bars = '<span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>'
-    sub = f"<small>{esc(eine_hand(ctx))}</small>" if eine_hand(ctx) else ""  # nur ab 601 px sichtbar (site.css)
+    sub = "<small>Abbruchbetrieb aus Hamburg-Altona</small>"  # nur ab 601 px sichtbar (site.css); Profil statt Leistungszahl
     marke = s.firma["name"].removeprefix("T&A").strip()  # Schriftzug neben „T&A“, aus site.json
     out = []
     if ctx.preview:
@@ -700,7 +701,7 @@ def render_menu(ctx, current, on_home, contact_href):
     kombi = (f'<a class="menu-all" href="{KOMBI}.html"{cur(current == KOMBI)}>Alles aus einer Hand: Kombi-Pakete '
              f'<span aria-hidden="true">→</span></a>' if ctx.has(KOMBI) else "")
     groups = [
-        ("g-leist", "m-leist", "Leistungen", [page(x) for x in ctx.pages(s.leistungen)], "cols", kombi),
+        ("g-leist", "m-leist", "Leistungen", [page(x) for x in ctx.pages(s.leistungen) if x["slug"] not in s.nicht_im_menue], "cols", kombi),
         ("g-bez", "m-bez", "Abriss nach Bezirk", [page(x) for x in ctx.pages(s.bezirke)], "cols", ""),
         ("g-uml", "m-uml", "Umland", [page(s.entry[x]) for x in s.menue_umland if ctx.has(x)], "cols", alle),
         ("g-rat", "m-rat", "Ratgeber", [page(x) for x in ctx.pages(s.ratgeber) if x["slug"] != KOMBI], "", ""),
@@ -1932,10 +1933,10 @@ def home_zahlen(ctx):
     b = s.bezirke
     out = [f'  <li><a href="#gebiet"><b>{len(b)}</b> <span class="u">Bezirke</span> '
            f'<span class="t">in Hamburg, von {esc(b[0]["name"])} bis {esc(b[-1]["name"])}</span></a></li>']
-    n = len(ctx.pages(s.umland))
+    n = len([x for x in s.umland_im_index if ctx.has(x)])  # nur die nahen Orte zählen, nicht alle Ortsseiten
     if n:
         out.append(f'  <li><a href="{UEBERSICHT}.html#umland"><b>{n}</b> <span class="u">{"Ort" if n == 1 else "Orte"}</span> '
-                   f'<span class="t">im Hamburger Umland</span></a></li>')
+                   f'<span class="t">im direkten Hamburger Umland</span></a></li>')
     return "\n".join(out)
 
 
