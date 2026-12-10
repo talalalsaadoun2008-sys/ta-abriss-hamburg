@@ -307,6 +307,12 @@ class Site:
     def bild_url(self, key):
         return self.base + self.bild_src(key)
 
+    def og_bild(self, key):
+        """og:image mit Maßen und Alt-Text (Maße helfen WhatsApp/Facebook, die Vorschau schon beim ersten Teilen zu zeigen)."""
+        b = self.bilder[key]
+        return [("image", self.bild_url(key)), ("image:width", str(b["w"])), ("image:height", str(b["h"])),
+                ("image:alt", b["alt"])]
+
     def content_slugs(self):
         return [it["slug"] for it in self.leistungen + self.leistung_orte + self.bezirke + self.ratgeber + self.stadtteile
                 + self.umland]
@@ -1370,6 +1376,7 @@ def page_head(ctx, *, title, description, canonical=None, og=None, ld=(), noinde
     if og:
         for k, v in og:
             out.append(f'<meta property="og:{k}" content="{esc(v)}">')
+        out.append('<meta name="twitter:card" content="summary_large_image">')  # große Bildvorschau auch auf X
     out.append('<meta name="theme-color" content="#e2571c">')
     out += ICON_LINKS
     out += head_assets(ctx, extra_noindex=not noindex)
@@ -1456,7 +1463,7 @@ def render_content_page(ctx, c):
 
     og = [("type", "article" if kind == "ratgeber" and slug not in (KOMBI, ARBEITEN) else "website"), ("locale", "de_DE"),
           ("site_name", f["name"]), ("title", c["title"]), ("description", c["description"]),
-          ("image", s.bild_url(c["image"])), ("url", url)]
+          *s.og_bild(c["image"]), ("url", url)]
     meta = c["description"] + meta_suffix(s) if mit_haekchen(c) else c["description"]
     head = page_head(ctx, title=c["title"], description=meta, canonical=url, og=og, ld=ld, noindex=not s.im_index(slug))
 
@@ -1713,7 +1720,7 @@ def render_einsatzgebiet(ctx):
     url = s.url(UEBERSICHT)
     ld = [breadcrumb_ld([("Startseite", s.base), ("Einsatzgebiet", url)])]
     og = [("type", "website"), ("locale", "de_DE"), ("site_name", f["name"]), ("title", e["title"]),
-          ("description", e["description"]), ("image", s.bild_url("abriss")), ("url", url)]
+          ("description", e["description"]), *s.og_bild("abriss"), ("url", url)]
     head = page_head(ctx, title=e["title"], description=e["description"] + meta_suffix(s), canonical=url, og=og, ld=ld)
 
     def row(title_html, chips, sub=""):

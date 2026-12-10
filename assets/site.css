@@ -195,7 +195,18 @@ html{scroll-padding-bottom:calc(var(--fab-h) + 12px + env(safe-area-inset-bottom
   .fab .btn{padding:.6rem .4rem;font-size:.95rem;gap:.35rem}
   .fab-num{display:none}
 }
-@media print{.fab-bar{display:none}}
+/* Druckansicht: schwarz auf weiß (dunkle Bereiche und Text auf dem Titelfoto würden sonst unlesbar), ohne Titelfoto, Formular, Karte, Video und Menü; Antworten aufgeklappt */
+@media print{
+  .fab-bar,#f,.gmap,video,.burger,#menu,.header-cta,.hero .photo,.subhero .photo{display:none!important}
+  *,*::before,*::after{color:#000!important;background:transparent!important;box-shadow:none!important;text-shadow:none!important;-webkit-text-fill-color:#000!important}
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1!important;transform:none!important}
+  details>*{display:block!important}
+  details::details-content{content-visibility:visible!important;display:block!important;height:auto!important}
+  a[href^="tel:"]::after{content:""}
+  img{max-width:100%!important;break-inside:avoid}
+  h1,h2,h3{break-after:avoid}
+}
 
 /* Sanftes Einblenden beim Scrollen (Inhalt bleibt ohne Unterstützung sichtbar) */
 @supports (animation-timeline: view()){

@@ -106,11 +106,13 @@
     var wa = el('wa');
     if (wa) wa.addEventListener('click', function(){
       if (!valid()) return;
+      zaehle('formular-whatsapp');
       window.open('https://wa.me/4917632896617?text=' + encodeURIComponent(msg()), '_blank', 'noopener');
     });
     f.addEventListener('submit', function(e){
       e.preventDefault();
       if (!valid()) return;
+      zaehle('formular-abgeschickt');
       if (ok) { ok.hidden = false; ok.scrollIntoView({block: 'nearest'}); }
       location.href = 'mailto:info@ta-abriss-hamburg.de?subject=' + encodeURIComponent(['Anfrage Besichtigung', (f.getAttribute('data-page') || '').trim()].filter(Boolean).join(' – ')) + '&body=' + encodeURIComponent(msg());
     });
@@ -267,11 +269,10 @@ document.addEventListener('click', function (e) {
   else if (h.indexOf('mailto:') === 0) name = 'klick-email';
   if (name) window.goatcounter.count({ path: name, title: location.pathname, event: true });
 });
-document.addEventListener('submit', function (e) {
-  if (window.goatcounter && window.goatcounter.count && e.target.closest && e.target.closest('#anfrage')) {
-    window.goatcounter.count({ path: 'formular-abgeschickt', title: location.pathname, event: true });
-  }
-});
+/* Formular: „formular-abgeschickt“ (E-Mail) und „formular-whatsapp“ zählt zaehle() im Formular-Skript, erst nach erfolgreicher Prüfung */
+function zaehle(name) {
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: location.pathname, event: true });
+}
 
 /* Aktionsleiste nach dem Enddatum ausblenden */
 (function () {
