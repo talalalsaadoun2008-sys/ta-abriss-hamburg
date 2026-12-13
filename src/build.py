@@ -1809,6 +1809,7 @@ def render_llms(ctx):
          f"- Telefon und WhatsApp: {f['telefon']} ({f['telefon_schema']})",
          f"- E-Mail: {f['email']}",
          f"- Adresse: {f['strasse']}, {f['plz']} {f['ort']} (Altona)",
+         *([f"- Umsatzsteuer-Identifikationsnummer: {f['ust_id']}"] if f.get("ust_id") else []),
          "- Erreichbar: Montag bis Samstag, 8 bis 20 Uhr",
          f"- Website: {s.base}"] + ([f"- Google-Unternehmensprofil (Google Maps): {f['maps']}"] if f.get("maps") else []) + ["",
          "## So arbeiten wir", "",
@@ -1970,6 +1971,7 @@ def render_index(ctx):
         "name": f["name"], "alternateName": f.get("auch_genannt", []), "description": f["beschreibung"], "url": s.base, "image": s.bild_url("abriss"),
         "logo": s.base + "logo.png",
         "telephone": f["telefon_schema"], "email": f["email"],
+        **({"vatID": f["ust_id"]} if f.get("ust_id") else {}),  # USt-IdNr. (BZSt-Bescheid 03.12.2026)
         "address": ld_adresse(f),
         "founder": {"@type": "Person", "name": f["inhaber"]},
         "knowsAbout": [x["name"] for x in s.leistungen] + ["Rückbau", "Abriss in Hamburg"],
@@ -2086,7 +2088,7 @@ def check_nap(site, home_src, contents, warn):
         for x in sorted(bad):
             warn(f"{where}: Schreibweise '{x}' weicht von src/site.json ab (NAP: Name, Adresse, Telefon, E-Mail)")
     need = {"index.html": ("telefon", "email", "adresse"),
-            "src/legal/impressum.html": ("name", "inhaber", "strasse", "plz_ort", "telefon", "email"),
+            "src/legal/impressum.html": ("name", "inhaber", "strasse", "plz_ort", "telefon", "email", "ust_id"),
             "src/legal/datenschutz.html": ("name", "inhaber", "adresse", "telefon", "email")}
     werte = dict(f, adresse=f"{f['strasse']}, {f['plz']} {f['ort']}", plz_ort=f"{f['plz']} {f['ort']}")
     for where, keys in need.items():
