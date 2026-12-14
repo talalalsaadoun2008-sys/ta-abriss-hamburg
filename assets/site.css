@@ -780,3 +780,20 @@ nav.links a{white-space:nowrap}
 .stimmen-note a,.stimme figcaption a{color:inherit;text-decoration:none}
 .stimmen-note a:hover,.stimme figcaption a:hover{text-decoration:underline}
 .gmap-stimmen{aspect-ratio:21/9;margin-top:1.4rem}@media (max-width:600px){.gmap-stimmen{aspect-ratio:4/5}}
+
+/* Amtliche Zahlen je Ort („… in Zahlen“, aus src/ortsdaten.json) */
+.prose .ortszahlen dl.kz{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.6rem,1fr));gap:.45rem;margin:0 0 var(--s3)}
+.prose .ortszahlen dl.kz>div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.55rem .75rem}
+.prose .ortszahlen dt{font-size:.82rem;line-height:1.3;color:var(--muted)}
+.prose .ortszahlen dd{margin:.15rem 0 0;font-family:var(--f-display);font-weight:800;font-size:clamp(1.15rem,3.4vw,1.4rem);line-height:1.15}
+.prose .ortszahlen dd small{display:inline-block}
+.prose .ortszahlen dd small{font-family:var(--f-body);font-weight:400;font-size:.74rem;color:var(--muted);margin-left:.25rem}
+.prose .ortszahlen table.bj{width:100%;border-collapse:collapse;font-size:.92rem;margin:0 0 var(--s3)}
+.prose .ortszahlen table.bj caption{text-align:left;font-weight:700;padding-bottom:.4rem}
+.prose .ortszahlen table.bj th,.prose .ortszahlen table.bj td{padding:.28rem .45rem;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+.prose .ortszahlen table.bj thead th{font-size:.78rem;color:var(--muted);font-weight:600}
+.prose .ortszahlen table.bj .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.prose .ortszahlen table.bj td.balken{width:55%;white-space:nowrap;font-variant-numeric:tabular-nums}
+.prose .ortszahlen table.bj td.balken span{display:inline-block;vertical-align:middle;height:.62rem;margin-right:.45rem;background:var(--accent);border-radius:3px}
+.prose .ortszahlen .quelle{font-size:.82rem;color:var(--muted)}
+.prose .ortszahlen .quelle a{font-weight:500}

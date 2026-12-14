@@ -1,0 +1,7622 @@
+{
+ "hinweis": "Von src/gen_ortsseiten.py erzeugt, nicht von Hand ändern. im_index: [] = alle noindex, \"alle\" = alle in den Index, oder Liste mit Slugs.",
+ "im_index": [],
+ "stadtteile": [
+  {
+   "slug": "abriss-hamburg-allermoehe",
+   "name": "Allermöhe",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-alsterdorf",
+   "name": "Alsterdorf",
+   "bezirk": "abriss-hamburg-nord"
+  },
+  {
+   "slug": "abriss-hamburg-altengamme",
+   "name": "Altengamme",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-altona-altstadt",
+   "name": "Altona-Altstadt",
+   "bezirk": "abriss-hamburg-altona"
+  },
+  {
+   "slug": "abriss-hamburg-altona-nord",
+   "name": "Altona-Nord",
+   "bezirk": "abriss-hamburg-altona"
+  },
+  {
+   "slug": "abriss-hamburg-bergstedt",
+   "name": "Bergstedt",
+   "bezirk": "abriss-hamburg-wandsbek"
+  },
+  {
+   "slug": "abriss-hamburg-billbrook",
+   "name": "Billbrook",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-billwerder",
+   "name": "Billwerder",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-borgfelde",
+   "name": "Borgfelde",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-cranz",
+   "name": "Cranz",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-curslack",
+   "name": "Curslack",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-dulsberg",
+   "name": "Dulsberg",
+   "bezirk": "abriss-hamburg-nord"
+  },
+  {
+   "slug": "abriss-hamburg-duvenstedt",
+   "name": "Duvenstedt",
+   "bezirk": "abriss-hamburg-wandsbek"
+  },
+  {
+   "slug": "abriss-hamburg-eilbek",
+   "name": "Eilbek",
+   "bezirk": "abriss-hamburg-wandsbek"
+  },
+  {
+   "slug": "abriss-hamburg-eissendorf",
+   "name": "Eißendorf",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-finkenwerder",
+   "name": "Finkenwerder",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-francop",
+   "name": "Francop",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-fuhlsbuettel",
+   "name": "Fuhlsbüttel",
+   "bezirk": "abriss-hamburg-nord"
+  },
+  {
+   "slug": "abriss-hamburg-gross-borstel",
+   "name": "Groß Borstel",
+   "bezirk": "abriss-hamburg-nord"
+  },
+  {
+   "slug": "abriss-hamburg-gross-flottbek",
+   "name": "Groß Flottbek",
+   "bezirk": "abriss-hamburg-altona"
+  },
+  {
+   "slug": "abriss-hamburg-hafencity",
+   "name": "HafenCity",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-hamburg-altstadt",
+   "name": "Hamburg-Altstadt",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-hammerbrook",
+   "name": "Hammerbrook",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-harvestehude",
+   "name": "Harvestehude",
+   "bezirk": "abriss-hamburg-eimsbuettel"
+  },
+  {
+   "slug": "abriss-hamburg-hausbruch",
+   "name": "Hausbruch",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-heimfeld",
+   "name": "Heimfeld",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-hoheluft-ost",
+   "name": "Hoheluft-Ost",
+   "bezirk": "abriss-hamburg-nord"
+  },
+  {
+   "slug": "abriss-hamburg-hoheluft-west",
+   "name": "Hoheluft-West",
+   "bezirk": "abriss-hamburg-eimsbuettel"
+  },
+  {
+   "slug": "abriss-hamburg-hohenfelde",
+   "name": "Hohenfelde",
+   "bezirk": "abriss-hamburg-nord"
+  },
+  {
+   "slug": "abriss-hamburg-horn",
+   "name": "Horn",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-hummelsbuettel",
+   "name": "Hummelsbüttel",
+   "bezirk": "abriss-hamburg-wandsbek"
+  },
+  {
+   "slug": "abriss-hamburg-iserbrook",
+   "name": "Iserbrook",
+   "bezirk": "abriss-hamburg-altona"
+  },
+  {
+   "slug": "abriss-hamburg-kirchwerder",
+   "name": "Kirchwerder",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-kleiner-grasbrook",
+   "name": "Kleiner Grasbrook",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-langenbek",
+   "name": "Langenbek",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-lemsahl-mellingstedt",
+   "name": "Lemsahl-Mellingstedt",
+   "bezirk": "abriss-hamburg-wandsbek"
+  },
+  {
+   "slug": "abriss-hamburg-marienthal",
+   "name": "Marienthal",
+   "bezirk": "abriss-hamburg-wandsbek"
+  },
+  {
+   "slug": "abriss-hamburg-marmstorf",
+   "name": "Marmstorf",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-moorburg",
+   "name": "Moorburg",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-moorfleet",
+   "name": "Moorfleet",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-neuallermoehe",
+   "name": "Neuallermöhe",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-neuenfelde",
+   "name": "Neuenfelde",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-neuengamme",
+   "name": "Neuengamme",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-neuland",
+   "name": "Neuland",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-neustadt",
+   "name": "Neustadt",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-nienstedten",
+   "name": "Nienstedten",
+   "bezirk": "abriss-hamburg-altona"
+  },
+  {
+   "slug": "abriss-hamburg-ochsenwerder",
+   "name": "Ochsenwerder",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-ohlsdorf",
+   "name": "Ohlsdorf",
+   "bezirk": "abriss-hamburg-nord"
+  },
+  {
+   "slug": "abriss-hamburg-othmarschen",
+   "name": "Othmarschen",
+   "bezirk": "abriss-hamburg-altona"
+  },
+  {
+   "slug": "abriss-hamburg-reitbrook",
+   "name": "Reitbrook",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-roenneburg",
+   "name": "Rönneburg",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-rothenburgsort",
+   "name": "Rothenburgsort",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-rotherbaum",
+   "name": "Rotherbaum",
+   "bezirk": "abriss-hamburg-eimsbuettel"
+  },
+  {
+   "slug": "abriss-hamburg-sinstorf",
+   "name": "Sinstorf",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-spadenland",
+   "name": "Spadenland",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-st-georg",
+   "name": "St. Georg",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-steilshoop",
+   "name": "Steilshoop",
+   "bezirk": "abriss-hamburg-wandsbek"
+  },
+  {
+   "slug": "abriss-hamburg-sternschanze",
+   "name": "Sternschanze",
+   "bezirk": "abriss-hamburg-altona"
+  },
+  {
+   "slug": "abriss-hamburg-suelldorf",
+   "name": "Sülldorf",
+   "bezirk": "abriss-hamburg-altona"
+  },
+  {
+   "slug": "abriss-hamburg-tatenberg",
+   "name": "Tatenberg",
+   "bezirk": "abriss-hamburg-bergedorf"
+  },
+  {
+   "slug": "abriss-hamburg-tonndorf",
+   "name": "Tonndorf",
+   "bezirk": "abriss-hamburg-wandsbek"
+  },
+  {
+   "slug": "abriss-hamburg-uhlenhorst",
+   "name": "Uhlenhorst",
+   "bezirk": "abriss-hamburg-nord"
+  },
+  {
+   "slug": "abriss-hamburg-veddel",
+   "name": "Veddel",
+   "bezirk": "abriss-hamburg-mitte"
+  },
+  {
+   "slug": "abriss-hamburg-wellingsbuettel",
+   "name": "Wellingsbüttel",
+   "bezirk": "abriss-hamburg-wandsbek"
+  },
+  {
+   "slug": "abriss-hamburg-wilstorf",
+   "name": "Wilstorf",
+   "bezirk": "abriss-hamburg-harburg"
+  },
+  {
+   "slug": "abriss-hamburg-wohldorf-ohlstedt",
+   "name": "Wohldorf-Ohlstedt",
+   "bezirk": "abriss-hamburg-wandsbek"
+  }
+ ],
+ "umland": [
+  {
+   "slug": "abriss-bullenhausen",
+   "name": "Bullenhausen (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gross-moor",
+   "name": "Groß-Moor (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klein-moor",
+   "name": "Klein-Moor (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hagolt",
+   "name": "Hagolt (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ehestorf-rosengarten",
+   "name": "Ehestorf (Rosengarten)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-friesenwerdermoor",
+   "name": "Friesenwerdermoor (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-meckelfeld",
+   "name": "Meckelfeld (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-over",
+   "name": "Over (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-willinghusen",
+   "name": "Willinghusen (Barsbüttel)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-alvesen",
+   "name": "Alvesen (Rosengarten)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-egenbuettel",
+   "name": "Egenbüttel (Rellingen)",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klint-seevetal",
+   "name": "Klint (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-nienhoefen",
+   "name": "Nienhöfen (Halstenbek)",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-nincoperdeich",
+   "name": "Nincoperdeich (Neu Wulmstorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-weide-seevetal",
+   "name": "Weide (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-fleestedt",
+   "name": "Fleestedt (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-fleestedter-lohe",
+   "name": "Fleestedter Lohe (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gluesingen-seevetal",
+   "name": "Glüsingen (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gluesingerlohe",
+   "name": "Glüsingerlohe (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hinschendorf",
+   "name": "Hinschendorf (Reinbek)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hinterbrack",
+   "name": "Hinterbrack (Jork)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-leeswig",
+   "name": "Leeswig (Jork)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-metzendorf",
+   "name": "Metzendorf (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neuschoenningstedt",
+   "name": "Neuschönningstedt (Reinbek)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-pinnebergerdorf",
+   "name": "Pinnebergerdorf (Pinneberg)",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rosenweide",
+   "name": "Rosenweide (Stelle)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-seevenhausen",
+   "name": "Seevenhausen (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sottorf-rosengarten",
+   "name": "Sottorf (Rosengarten)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-stapelfeld",
+   "name": "Stapelfeld",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-thesdorf",
+   "name": "Thesdorf (Pinneberg)",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-waldenau-datum",
+   "name": "Waldenau-Datum (Pinneberg)",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-woxdorf",
+   "name": "Woxdorf (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wuhlenburg",
+   "name": "Wuhlenburg (Stelle)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-cronsberg",
+   "name": "Cronsberg (Reinbek)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-eggerstedt",
+   "name": "Eggerstedt (Pinneberg)",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-emmelndorf",
+   "name": "Emmelndorf (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-jehrden",
+   "name": "Jehrden (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-karoxbostel",
+   "name": "Karoxbostel (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-prahlsdorf",
+   "name": "Prahlsdorf (Reinbek)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-quellental",
+   "name": "Quellental (Pinneberg)",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schoenningstedt",
+   "name": "Schönningstedt (Reinbek)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-toetensen",
+   "name": "Tötensen (Rosengarten)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-westerhof",
+   "name": "Westerhof (Rosengarten)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-braak",
+   "name": "Braak",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-daerstorf",
+   "name": "Daerstorf (Neu Wulmstorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-fachenfelde",
+   "name": "Fachenfelde (Stelle)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-finkenreich",
+   "name": "Finkenreich (Neu Wulmstorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hittfeld",
+   "name": "Hittfeld (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hove",
+   "name": "Hove (Jork)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-koenigreich",
+   "name": "Königreich (Jork)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-maschen",
+   "name": "Maschen (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-moorende",
+   "name": "Moorende (Jork)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ovelgoennermoor",
+   "name": "Ovelgönnermoor (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-thieshope",
+   "name": "Thieshope (Brackel)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-weide-buxtehude",
+   "name": "Weide (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wulfsdorf",
+   "name": "Wulfsdorf (Ahrensburg)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wulmstorf",
+   "name": "Wulmstorf (Neu Wulmstorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-eddelsen",
+   "name": "Eddelsen (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-estebruegge",
+   "name": "Estebrügge (Jork)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hinteln",
+   "name": "Hinteln (Rosengarten)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hoisbuettel",
+   "name": "Hoisbüttel (Ammersbek)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kohlenhusen",
+   "name": "Kohlenhusen (Jork)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-langenrehm",
+   "name": "Langenrehm (Rosengarten)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ohe",
+   "name": "Ohe (Reinbek)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-plumuehlen",
+   "name": "Plumühlen (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schulau",
+   "name": "Schulau (Wedel)",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-achterdeich",
+   "name": "Achterdeich (Stelle)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brunsbek",
+   "name": "Brunsbek",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-freschenhausen",
+   "name": "Freschenhausen (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-friedrichsgabe",
+   "name": "Friedrichsgabe (Norderstedt)",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hoopte",
+   "name": "Hoopte (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ketzendorf",
+   "name": "Ketzendorf (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-krabbenkamp",
+   "name": "Krabbenkamp (Reinbek)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ardestorf",
+   "name": "Ardestorf (Neu Wulmstorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-elstorf-bachheide",
+   "name": "Elstorf-Bachheide (Neu Wulmstorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-emsen",
+   "name": "Emsen (Rosengarten)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-immenbeck",
+   "name": "Immenbeck (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klecken",
+   "name": "Klecken (Rosengarten)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ostmoor",
+   "name": "Ostmoor (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-stoeckte",
+   "name": "Stöckte (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-vogelsand",
+   "name": "Vogelsand (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-buellhorn",
+   "name": "Büllhorn (Stelle)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-eversen-heide",
+   "name": "Eversen-Heide (Appel)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-haue",
+   "name": "Haue (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kroeppelshagen-fahrendorf",
+   "name": "Kröppelshagen-Fahrendorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ladekop",
+   "name": "Ladekop (Jork)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-lueneburger-schanze",
+   "name": "Lüneburger Schanze (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neuenschleuse",
+   "name": "Neuenschleuse (Jork)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-quickborn-heide",
+   "name": "Quickborn-Heide (Quickborn)",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-westmoor",
+   "name": "Westmoor (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ziegelkamp-buxtehude",
+   "name": "Ziegelkamp (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-altkloster",
+   "name": "Altkloster (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ashausen",
+   "name": "Ashausen (Stelle)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-buensen",
+   "name": "Buensen (Buchholz in der Nordheide)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dammhausen",
+   "name": "Dammhausen (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dangersen",
+   "name": "Dangersen (Buchholz in der Nordheide)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-eickstueve",
+   "name": "Eickstüve (Rosengarten)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-eilendorf",
+   "name": "Eilendorf (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-friedrichsruh",
+   "name": "Friedrichsruh (Aumühle)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-harmstorf",
+   "name": "Harmstorf",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-lassroenne",
+   "name": "Laßrönne (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-mienenbuettel",
+   "name": "Mienenbüttel (Neu Wulmstorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ohlenbuettel",
+   "name": "Ohlenbüttel (Neu Wulmstorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ohlendorf",
+   "name": "Ohlendorf (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ramelsloh",
+   "name": "Ramelsloh (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rausdorf",
+   "name": "Rausdorf",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-witzhave",
+   "name": "Witzhave",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-appel",
+   "name": "Appel",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-elbstorf",
+   "name": "Elbstorf (Drage)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-grossensee",
+   "name": "Großensee",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hetlingen",
+   "name": "Hetlingen",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-luehe",
+   "name": "Lühe (Jork)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-pippensen",
+   "name": "Pippensen (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-stover-strand",
+   "name": "Stover Strand (Drage)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-daensen",
+   "name": "Daensen (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ellerhoop",
+   "name": "Ellerhoop",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-grevelau",
+   "name": "Grevelau (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gruenendeich",
+   "name": "Grünendeich",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-guderhandviertel",
+   "name": "Guderhandviertel",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-heimbruch",
+   "name": "Heimbruch (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-holtorfsloh",
+   "name": "Holtorfsloh (Seevetal)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-itzenbuettel",
+   "name": "Itzenbüttel (Jesteburg)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kayhude",
+   "name": "Kayhude",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lohof",
+   "name": "Lohof (Jesteburg)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-mittelnkirchen",
+   "name": "Mittelnkirchen",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-moisburg",
+   "name": "Moisburg",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-nettelberg",
+   "name": "Nettelberg (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-podendorf",
+   "name": "Podendorf (Moisburg)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-scharmbeck",
+   "name": "Scharmbeck (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-steinkirchen",
+   "name": "Steinkirchen",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-stove-drage",
+   "name": "Stove (Drage)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-appelbeck",
+   "name": "Appelbeck (Moisburg)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bilsen",
+   "name": "Bilsen",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-grande",
+   "name": "Grande",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hedendorf",
+   "name": "Hedendorf (Buxtehude)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hemdingen",
+   "name": "Hemdingen",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hohenhorn",
+   "name": "Hohenhorn",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-jersbek",
+   "name": "Jersbek",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klauenburg",
+   "name": "Klauenburg (Wenzendorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-meilsen",
+   "name": "Meilsen (Buchholz in der Nordheide)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neuenkirchen-stade",
+   "name": "Neuenkirchen",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-roydorf",
+   "name": "Roydorf (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schwinde",
+   "name": "Schwinde (Drage)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-toennhausen",
+   "name": "Tönnhausen (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wakendorf-ii",
+   "name": "Wakendorf II",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bevern",
+   "name": "Bevern",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-emmen",
+   "name": "Emmen (Hollenstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-haselau",
+   "name": "Haselau",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-henstedt",
+   "name": "Henstedt (Henstedt-Ulzburg)",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kuddewoerde",
+   "name": "Kuddewörde",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-marxen",
+   "name": "Marxen",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-nottensdorf",
+   "name": "Nottensdorf",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-roenne",
+   "name": "Rönne (Marschacht)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-seeth-ekholt",
+   "name": "Seeth-Ekholt",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-trelder-berg",
+   "name": "Trelder Berg (Buchholz in der Nordheide)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wenzendorf",
+   "name": "Wenzendorf",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brackel",
+   "name": "Brackel",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brumhagen",
+   "name": "Brumhagen (Buchholz in der Nordheide)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gross-nordende",
+   "name": "Groß Nordende",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-grundoldendorf",
+   "name": "Grundoldendorf (Apensen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hammoor",
+   "name": "Hammoor",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-haseldorf",
+   "name": "Haseldorf",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hunden",
+   "name": "Hunden (Drage)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kasseburg",
+   "name": "Kasseburg",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-luhdorf",
+   "name": "Luhdorf (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-mover",
+   "name": "Mover (Drage)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rahmstorf",
+   "name": "Rahmstorf (Regesbostel)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-staersbeck",
+   "name": "Staersbeck (Hollenstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-suerhop",
+   "name": "Suerhop (Buchholz in der Nordheide)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-todendorf",
+   "name": "Todendorf",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wohlesbostel",
+   "name": "Wohlesbostel (Hollenstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bliedersdorf",
+   "name": "Bliedersdorf",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brunstorf",
+   "name": "Brunstorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bullenkuhlen",
+   "name": "Bullenkuhlen",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-drestedt",
+   "name": "Drestedt",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-eichholz",
+   "name": "Eichholz (Marschacht)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-goldbeck",
+   "name": "Goldbeck (Beckdorf)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-groenwohld",
+   "name": "Grönwohld",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-heede",
+   "name": "Heede",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-langeln",
+   "name": "Langeln",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neuendeich",
+   "name": "Neuendeich",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-nienwohld",
+   "name": "Nienwohld",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sangenstedt",
+   "name": "Sangenstedt (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-seppensen",
+   "name": "Seppensen (Buchholz in der Nordheide)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-tangendorf",
+   "name": "Tangendorf (Toppenstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-worth",
+   "name": "Worth",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bahlburg",
+   "name": "Bahlburg (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-boetersheim",
+   "name": "Bötersheim (Kakenstorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dahmker",
+   "name": "Dahmker",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-daudieck",
+   "name": "Daudieck (Horneburg)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dollern",
+   "name": "Dollern",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hamfelde-lauenburg",
+   "name": "Hamfelde (Lauenburg)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hamwarde",
+   "name": "Hamwarde",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-holtorfsbostel",
+   "name": "Holtorfsbostel (Regesbostel)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kisdorferwohld",
+   "name": "Kisdorferwohld (Kisdorf)",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-luellau",
+   "name": "Lüllau (Jesteburg)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-oldershausen",
+   "name": "Oldershausen (Marschacht)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-regesbostel",
+   "name": "Regesbostel",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-tremsbuettel",
+   "name": "Tremsbüttel",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-twielenfleth",
+   "name": "Twielenfleth (Hollern-Twielenfleth)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wiedenhof",
+   "name": "Wiedenhof (Jesteburg)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wulfsen",
+   "name": "Wulfsen",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-agathenburg",
+   "name": "Agathenburg",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bokholt-hanredder",
+   "name": "Bokholt-Hanredder",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-drumbergen",
+   "name": "Drumbergen (Asendorf)",
+   "kreis": "Landkreis Diepholz",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-garstedt",
+   "name": "Garstedt",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-graff",
+   "name": "Graff (Kisdorf)",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hamfelde-stormarn",
+   "name": "Hamfelde",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hoepen-hanstedt",
+   "name": "Höpen (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-holm-seppensen",
+   "name": "Holm-Seppensen (Buchholz in der Nordheide)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kakenstorf",
+   "name": "Kakenstorf",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kruemmel",
+   "name": "Krümmel (Geesthacht)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-moehnsen",
+   "name": "Möhnsen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ochtmannsbruch",
+   "name": "Ochtmannsbruch (Hollenstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-quarrendorf",
+   "name": "Quarrendorf (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rottorf",
+   "name": "Rottorf (Winsen (Luhe))",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ruschwedel",
+   "name": "Ruschwedel (Harsefeld)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-thelstorf",
+   "name": "Thelstorf (Jesteburg)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-winsen-holstein",
+   "name": "Winsen (Holstein)",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bassenfleth",
+   "name": "Bassenfleth (Hollern-Twielenfleth)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-basthorst",
+   "name": "Basthorst",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gehege",
+   "name": "Gehege (Dohren)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-havekost",
+   "name": "Havekost",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-holvede",
+   "name": "Holvede (Halvesbostel)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-huettblek",
+   "name": "Hüttblek",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kollow",
+   "name": "Kollow",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lasbek",
+   "name": "Lasbek",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lohbergen",
+   "name": "Lohbergen (Tostedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-oering",
+   "name": "Oering",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-oersdorf",
+   "name": "Oersdorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schoenberg-lauenburg",
+   "name": "Schönberg",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-seester",
+   "name": "Seester",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bredenhorn",
+   "name": "Bredenhorn (Sauensiek)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dohren",
+   "name": "Dohren",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-grove",
+   "name": "Grove",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-handorf",
+   "name": "Handorf",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hollinde",
+   "name": "Hollinde (Heidenau)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-issendorf",
+   "name": "Issendorf (Harsefeld)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kammerbusch",
+   "name": "Kammerbusch (Sauensiek)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kattendorf",
+   "name": "Kattendorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-linau",
+   "name": "Linau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-melau",
+   "name": "Melau (Hollern-Twielenfleth)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-muehlenrade",
+   "name": "Mühlenrade",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neddernhof",
+   "name": "Neddernhof (Tostedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neritz",
+   "name": "Neritz",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-radbruch",
+   "name": "Radbruch",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-revenahe-kammerbusch",
+   "name": "Revenahe-Kammerbusch (Sauensiek)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-seestermuehe",
+   "name": "Seestermühe",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sievershuetten",
+   "name": "Sievershütten",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-stubbenhof",
+   "name": "Stubbenhof (Stade)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-weissenfelde",
+   "name": "Weißenfelde (Harsefeld)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wiershop",
+   "name": "Wiershop",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-woerme",
+   "name": "Wörme (Handeloh)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-buetlingen",
+   "name": "Bütlingen (Tespe)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-grabau",
+   "name": "Grabau",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gross-offenseth-aspern",
+   "name": "Groß Offenseth-Aspern",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-halvesbostel",
+   "name": "Halvesbostel",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hoeckel",
+   "name": "Höckel (Handeloh)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-horburg",
+   "name": "Horburg (Barum)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kampen-nuetzen",
+   "name": "Kampen (Nützen)",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-langeloh-tostedt",
+   "name": "Langeloh (Tostedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-lutzhorn",
+   "name": "Lutzhorn",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-raa-besenbek",
+   "name": "Raa-Besenbek",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-stuvenborn",
+   "name": "Stuvenborn",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-symphonie",
+   "name": "Symphonie (Hollern-Twielenfleth)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-todtgluesingen",
+   "name": "Todtglüsingen (Tostedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-avendorf",
+   "name": "Avendorf (Tespe)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-avensen",
+   "name": "Avensen (Heidenau)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-barum",
+   "name": "Barum",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-everstorf",
+   "name": "Everstorf (Heidenau)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-fuhlenhagen",
+   "name": "Fuhlenhagen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-guelzow",
+   "name": "Gülzow",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hoinkenbostel",
+   "name": "Hoinkenbostel (Welle)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-koethel-lauenburg",
+   "name": "Köthel (Lauenburg)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-koethel-stormarn",
+   "name": "Köthel",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-krukow",
+   "name": "Krukow",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neuendorf-b-elmshorn",
+   "name": "Neuendorf b. Elmshorn",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-nindorf-am-walde",
+   "name": "Nindorf am Walde (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-nuetzen",
+   "name": "Nützen",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-poelitz",
+   "name": "Pölitz",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ruempel",
+   "name": "Rümpel",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schiphorst",
+   "name": "Schiphorst",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schmachthagen",
+   "name": "Schmachthagen (Pölitz)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-seth",
+   "name": "Seth",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-struvenhuetten",
+   "name": "Struvenhütten",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-stubben",
+   "name": "Stubben",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wentorf",
+   "name": "Wentorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wiegersen",
+   "name": "Wiegersen (Sauensiek)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wittorf",
+   "name": "Wittorf",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wuestenhoefen",
+   "name": "Wüstenhöfen (Tostedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-abbenfleth",
+   "name": "Abbenfleth (Stade)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-altenmoor",
+   "name": "Altenmoor",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-barge",
+   "name": "Barge (Stade)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bockhorst-sauensiek",
+   "name": "Bockhorst (Sauensiek)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-einemhof",
+   "name": "Einemhof (Kirchgellersen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-elmenhorst-lauenburg",
+   "name": "Elmenhorst",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-garlstorf-harburg",
+   "name": "Garlstorf",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-goetzdorf",
+   "name": "Götzdorf (Stade)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-inzmuehlen",
+   "name": "Inzmühlen (Handeloh)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-koberg",
+   "name": "Koberg",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kopenkamp",
+   "name": "Kopenkamp (Stade)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neuendorf",
+   "name": "Neuendorf (Neuendorf b. Elmshorn)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sahms",
+   "name": "Sahms",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schmalfeld",
+   "name": "Schmalfeld",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schoelisch",
+   "name": "Schölisch (Stade)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schretstaken",
+   "name": "Schretstaken",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sirksfelde",
+   "name": "Sirksfelde",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-st-dionys",
+   "name": "St. Dionys (Barum)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-vierhoefen",
+   "name": "Vierhöfen",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wesel",
+   "name": "Wesel (Undeloh)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-goedenstorf",
+   "name": "Gödenstorf",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gross-niendorf",
+   "name": "Groß Niendorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-heidmoor",
+   "name": "Heidmoor",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-juliusburg",
+   "name": "Juliusburg",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kallmoor",
+   "name": "Kallmoor (Heidenau)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kampen-welle",
+   "name": "Kampen (Welle)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kamperlien",
+   "name": "Kamperlien (Welle)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-knick",
+   "name": "Knick (Otter)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-lobke",
+   "name": "Lobke (Salzhausen)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-luedershausen",
+   "name": "Lüdershausen (Brietlingen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-mechtersen",
+   "name": "Mechtersen",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-oelstorf",
+   "name": "Oelstorf (Salzhausen)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sandesneben",
+   "name": "Sandesneben",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schillingsbostel",
+   "name": "Schillingsbostel (Otter)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-welle",
+   "name": "Welle",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wistedt",
+   "name": "Wistedt",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-artlenburg",
+   "name": "Artlenburg",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-barnkrug",
+   "name": "Barnkrug (Drochtersen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bockhorst-stade",
+   "name": "Bockhorst (Stade)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-borstorf",
+   "name": "Borstorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-cordshagen",
+   "name": "Cordshagen (Welle)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gross-boden",
+   "name": "Groß Boden",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gross-pampau",
+   "name": "Groß Pampau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hahle",
+   "name": "Hahle (Stade)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-heiderfeld",
+   "name": "Heiderfeld (Leezen)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-kankelau",
+   "name": "Kankelau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-luenenspecken",
+   "name": "Lünenspecken (Fredenbeck)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-muessen",
+   "name": "Müssen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-otter",
+   "name": "Otter",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-quellen",
+   "name": "Quellen (Wistedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schaetzendorf",
+   "name": "Schätzendorf (Egestorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schnakenbek",
+   "name": "Schnakenbek",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-talkau",
+   "name": "Talkau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-tiefenbruch",
+   "name": "Tiefenbruch (Tostedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-travenbrueck",
+   "name": "Travenbrück",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wangelau",
+   "name": "Wangelau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wiepenkathen",
+   "name": "Wiepenkathen (Stade)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wohnste",
+   "name": "Wohnste",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brande-hoernerkirchen",
+   "name": "Brande-Hörnerkirchen",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-dachtmissen",
+   "name": "Dachtmissen (Reppenstedt)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-frankenmoor",
+   "name": "Frankenmoor (Bargstedt)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-fredesdorf",
+   "name": "Fredesdorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hartenholm",
+   "name": "Hartenholm",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hasenmoor",
+   "name": "Hasenmoor",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klein-pampau",
+   "name": "Klein Pampau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kollmar",
+   "name": "Kollmar",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kruezen",
+   "name": "Krüzen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-labenz",
+   "name": "Labenz",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-luechow",
+   "name": "Lüchow",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-luetau",
+   "name": "Lütau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-luhmuehlen",
+   "name": "Luhmühlen (Salzhausen)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-riepshof",
+   "name": "Riepshof (Otter)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sahrendorf",
+   "name": "Sahrendorf (Egestorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schuerensoehlen",
+   "name": "Schürensöhlen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schulendorf",
+   "name": "Schulendorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-undeloh",
+   "name": "Undeloh",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-walksfelde",
+   "name": "Walksfelde",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-westergellersen",
+   "name": "Westergellersen",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ahrenswohlde",
+   "name": "Ahrenswohlde (Ahlerstedt)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dauenhof",
+   "name": "Dauenhof (Westerhorn)",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-dreihausen",
+   "name": "Dreihausen (Tostedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-eyendorf",
+   "name": "Eyendorf",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-haddorf",
+   "name": "Haddorf (Stade)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kakerbeck",
+   "name": "Kakerbeck (Ahlerstedt)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kakerbeck-doosthof",
+   "name": "Kakerbeck-Doosthof (Ahlerstedt)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-moenkloh",
+   "name": "Mönkloh",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neversdorf",
+   "name": "Neversdorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-nusse",
+   "name": "Nusse",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-osterhorn",
+   "name": "Osterhorn",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-poggensee",
+   "name": "Poggensee",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ritzerau",
+   "name": "Ritzerau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sehmsdorf",
+   "name": "Sehmsdorf (Bad Oldesloe)",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sudermuehlen",
+   "name": "Sudermühlen (Egestorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-todesfelde",
+   "name": "Todesfelde",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-todtshorn",
+   "name": "Todtshorn (Otter)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-vaerloh",
+   "name": "Vaerloh (Heidenau)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-westerhorn",
+   "name": "Westerhorn",
+   "kreis": "Kreis Pinneberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bebensee",
+   "name": "Bebensee",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-duvensee",
+   "name": "Duvensee",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-freetz",
+   "name": "Freetz (Lengenbostel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-goseburg-zeltberg",
+   "name": "Goseburg-Zeltberg (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-grefenmoor",
+   "name": "Grefenmoor (Düdenbüttel)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-groenland",
+   "name": "Grönland (Sommerland)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-heimbuch",
+   "name": "Heimbuch (Undeloh)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hohenfelde-steinburg",
+   "name": "Hohenfelde",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kalbe",
+   "name": "Kalbe",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klein-wangersen",
+   "name": "Klein Wangersen (Ahlerstedt)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klinkrade",
+   "name": "Klinkrade",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kuekels",
+   "name": "Kükels",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-meddewade",
+   "name": "Meddewade",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ottermoor",
+   "name": "Ottermoor (Otter)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-poetrau",
+   "name": "Pötrau (Büchen)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-putensen",
+   "name": "Putensen (Salzhausen)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-roendahl",
+   "name": "Röndahl (Salzhausen)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-siebenbaeumen",
+   "name": "Siebenbäumen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sommerland",
+   "name": "Sommerland",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-tramm",
+   "name": "Tramm",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-vierden",
+   "name": "Vierden",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-weddelbrook",
+   "name": "Weddelbrook",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-weissenmoor-duedenbuettel",
+   "name": "Weißenmoor (Düdenbüttel)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-westerau",
+   "name": "Westerau",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wuemmegrund",
+   "name": "Wümmegrund (Otter)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-baelau",
+   "name": "Bälau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bark",
+   "name": "Bark",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-basedow",
+   "name": "Basedow",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bergrade",
+   "name": "Bergrade (Duvensee)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-brest",
+   "name": "Brest",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-buchhorst",
+   "name": "Buchhorst",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hitzhusen",
+   "name": "Hitzhusen",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kreideberg",
+   "name": "Kreideberg (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-lauenburg",
+   "name": "Lauenburg (Lauenburg/ Elbe)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lengenbostel",
+   "name": "Lengenbostel",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ritsch",
+   "name": "Ritsch (Drochtersen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ritschermoor",
+   "name": "Ritschermoor (Drochtersen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-roseburg",
+   "name": "Roseburg",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-siebeneichen",
+   "name": "Siebeneichen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-tiste",
+   "name": "Tiste",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wakendorf-i",
+   "name": "Wakendorf I",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-weststadt",
+   "name": "Weststadt (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-witzeeze",
+   "name": "Witzeeze",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wohlerst",
+   "name": "Wohlerst (Brest)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wuemme",
+   "name": "Wümme (Wistedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-altstadt",
+   "name": "Altstadt (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-aspe-kutenholz",
+   "name": "Aspe (Kutenholz)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bimoehlen",
+   "name": "Bimöhlen",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-breitenfelde",
+   "name": "Breitenfelde",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-dalldorf",
+   "name": "Dalldorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-doehle",
+   "name": "Döhle (Egestorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-duedenbuettel",
+   "name": "Düdenbüttel",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-echem",
+   "name": "Echem",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gauensiek",
+   "name": "Gauensiek (Drochtersen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-heiligenthal",
+   "name": "Heiligenthal (Südergellersen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-herzhorn",
+   "name": "Herzhorn",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hingstheide",
+   "name": "Hingstheide",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hornbek",
+   "name": "Hornbek",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ippensen",
+   "name": "Ippensen (Vierden)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klein-ippensen",
+   "name": "Klein Ippensen (Vierden)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-koenigsmoor",
+   "name": "Königsmoor",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kohlenhausen",
+   "name": "Kohlenhausen (Ahlerstedt)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-luene",
+   "name": "Lüne (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-luene-moorfeld",
+   "name": "Lüne-Moorfeld (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-mittelfeld",
+   "name": "Mittelfeld (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-panten",
+   "name": "Panten",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-raven",
+   "name": "Raven (Soderstorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schwissel",
+   "name": "Schwissel",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-suedergellersen",
+   "name": "Südergellersen",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wangersen",
+   "name": "Wangersen (Ahlerstedt)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wilsede",
+   "name": "Wilsede (Bispingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-woltersdorf",
+   "name": "Woltersdorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bahrenhof",
+   "name": "Bahrenhof",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-barnitz",
+   "name": "Barnitz",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-dreggers",
+   "name": "Dreggers",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-duechelsdorf",
+   "name": "Düchelsdorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-elskop",
+   "name": "Elskop",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-engelbrechtsche-wildnis",
+   "name": "Engelbrechtsche Wildnis",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-feldhorst",
+   "name": "Feldhorst",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-fitzen",
+   "name": "Fitzen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-foehrden-barl",
+   "name": "Föhrden-Barl",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-fuhlendorf",
+   "name": "Fuhlendorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gauensiekermoor",
+   "name": "Gauensiekermoor (Drochtersen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-grevenkop",
+   "name": "Grevenkop",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-grinau",
+   "name": "Grinau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gross-sittensen",
+   "name": "Groß Sittensen (Sittensen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hagenaher-furth",
+   "name": "Hagenaher Furth (Fredenbeck)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-heinbockel",
+   "name": "Heinbockel",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kastorf",
+   "name": "Kastorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klein-reith",
+   "name": "Klein Reith (Brest)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kuehsen",
+   "name": "Kühsen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lanze",
+   "name": "Lanze",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-moezen",
+   "name": "Mözen",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neu-lankau",
+   "name": "Neu-Lankau (Lankau)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rethwisch",
+   "name": "Rethwisch",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rolfsen",
+   "name": "Rolfsen (Soderstorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rotes-feld",
+   "name": "Rotes Feld (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sassendorf",
+   "name": "Sassendorf (Hohnstorf (Elbe))",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schuetzenplatz",
+   "name": "Schützenplatz (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-suederau",
+   "name": "Süderau",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-traventhal",
+   "name": "Traventhal",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wesseloh",
+   "name": "Wesseloh (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wittenborn",
+   "name": "Wittenborn",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wulfsmoor",
+   "name": "Wulfsmoor",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-zweedorf",
+   "name": "Zweedorf (Schwanheide)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-alt-moelln",
+   "name": "Alt-Mölln",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bickhusen",
+   "name": "Bickhusen (Nostorf)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-bockelsberg",
+   "name": "Bockelsberg (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bredenbeck",
+   "name": "Bredenbeck (Brest)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-broethen",
+   "name": "Bröthen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-buehnsdorf",
+   "name": "Bühnsdorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-evendorf",
+   "name": "Evendorf (Egestorf)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gauensiekersand",
+   "name": "Gauensiekersand (Drochtersen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-grambek",
+   "name": "Grambek",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-guester",
+   "name": "Güster",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hagen",
+   "name": "Hagen",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-haverbeck",
+   "name": "Haverbeck (Bispingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hoegersdorf",
+   "name": "Högersdorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hoerpel",
+   "name": "Hörpel (Bispingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klein-meckelsen",
+   "name": "Klein Meckelsen",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klein-sittensen",
+   "name": "Klein Sittensen (Sittensen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neu-hagen",
+   "name": "Neu Hagen (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-niederhaverbeck",
+   "name": "Niederhaverbeck (Bispingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-niendorf-bei-berkenthin",
+   "name": "Niendorf bei Berkenthin",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-oberhaverbeck",
+   "name": "Oberhaverbeck (Bispingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-reith",
+   "name": "Reith (Brest)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sierksrade",
+   "name": "Sierksrade",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wetzen",
+   "name": "Wetzen (Oldendorf (Luhe))",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wilschenbruch",
+   "name": "Wilschenbruch (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-auufer",
+   "name": "Auufer",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-barfoerde",
+   "name": "Barförde (Hittbergen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-blomesche-wildnis",
+   "name": "Blomesche Wildnis",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-engelschoff",
+   "name": "Engelschoff",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-etzen",
+   "name": "Etzen (Amelinghausen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-farven",
+   "name": "Farven",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-goeldenitz",
+   "name": "Göldenitz",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-grevenhorn",
+   "name": "Grevenhorn (Lüdersburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gross-schenkenberg",
+   "name": "Groß Schenkenberg",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hittbergen",
+   "name": "Hittbergen",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kaltenmoor",
+   "name": "Kaltenmoor (Lüneburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klein-gladebruegge",
+   "name": "Klein Gladebrügge",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klein-wesenberg",
+   "name": "Klein Wesenberg",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lankau",
+   "name": "Lankau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-luedersburg",
+   "name": "Lüdersburg",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-marxen-am-berge",
+   "name": "Marxen am Berge (Oldendorf (Luhe))",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-moordiek",
+   "name": "Moordiek",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-moordorf",
+   "name": "Moordorf (Westermoor)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neuenbrook",
+   "name": "Neuenbrook",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neuengoers",
+   "name": "Neuengörs",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-nutzfelde",
+   "name": "Nutzfelde (Scharnebeck)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ochsenpohl",
+   "name": "Ochsenpohl (Himmelpforten)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-oldendorf-luhe",
+   "name": "Oldendorf (Luhe)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-reinsehlen",
+   "name": "Reinsehlen (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rullstorf",
+   "name": "Rullstorf",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-steddorf-heeslingen",
+   "name": "Steddorf (Heeslingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-volkwardingen",
+   "name": "Volkwardingen (Bispingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wesenberg",
+   "name": "Wesenberg",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wiemersdorf",
+   "name": "Wiemersdorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-baaste",
+   "name": "Baaste (Farven)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-behlendorf",
+   "name": "Behlendorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bliestorf",
+   "name": "Bliestorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bockelkathen",
+   "name": "Bockelkathen (Lüdersburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-boitzenbostel",
+   "name": "Boitzenbostel (Heeslingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-daegeling",
+   "name": "Dägeling",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-fahrenkrug",
+   "name": "Fahrenkrug",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-goettin",
+   "name": "Göttin",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gross-meckelsen",
+   "name": "Groß Meckelsen",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gross-weeden",
+   "name": "Groß Weeden (Rondeshagen)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hamersen",
+   "name": "Hamersen",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-heidekamp",
+   "name": "Heidekamp",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-heidmuehlen",
+   "name": "Heidmühlen",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-juergenstorf",
+   "name": "Jürgenstorf (Lüdersburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-krautsand",
+   "name": "Krautsand (Drochtersen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-krempdorf",
+   "name": "Krempdorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kronsmoor",
+   "name": "Kronsmoor",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kuhla",
+   "name": "Kuhla (Himmelpforten)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neukuhla",
+   "name": "Neukuhla (Himmelpforten)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-nostorf",
+   "name": "Nostorf",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-quarnstedt",
+   "name": "Quarnstedt",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rensdorf",
+   "name": "Rensdorf (Nostorf)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-soderstorf",
+   "name": "Soderstorf",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-stemmen",
+   "name": "Stemmen",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-vahlde",
+   "name": "Vahlde",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wense",
+   "name": "Wense (Heeslingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-westermoor",
+   "name": "Westermoor",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-willahermoor",
+   "name": "Willahermoor (Heinbockel)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wittenbergen",
+   "name": "Wittenbergen",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wohlenbuettel",
+   "name": "Wohlenbüttel (Oldendorf (Luhe))",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ahrenschulter",
+   "name": "Ahrenschulter (Lüdersburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-albsfelde",
+   "name": "Albsfelde",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-armstedt",
+   "name": "Armstedt",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-boitzen",
+   "name": "Boitzen (Heeslingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-borsfleth",
+   "name": "Borsfleth",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-borstel",
+   "name": "Borstel",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-breitenberg",
+   "name": "Breitenberg",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-breitenburg",
+   "name": "Breitenburg",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-dehnsen",
+   "name": "Dehnsen (Amelinghausen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dornbusch",
+   "name": "Dornbusch (Drochtersen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-droegennindorf",
+   "name": "Drögennindorf (Betzendorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gehrum",
+   "name": "Gehrum (Boizenburg/ Elbe)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-hoepen-schneverdingen",
+   "name": "Höpen (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-insel",
+   "name": "Insel (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-moorgarten",
+   "name": "Moorgarten (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neu-juergenstorf",
+   "name": "Neu-Jürgenstorf (Lüdersburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neulannermoor",
+   "name": "Neulannermoor (Engelschoff)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-osterboitzen",
+   "name": "Osterboitzen (Heeslingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-osterwede-schneverdingen",
+   "name": "Osterwede (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rehhorst",
+   "name": "Rehhorst",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rondeshagen",
+   "name": "Rondeshagen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rothenhausen",
+   "name": "Rothenhausen (Groß Schenkenberg)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schwanheide",
+   "name": "Schwanheide",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-sottorf-amelinghausen",
+   "name": "Sottorf (Amelinghausen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-weede",
+   "name": "Weede",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wendewisch",
+   "name": "Wendewisch (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-boltersen",
+   "name": "Boltersen (Rullstorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-burweg",
+   "name": "Burweg",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-byhusen",
+   "name": "Byhusen (Farven)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dornbuschermoor",
+   "name": "Dornbuschermoor (Drochtersen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hardebek",
+   "name": "Hardebek",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hasenkrug",
+   "name": "Hasenkrug",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-heinsen",
+   "name": "Heinsen (Embsen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kollmoor",
+   "name": "Kollmoor",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-leisterfoerde",
+   "name": "Leisterförde (Greven)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-muensterdorf",
+   "name": "Münsterdorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schackendorf",
+   "name": "Schackendorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-stipsdorf",
+   "name": "Stipsdorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-streitheide",
+   "name": "Streitheide (Boizenburg/ Elbe)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-volkensen",
+   "name": "Volkensen (Elsdorf)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-weertzen",
+   "name": "Weertzen (Heeslingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wendisch-evern",
+   "name": "Wendisch Evern",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-willah",
+   "name": "Willah (Heinbockel)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-anderlingen",
+   "name": "Anderlingen",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-besenthal",
+   "name": "Besenthal",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-borstel-in-der-kuhle",
+   "name": "Borstel in der Kuhle (Bispingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bossel",
+   "name": "Bossel (Burweg)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brunsmark",
+   "name": "Brunsmark",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-fredeburg",
+   "name": "Fredeburg",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-giesensdorf",
+   "name": "Giesensdorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-grossenwede",
+   "name": "Großenwede (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hamberge",
+   "name": "Hamberge",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-heidekrug",
+   "name": "Heidekrug (Gresse)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-helvesiek",
+   "name": "Helvesiek",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hof-bockheber",
+   "name": "Hof Bockheber (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-huetzel",
+   "name": "Hützel (Bispingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klein-roennau",
+   "name": "Klein Rönnau",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klempau",
+   "name": "Klempau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kolkhagen",
+   "name": "Kolkhagen (Barnstedt)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-krempermoor",
+   "name": "Krempermoor",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kronsforde",
+   "name": "Kronsforde (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-krummesse",
+   "name": "Krummesse",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kulpin",
+   "name": "Kulpin",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-langenlehsten",
+   "name": "Langenlehsten",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-latendorf",
+   "name": "Latendorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lehmrade",
+   "name": "Lehmrade",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lohbarbek",
+   "name": "Lohbarbek",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-malstedt",
+   "name": "Malstedt (Deinstedt)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-muehlenbarbek",
+   "name": "Mühlenbarbek",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-oelixdorf",
+   "name": "Oelixdorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-steinbeck-an-der-luhe",
+   "name": "Steinbeck an der Luhe (Bispingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-stoerkathen",
+   "name": "Störkathen",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-vier",
+   "name": "Vier (Boizenburg/ Elbe)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-zarpen",
+   "name": "Zarpen",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-adiek",
+   "name": "Adiek (Heeslingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bahrenfleth",
+   "name": "Bahrenfleth",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-betzendorf",
+   "name": "Betzendorf",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-geschendorf",
+   "name": "Geschendorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gross-disnack",
+   "name": "Groß Disnack",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gross-roennau",
+   "name": "Groß Rönnau",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-grossenwoerden",
+   "name": "Großenwörden",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gudow",
+   "name": "Gudow",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-harmsdorf",
+   "name": "Harmsdorf",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-heilshoop",
+   "name": "Heilshoop",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hof-moehr",
+   "name": "Hof Möhr (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-holtorf",
+   "name": "Holtorf (Betzendorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kleinwoerden",
+   "name": "Kleinwörden (Hechthausen)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-metlitz",
+   "name": "Metlitz (Boizenburg/ Elbe)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-negernboetel",
+   "name": "Negernbötel",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neulandermoor",
+   "name": "Neulandermoor (Wischhafen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-oelkershusen",
+   "name": "Oelkershusen (Anderlingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rosdorf",
+   "name": "Rosdorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ruespel",
+   "name": "Rüspel (Elsdorf)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sassenholz",
+   "name": "Sassenholz (Heeslingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schieren",
+   "name": "Schieren",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wewelsfleth",
+   "name": "Wewelsfleth",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-winseldorf",
+   "name": "Winseldorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wisch-hechthausen",
+   "name": "Wisch (Hechthausen) (Hechthausen)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-zahrensen",
+   "name": "Zahrensen (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ehlbeck",
+   "name": "Ehlbeck (Rehlingen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-einhaus",
+   "name": "Einhaus",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-estorf",
+   "name": "Estorf",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-fitzbek",
+   "name": "Fitzbek",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gluesingen-betzendorf",
+   "name": "Glüsingen (Betzendorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gresse",
+   "name": "Gresse",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-hamelwoerden",
+   "name": "Hamelwörden (Wischhafen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-heiligenstedtenerkamp",
+   "name": "Heiligenstedtenerkamp",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-koppel",
+   "name": "Koppel (Hechthausen)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kranenburg",
+   "name": "Kranenburg",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-luettenmark",
+   "name": "Lüttenmark (Greven)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-neu-neetze",
+   "name": "Neu Neetze (Neetze)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-oeschebuettel",
+   "name": "Oeschebüttel",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ostervesede",
+   "name": "Ostervesede (Scheeßel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-pietz",
+   "name": "Pietz (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rehlingen",
+   "name": "Rehlingen",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rehrhof",
+   "name": "Rehrhof (Rehlingen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-reinstorf",
+   "name": "Reinstorf",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schmilau",
+   "name": "Schmilau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schwartow",
+   "name": "Schwartow (Boizenburg/ Elbe)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-sothel",
+   "name": "Sothel (Scheeßel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-strukdorf",
+   "name": "Strukdorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-twistenbostel",
+   "name": "Twistenbostel (Heeslingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-volkstorf",
+   "name": "Volkstorf (Vastorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-willenscharen",
+   "name": "Willenscharen",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-altendorf",
+   "name": "Altendorf (Osten)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-badekow",
+   "name": "Badekow (Gresse)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-badendorf",
+   "name": "Badendorf",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-barnstedt",
+   "name": "Barnstedt",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-behrste",
+   "name": "Behrste (Estorf)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-beidenfleth",
+   "name": "Beidenfleth",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bockum",
+   "name": "Bockum (Rehlingen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-buchholz-lauenburg",
+   "name": "Buchholz",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-deinstedt",
+   "name": "Deinstedt",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-diersbuettel",
+   "name": "Diersbüttel (Rehlingen)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ehestorf-elsdorf",
+   "name": "Ehestorf (Elsdorf)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-elm",
+   "name": "Elm (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gruenhagen",
+   "name": "Grünhagen (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-heber",
+   "name": "Heber (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klint-oste",
+   "name": "Klint (Oste) (Hechthausen)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-luebeck-moisling",
+   "name": "Lübeck-Moisling (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-luenzen",
+   "name": "Lünzen (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-pogeez",
+   "name": "Pogeez",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rade",
+   "name": "Rade",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-radegast",
+   "name": "Radegast (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-roenndeich",
+   "name": "Rönndeich (Großenwörden)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schlotfeld",
+   "name": "Schlotfeld",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-tellmer",
+   "name": "Tellmer (Betzendorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wenkeloh",
+   "name": "Wenkeloh (Scheeßel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-westerrade",
+   "name": "Westerrade",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wiersdorf",
+   "name": "Wiersdorf (Heeslingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bahlendorf",
+   "name": "Bahlendorf (Boizenburg/ Elbe)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-bornberg",
+   "name": "Bornberg (Hechthausen)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-daldorf",
+   "name": "Daldorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-eitzen-i",
+   "name": "Eitzen I (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-genin",
+   "name": "Genin (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gothmann",
+   "name": "Gothmann (Boizenburg/ Elbe)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-graepel",
+   "name": "Gräpel (Estorf)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-greven",
+   "name": "Greven",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-gross-steinrade",
+   "name": "Groß Steinrade (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-haassel",
+   "name": "Haaßel (Selsingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hesedorf-bremervoerde",
+   "name": "Hesedorf (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hodorf",
+   "name": "Hodorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hohenbostel",
+   "name": "Hohenbostel (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-horndorf-reinstorf",
+   "name": "Horndorf (Reinstorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-krems-ii",
+   "name": "Krems II",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-laumuehlen",
+   "name": "Laumühlen (Hechthausen)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-lockstedt",
+   "name": "Lockstedt",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-moenkhagen",
+   "name": "Mönkhagen",
+   "kreis": "Kreis Stormarn",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-roemnitz",
+   "name": "Römnitz",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rohlstorf",
+   "name": "Rohlstorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sarlhusen",
+   "name": "Sarlhusen",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schoenboecken",
+   "name": "Schönböcken (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schuelern",
+   "name": "Schülern (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sethlerhemm",
+   "name": "Sethlerhemm (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-vastorf",
+   "name": "Vastorf",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wennekath",
+   "name": "Wennekath (Thomasburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-westervesede",
+   "name": "Westervesede (Scheeßel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wulfstorf",
+   "name": "Wulfstorf (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-arpsdorf",
+   "name": "Arpsdorf",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-aspe-zeven",
+   "name": "Aspe (Zeven) (Zeven)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-badenhorst",
+   "name": "Badenhorst (Elsdorf)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-baek",
+   "name": "Bäk",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bahlen",
+   "name": "Bahlen (Boizenburg/ Elbe)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-bekmuende",
+   "name": "Bekmünde",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-beverbeck",
+   "name": "Beverbeck (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-blunk",
+   "name": "Blunk",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-bockhorst-elsdorf",
+   "name": "Bockhorst (Elsdorf)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brauel-zeven",
+   "name": "Brauel (Zeven)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-buntekuh",
+   "name": "Buntekuh (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-campow",
+   "name": "Campow (Utecht)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-elmerdamm",
+   "name": "Elmerdamm (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-grauen",
+   "name": "Grauen (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gross-sarau",
+   "name": "Groß Sarau",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-heiligenstedten",
+   "name": "Heiligenstedten",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hof-gallin",
+   "name": "Hof-Gallin (Gallin)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-hollenbek",
+   "name": "Hollenbek",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-langeloh-schneverdingen",
+   "name": "Langeloh (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-osten",
+   "name": "Osten",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-parnewinkel",
+   "name": "Parnewinkel (Selsingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ploenjeshausen",
+   "name": "Plönjeshausen (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-pronstorf",
+   "name": "Pronstorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rohstorf",
+   "name": "Rohstorf (Vastorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sterley",
+   "name": "Sterley",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-stoerdorf",
+   "name": "Stördorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-timmerloh",
+   "name": "Timmerloh (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wensin",
+   "name": "Wensin",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-basbeck",
+   "name": "Basbeck (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bockel-bremervoerde",
+   "name": "Bockel (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brokdorf",
+   "name": "Brokdorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ehndorf",
+   "name": "Ehndorf",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-freisenburg",
+   "name": "Freisenburg (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gallin",
+   "name": "Gallin",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-groeps",
+   "name": "Gröps (Schneverdingen)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hennstedt",
+   "name": "Hennstedt",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ihlbeck",
+   "name": "Ihlbeck (Lamstedt)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-isensee",
+   "name": "Isensee (Osten)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kleinburg",
+   "name": "Kleinburg (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-luebeck-st-lorenz",
+   "name": "Lübeck-St. Lorenz (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-mechow",
+   "name": "Mechow",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-muehlenreihe",
+   "name": "Mühlenreihe (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neu-guelze",
+   "name": "Neu Gülze",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-nieder-ochtenhausen",
+   "name": "Nieder Ochtenhausen (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ostendorf",
+   "name": "Ostendorf (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-padenstedt",
+   "name": "Padenstedt",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-riet-ut",
+   "name": "Riet Ut (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-salem",
+   "name": "Salem",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-seedorf-rotenburg",
+   "name": "Seedorf",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-soltow",
+   "name": "Soltow (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-valluhn",
+   "name": "Valluhn (Lüttow-Valluhn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-wendisch-bleckede",
+   "name": "Wendisch Bleckede (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wettenbostel",
+   "name": "Wettenbostel (Wriedel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wulfsode",
+   "name": "Wulfsode (Wriedel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ziethen",
+   "name": "Ziethen",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-abbendorf",
+   "name": "Abbendorf (Scheeßel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bekdorf",
+   "name": "Bekdorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-breetze",
+   "name": "Breetze (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dammfleth",
+   "name": "Dammfleth",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-dritter-fischerbuden",
+   "name": "Dritter Fischerbuden (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-garlstorf-bleckede",
+   "name": "Garlstorf (Bleckede) (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-goennebek",
+   "name": "Gönnebek",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gross-bengerstorf",
+   "name": "Groß Bengerstorf (Bengerstorf)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-ilhorn",
+   "name": "Ilhorn (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-landrecht",
+   "name": "Landrecht",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lopau",
+   "name": "Lopau (Munster)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-luebeck",
+   "name": "Lübeck",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-nehms",
+   "name": "Nehms",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neu-bleckede",
+   "name": "Neu Bleckede (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ottenbuettel",
+   "name": "Ottenbüttel",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ridders",
+   "name": "Ridders (Hohenlockstedt)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schadeland",
+   "name": "Schadeland (Lüttow-Valluhn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-schleusenow",
+   "name": "Schleusenow (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-schwalingen",
+   "name": "Schwalingen (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schwarzenmoor",
+   "name": "Schwarzenmoor (Oberndorf)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sprengel",
+   "name": "Sprengel (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-st-juergen",
+   "name": "St. Jürgen (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-steddorf-bienenbuettel",
+   "name": "Steddorf (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sternsruh",
+   "name": "Sternsruh (Greven)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-testorf",
+   "name": "Testorf (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-thomasburg",
+   "name": "Thomasburg",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-utecht",
+   "name": "Utecht",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-vorbleckede",
+   "name": "Vorbleckede (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-warstader-sietwende",
+   "name": "Warstader Sietwende (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wichmannsburg",
+   "name": "Wichmannsburg (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wiebendorf",
+   "name": "Wiebendorf (Bengerstorf)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-wiedenborstel",
+   "name": "Wiedenborstel",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wohlenbeckermoor",
+   "name": "Wohlenbeckermoor (Lamstedt)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ziegelkamp-hemmoor",
+   "name": "Ziegelkamp (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-achthoefener-deich",
+   "name": "Achthöfener Deich (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bandekow",
+   "name": "Bandekow (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-bargdorf",
+   "name": "Bargdorf (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bartelsdorf",
+   "name": "Bartelsdorf (Scheeßel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bengerstorf",
+   "name": "Bengerstorf",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-bleckede-wendischthun",
+   "name": "Bleckede-Wendischthun (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bornsen-bienenbuettel",
+   "name": "Bornsen (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bruettendorf",
+   "name": "Brüttendorf (Zeven)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-deimern",
+   "name": "Deimern (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-eitzmuehlen",
+   "name": "Eitzmühlen (Selsingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-eitzte",
+   "name": "Eitzte (Selsingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-engeo",
+   "name": "Engeo (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-granstedt",
+   "name": "Granstedt (Selsingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-guelze",
+   "name": "Gülze (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-hemslingen",
+   "name": "Hemslingen",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hesedorf-gyhum",
+   "name": "Hesedorf (Gyhum) (Gyhum)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hinterhagen",
+   "name": "Hinterhagen (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-hoenau-lindorf",
+   "name": "Hönau-Lindorf (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-iseler",
+   "name": "Iseler (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-iselersheim",
+   "name": "Iselersheim (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klein-bengerstorf",
+   "name": "Klein Bengerstorf (Bengerstorf)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-klein-zecher",
+   "name": "Klein Zecher",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-krummendiek",
+   "name": "Krummendiek",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lavenstedt",
+   "name": "Lavenstedt (Selsingen)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neu-wendischthun",
+   "name": "Neu Wendischthun (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neuendamm",
+   "name": "Neuendamm (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-nieklitz",
+   "name": "Nieklitz (Gallin)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-oechtringen",
+   "name": "Oechtringen (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-peissen",
+   "name": "Peissen",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-poyenberg",
+   "name": "Poyenberg",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rieste",
+   "name": "Rieste (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schlagsdorf",
+   "name": "Schlagsdorf",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-silzen",
+   "name": "Silzen",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-tewel",
+   "name": "Tewel (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-velgen",
+   "name": "Velgen (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-warstade",
+   "name": "Warstade (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wiecheln",
+   "name": "Wiecheln (Thomasburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bademuehlen",
+   "name": "Bademühlen (Zeven)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bluecher",
+   "name": "Blücher (Besitz)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-bruemmerhof-zeven",
+   "name": "Brümmerhof (Zeven)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-drage-steinburg",
+   "name": "Drage",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-edendorf",
+   "name": "Edendorf (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ellringen",
+   "name": "Ellringen (Dahlenburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-eversdorf",
+   "name": "Eversdorf (Kaaks)",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gnissau",
+   "name": "Gnissau (Ahrensbök)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hackemuehlen",
+   "name": "Hackemühlen (Lamstedt)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-heessel",
+   "name": "Heeßel (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hemm",
+   "name": "Hemm (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-herrnburg",
+   "name": "Herrnburg (Lüdersdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-hollnseth",
+   "name": "Hollnseth",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-holthusen-i",
+   "name": "Holthusen I (Wriedel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klinten",
+   "name": "Klinten (Oederquart)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-luebeck-st-gertrud",
+   "name": "Lübeck-St. Gertrud (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-luettow",
+   "name": "Lüttow (Lüttow-Valluhn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-luettow-valluhn",
+   "name": "Lüttow-Valluhn",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-meezen",
+   "name": "Meezen",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-mehedorf",
+   "name": "Mehedorf (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-minstedt",
+   "name": "Minstedt (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ober-ochtenhausen",
+   "name": "Ober Ochtenhausen (Sandbostel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rendswuehren",
+   "name": "Rendswühren",
+   "kreis": "Kreis Plön",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sandbostel",
+   "name": "Sandbostel",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schattin",
+   "name": "Schattin (Lüdersdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-schlagbruegge",
+   "name": "Schlagbrügge (Schlagsdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-schuppenfeld",
+   "name": "Schuppenfeld (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schwabendorf",
+   "name": "Schwabendorf (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-siedlung-droegenheide",
+   "name": "Siedlung Drögenheide (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-siedlung-wolterdingen",
+   "name": "Siedlung Wolterdingen (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-tarbek",
+   "name": "Tarbek",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-teldau",
+   "name": "Teldau",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-tensfeld",
+   "name": "Tensfeld",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-tessin-b-boizenburg",
+   "name": "Tessin b. Boizenburg",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-varendorf",
+   "name": "Varendorf (Bienenbüttel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-vorderhagen",
+   "name": "Vorderhagen (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-wedelsforth",
+   "name": "Wedelsforth (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wehldorf",
+   "name": "Wehldorf (Gyhum)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wehldorferholz",
+   "name": "Wehldorferholz (Gyhum)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wohlenbeck",
+   "name": "Wohlenbeck (Lamstedt)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wolterdingen",
+   "name": "Wolterdingen (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-zollbaum",
+   "name": "Zollbaum (Oberndorf)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ahrensflucht",
+   "name": "Ahrensflucht (Oberndorf)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-altenburg",
+   "name": "Altenburg (Sandbostel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-amholz",
+   "name": "Amholz (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-armsdorf",
+   "name": "Armsdorf (Oederquart)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-auf-dem-koeck",
+   "name": "Auf dem Köck (Oberndorf)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bennin",
+   "name": "Bennin (Vellahn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-brochdorf",
+   "name": "Brochdorf (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brockel",
+   "name": "Brockel",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-cleve",
+   "name": "Cleve (Bad Schwartau)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-cleverbrueck",
+   "name": "Cleverbrück (Bad Schwartau)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-curau",
+   "name": "Curau (Stockelsdorf)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-delmsen",
+   "name": "Delmsen (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dittmern",
+   "name": "Dittmern (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-duvennest",
+   "name": "Duvennest (Lüdersdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-eitzen-ii",
+   "name": "Eitzen II (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gilmerdingen",
+   "name": "Gilmerdingen (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gross-zecher",
+   "name": "Groß Zecher (Seedorf)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-heiligeland",
+   "name": "Heiligeland (Schlagsdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-hoetzingen",
+   "name": "Hötzingen (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-huje",
+   "name": "Huje",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kaaks",
+   "name": "Kaaks",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-krohnshof",
+   "name": "Krohnshof (Kogel)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-kuhlenfeld",
+   "name": "Kuhlenfeld (Tessin b. Boizenburg)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-leverdingen",
+   "name": "Leverdingen (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-luttmissen",
+   "name": "Luttmissen (Natendorf)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-mintenburg",
+   "name": "Mintenburg (Sandbostel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-moorhusen",
+   "name": "Moorhusen",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-oberndorf",
+   "name": "Oberndorf",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-oldendorf-ii",
+   "name": "Oldendorf II (Natendorf)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rockenmuehle",
+   "name": "Rockenmühle (Jelmstorf)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schlagresdorf",
+   "name": "Schlagresdorf (Schlagsdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-schlagsuelsdorf",
+   "name": "Schlagsülsdorf (Thandorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-siedlung-ahlften",
+   "name": "Siedlung Ahlften (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-spreckens",
+   "name": "Spreckens (Bremervörde)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-thandorf",
+   "name": "Thandorf",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-travenhorst",
+   "name": "Travenhorst",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-wensebrock",
+   "name": "Wensebrock (Brockel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-addenstorf",
+   "name": "Addenstorf (Jelmstorf)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ahlften",
+   "name": "Ahlften (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ahrensfluchtermoor",
+   "name": "Ahrensfluchtermoor (Oberndorf)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-alfstedt",
+   "name": "Alfstedt",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-alt-garge",
+   "name": "Alt Garge (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-arendorf",
+   "name": "Arendorf (Wriedel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-armstorf",
+   "name": "Armstorf",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-badenstedt-zeven",
+   "name": "Badenstedt (Zeven) (Zeven)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bockel-gyhum",
+   "name": "Bockel (Gyhum)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-boize",
+   "name": "Boize (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-brauel-hanstedt",
+   "name": "Brauel (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bredemehe",
+   "name": "Bredemehe (Alfstedt)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-breloh",
+   "name": "Breloh (Munster)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bruchtorf",
+   "name": "Bruchtorf (Jelmstorf)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-damsdorf",
+   "name": "Damsdorf",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-eddelstorf",
+   "name": "Eddelstorf (Altenmedingen)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-eimstorf",
+   "name": "Eimstorf (Dahlenburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-emmingen",
+   "name": "Emmingen (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-fahrendorf",
+   "name": "Fahrendorf (Gnarrenburg)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-grabenau",
+   "name": "Grabenau (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-grauel",
+   "name": "Grauel",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gross-molzahn",
+   "name": "Groß Molzahn",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-gross-neuleben",
+   "name": "Groß Neuleben (Lüdersdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-gross-timkenberg",
+   "name": "Groß Timkenberg (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-haarstorf",
+   "name": "Haarstorf (Natendorf)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hanstedt-eins",
+   "name": "Hanstedt Eins (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hertel",
+   "name": "Hertel (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-holzkrug",
+   "name": "Holzkrug (Kogel)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-innien",
+   "name": "Innien (Aukrug)",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-jelmstorf",
+   "name": "Jelmstorf",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-karlshof",
+   "name": "Karlshof (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klein-muehlen",
+   "name": "Klein Mühlen (Bad Schwartau)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klein-parin",
+   "name": "Klein Parin (Stockelsdorf)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klenkendorf",
+   "name": "Klenkendorf (Gnarrenburg)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-koestorf",
+   "name": "Köstorf (Dahlem)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-koeven",
+   "name": "Köven (Lamstedt)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-looft",
+   "name": "Looft",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-lueben",
+   "name": "Lüben (Nahrendorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-natendorf",
+   "name": "Natendorf",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-oeningen",
+   "name": "Oeningen (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-oetzfelde",
+   "name": "Oetzfelde (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ostereistedt",
+   "name": "Ostereistedt",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rensefeld",
+   "name": "Rensefeld (Bad Schwartau)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rockstedt",
+   "name": "Rockstedt (Ostereistedt)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-sankt-margarethen",
+   "name": "Sankt Margarethen",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schatensen",
+   "name": "Schatensen (Wriedel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schildfeld",
+   "name": "Schildfeld (Vellahn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-stiepelse",
+   "name": "Stiepelse (Amt Neuhaus)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-tasdorf",
+   "name": "Tasdorf",
+   "kreis": "Kreis Plön",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-tueschow",
+   "name": "Tüschow (Vellahn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-wendorf",
+   "name": "Wendorf (Rieps)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-westersode",
+   "name": "Westersode (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-altenmedingen",
+   "name": "Altenmedingen",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-banzin",
+   "name": "Banzin (Vellahn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-barskamp",
+   "name": "Barskamp (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-besitz",
+   "name": "Besitz",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-bode",
+   "name": "Bode (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brockhoefe",
+   "name": "Brockhöfe (Wriedel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dersenow",
+   "name": "Dersenow",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-dunkelsdorf",
+   "name": "Dunkelsdorf (Ahrensbök)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ebersdorf",
+   "name": "Ebersdorf",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gienau",
+   "name": "Gienau (Dahlenburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-harber",
+   "name": "Harber (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-heinrichsdorf",
+   "name": "Heinrichsdorf (Sandbostel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hemsbuende",
+   "name": "Hemsbünde",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hermannsthal",
+   "name": "Hermannsthal (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-israelsdorf",
+   "name": "Israelsdorf (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-jahrsdorf",
+   "name": "Jahrsdorf",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kaisborstel",
+   "name": "Kaisborstel",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kaltenhof",
+   "name": "Kaltenhof (Bad Schwartau)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kittlitz",
+   "name": "Kittlitz",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klein-molzahn",
+   "name": "Klein Molzahn (Carlow)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-klein-neuleben",
+   "name": "Klein Neuleben (Lüdersdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-marienau",
+   "name": "Marienau (Dahlem)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-mehlbek",
+   "name": "Mehlbek",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-nortorf-steinburg",
+   "name": "Nortorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-oerel",
+   "name": "Oerel",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-palingen",
+   "name": "Palingen (Lüdersdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-pamprin",
+   "name": "Pamprin (Kogel)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-ruhwinkel",
+   "name": "Ruhwinkel",
+   "kreis": "Kreis Plön",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-schaliss",
+   "name": "Schaliß (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-schmalensee",
+   "name": "Schmalensee",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sprengelshof",
+   "name": "Sprengelshof (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-stintenburg",
+   "name": "Stintenburg (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-techin",
+   "name": "Techin (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-teendorf",
+   "name": "Teendorf (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-teschenbruegge",
+   "name": "Teschenbrügge (Teldau)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-vietow",
+   "name": "Vietow (Kogel)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-wahrsow",
+   "name": "Wahrsow (Lüdersdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-wessenstedt",
+   "name": "Wessenstedt (Natendorf)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wiedingen",
+   "name": "Wiedingen (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-allenbostel",
+   "name": "Allenbostel (Hanstedt)",
+   "kreis": "Landkreis Harburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-belau",
+   "name": "Belau",
+   "kreis": "Kreis Plön",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-boitin-resdorf",
+   "name": "Boitin-Resdorf (Lüdersdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-broeckelbeck",
+   "name": "Bröckelbeck (Hemmoor)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-christinenthal",
+   "name": "Christinenthal",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-cronskamp",
+   "name": "Cronskamp (Rieps)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-daenischburg",
+   "name": "Dänischburg (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-dahlem",
+   "name": "Dahlem",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dobrock",
+   "name": "Dobrock (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-fliegenhof",
+   "name": "Fliegenhof (Kogel)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-gaetjensohren",
+   "name": "Gätjensohren (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gothmund",
+   "name": "Gothmund (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gross-parin",
+   "name": "Groß Parin (Bad Schwartau)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-grossharrie",
+   "name": "Großharrie",
+   "kreis": "Kreis Plön",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hakendorf",
+   "name": "Hakendorf (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-hoeftgrube",
+   "name": "Höftgrube (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-koelzin",
+   "name": "Kölzin (Kogel)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-kogel",
+   "name": "Kogel",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-krusendorf-amt-neuhaus",
+   "name": "Krusendorf (Amt Neuhaus) (Amt Neuhaus)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-lassahn",
+   "name": "Lassahn (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-marsow",
+   "name": "Marsow (Vellahn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-medingen",
+   "name": "Medingen (Bad Bevensen)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-moide",
+   "name": "Moide (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-muehlo",
+   "name": "Mühlo (Rhade)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-mulmshorn",
+   "name": "Mulmshorn (Rotenburg (Wümme))",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-nartum",
+   "name": "Nartum (Gyhum)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neu-garge",
+   "name": "Neu Garge (Amt Neuhaus)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-neuendorf-sachsenbande",
+   "name": "Neuendorf-Sachsenbande",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-nutteln",
+   "name": "Nutteln",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-rhade",
+   "name": "Rhade",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rhadereistedt",
+   "name": "Rhadereistedt (Rhade)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-rieps",
+   "name": "Rieps",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-rodenwalde",
+   "name": "Rodenwalde (Vellahn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-rosebruch",
+   "name": "Rosebruch (Visselhövede)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-schillsdorf",
+   "name": "Schillsdorf",
+   "kreis": "Kreis Plön",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-secklendorf",
+   "name": "Secklendorf (Altenmedingen)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-voigtding",
+   "name": "Voigtding (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-westerhamm",
+   "name": "Westerhamm (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-agethorst",
+   "name": "Agethorst",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-augustendorf",
+   "name": "Augustendorf (Gnarrenburg)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bantin",
+   "name": "Bantin (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-bechelsdorf",
+   "name": "Bechelsdorf (Siemz-Niendorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-boetersen",
+   "name": "Bötersen",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-boissow",
+   "name": "Boissow (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-bruemmerhof-soltau",
+   "name": "Brümmerhof (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-buettel",
+   "name": "Büttel",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-cluender",
+   "name": "Clünder (Horstedt)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dechow",
+   "name": "Dechow",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-dornsode",
+   "name": "Dornsode (Armstorf)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-droegenbostel",
+   "name": "Drögenbostel (Visselhövede)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-dutzow",
+   "name": "Dutzow (Kneese)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-fahrendahl",
+   "name": "Fahrendahl (Gnarrenburg)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gross-thurow",
+   "name": "Groß Thurow (Roggendorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-hadenfeld",
+   "name": "Hadenfeld",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hohenbuenstorf",
+   "name": "Hohenbünstorf (Natendorf)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kuhlrade",
+   "name": "Kuhlrade (Carlow)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-landscheide",
+   "name": "Landscheide",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-mittelstenahe",
+   "name": "Mittelstenahe",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-niendorf-i",
+   "name": "Niendorf I (Römstedt)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-nordahn",
+   "name": "Nordahn (Mittelstenahe)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ostercadewisch",
+   "name": "Ostercadewisch (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-poeschendorf",
+   "name": "Pöschendorf",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-raddingsdorf",
+   "name": "Raddingsdorf (Rieps)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-rade-b-hohenwestedt",
+   "name": "Rade b. Hohenwestedt",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-reher",
+   "name": "Reher",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-sereetz",
+   "name": "Sereetz (Ratekau)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-siems",
+   "name": "Siems (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-stocksee",
+   "name": "Stocksee",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-stove-carlow",
+   "name": "Stove (Carlow)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-vaale",
+   "name": "Vaale",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-vaalermoor",
+   "name": "Vaalermoor",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-viehle",
+   "name": "Viehle (Amt Neuhaus)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-wapelfeld",
+   "name": "Wapelfeld",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-weissenmoor-wingst",
+   "name": "Weißenmoor (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-westerbeck",
+   "name": "Westerbeck (Ebersdorf)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ahndorf",
+   "name": "Ahndorf (Boitze)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-barchel",
+   "name": "Barchel (Oerel)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-behningen",
+   "name": "Behningen (Neuenkirchen)",
+   "kreis": "Landkreis Stade",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-buendorf",
+   "name": "Buendorf (Dahlenburg)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-camin",
+   "name": "Camin (Vellahn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-dammereez",
+   "name": "Dammereez (Dersenow)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-ellerbruch",
+   "name": "Ellerbruch (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-freesenmoor",
+   "name": "Freesenmoor (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-freienhofe",
+   "name": "Freienhofe (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-fuchsberg",
+   "name": "Fuchsberg (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-goldenbow",
+   "name": "Goldenbow (Vellahn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-guelstorf",
+   "name": "Gülstorf (Amt Neuhaus)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hiddingen",
+   "name": "Hiddingen (Visselhövede)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-hobbersdorf",
+   "name": "Hobbersdorf (Ratekau)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hof-lockwisch",
+   "name": "Hof Lockwisch (Schönberg)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-kirchtimke",
+   "name": "Kirchtimke",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-klocksdorf",
+   "name": "Klocksdorf (Carlow)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-kneese-dorf",
+   "name": "Kneese Dorf (Kneese)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-krogaspe",
+   "name": "Krogaspe",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-langenmoor",
+   "name": "Langenmoor (Armstorf)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-lauen",
+   "name": "Lauen (Selmsdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-leitzingen",
+   "name": "Leitzingen (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-lintzel",
+   "name": "Lintzel (Wriedel)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-luebeck-schlutup",
+   "name": "Lübeck-Schlutup (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-moerel",
+   "name": "Mörel",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neschow",
+   "name": "Neschow (Carlow)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-neu-thurow",
+   "name": "Neu Thurow (Roggendorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-nienbuettel",
+   "name": "Nienbüttel",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-niendorf-amt-neuhaus",
+   "name": "Niendorf (Amt Neuhaus) (Amt Neuhaus)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-oldenborstel",
+   "name": "Oldenborstel",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-ollndorf",
+   "name": "Ollndorf (Siemz-Niendorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-poggemuehlen",
+   "name": "Poggemühlen (Basdahl)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-roeggelin",
+   "name": "Röggelin (Dechow)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-sandfeld",
+   "name": "Sandfeld (Kneese)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-sasendorf",
+   "name": "Sasendorf (Bad Bevensen)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-stintenburger-huette",
+   "name": "Stintenburger Hütte (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-sumte",
+   "name": "Sumte (Amt Neuhaus)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-suroide",
+   "name": "Suroide (Wietzendorf)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-tappendorf",
+   "name": "Tappendorf",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-tetendorf",
+   "name": "Tetendorf (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-vindorf",
+   "name": "Vindorf (Boitze)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-vinstedt",
+   "name": "Vinstedt (Natendorf)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-winkeldorf",
+   "name": "Winkeldorf (Horstedt)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-aebtissinwisch",
+   "name": "Aebtissinwisch",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-altenfluth",
+   "name": "Altenfluth (Cadenberge)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-barmbruch",
+   "name": "Barmbruch (Soltau)",
+   "kreis": "Landkreis Heidekreis",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-boesenhoerne",
+   "name": "Bösenhörne (Cadenberge)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-bruchdorf",
+   "name": "Bruchdorf (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-carlow",
+   "name": "Carlow",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-dodow",
+   "name": "Dodow (Wittendörp)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-droegennottorf",
+   "name": "Drögennottorf (Römstedt)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ecklak",
+   "name": "Ecklak",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-fiefharrie",
+   "name": "Fiefharrie (Negenharrie)",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-glasau",
+   "name": "Glasau",
+   "kreis": "Kreis Segeberg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-glinstedt",
+   "name": "Glinstedt (Gnarrenburg)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-gnutz",
+   "name": "Gnutz",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-gross-thondorf",
+   "name": "Groß Thondorf (Himbergen)",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-herrenwyk",
+   "name": "Herrenwyk (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-hof-selmsdorf",
+   "name": "Hof Selmsdorf (Selmsdorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-horndorf-tosterglope",
+   "name": "Horndorf (Tosterglope)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-horstedt",
+   "name": "Horstedt",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kaluebbe",
+   "name": "Kalübbe",
+   "kreis": "Kreis Plön",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-klein-thurow",
+   "name": "Klein Thurow (Roggendorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-klint-wingst",
+   "name": "Klint (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-kneese",
+   "name": "Kneese",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-kuecknitz",
+   "name": "Kücknitz (Lübeck)",
+   "kreis": "Hansestadt Lübeck",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-langenhausen",
+   "name": "Langenhausen (Gnarrenburg)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-muecklingen",
+   "name": "Mücklingen (Nahrendorf)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-negenharrie",
+   "name": "Negenharrie",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-neuhof",
+   "name": "Neuhof (Zarrentin am Schaalsee)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-oese",
+   "name": "Oese (Basdahl)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-ostermoor",
+   "name": "Ostermoor (Cadenberge)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-osterwede-gnarrenburg",
+   "name": "Osterwede (Gnarrenburg)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-petersberg",
+   "name": "Petersberg (Schönberg)",
+   "kreis": "Kreis Herzogtum Lauenburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-pogez",
+   "name": "Pogez (Carlow)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-schwitschen",
+   "name": "Schwitschen (Visselhövede)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-suederbusch",
+   "name": "Süderbusch (Wingst)",
+   "kreis": "Landkreis Cuxhaven",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-techau",
+   "name": "Techau (Ratekau)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-timmaspe",
+   "name": "Timmaspe",
+   "kreis": "Kreis Rendsburg-Eckernförde",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-toerpt",
+   "name": "Törpt (Siemz-Niendorf)",
+   "kreis": "Landkreis Nordwestmecklenburg",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-wacken",
+   "name": "Wacken",
+   "kreis": "Kreis Steinburg",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-waffensen",
+   "name": "Waffensen (Rotenburg (Wümme))",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-walmsburg",
+   "name": "Walmsburg (Bleckede)",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-woebs",
+   "name": "Wöbs (Bosau)",
+   "kreis": "Kreis Ostholstein",
+   "land": "Schleswig-Holstein"
+  },
+  {
+   "slug": "abriss-albertinenhof",
+   "name": "Albertinenhof (Vellahn)",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-altenbuelstedt",
+   "name": "Altenbülstedt (Bülstedt)",
+   "kreis": "Landkreis Rotenburg (Wümme)",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-brahlstorf",
+   "name": "Brahlstorf",
+   "kreis": "Landkreis Ludwigslust-Parchim",
+   "land": "Mecklenburg-Vorpommern"
+  },
+  {
+   "slug": "abriss-roemstedt",
+   "name": "Römstedt",
+   "kreis": "Landkreis Uelzen",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-tosterglope",
+   "name": "Tosterglope",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  },
+  {
+   "slug": "abriss-niendorf-lueneburg",
+   "name": "Niendorf",
+   "kreis": "Landkreis Lüneburg",
+   "land": "Niedersachsen"
+  }
+ ]
+}

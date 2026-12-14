@@ -132,6 +132,17 @@ class Site:
         self.bezirke = d["bezirke"]
         self.stadtteile = d.get("stadtteile", [])
         self.umland = d.get("umland", [])
+        # Erzeugte Ortsseiten (src/ortsseiten.json, aus src/gen_ortsseiten.py): weitere Stadtteile und Umland-Orte.
+        # Sie bleiben noindex, bis ortsseiten.json "im_index" auf "alle" steht oder ihren Slug listet.
+        gen_path = path.parent / "ortsseiten.json"
+        gen = json.loads(gen_path.read_text(encoding="utf-8")) if gen_path.exists() else {}
+        self.stadtteile = self.stadtteile + gen.get("stadtteile", [])
+        self.umland = self.umland + gen.get("umland", [])
+        self.generiert = {x["slug"] for x in gen.get("stadtteile", []) + gen.get("umland", [])}
+        self.generiert_im_index = gen.get("im_index", [])
+        # Amtliche Zahlen je Ortsseite (src/ortsdaten.json): Abschnitt „… in Zahlen“ auf Bezirks-, Stadtteil- und Umland-Seiten
+        od_path = path.parent / "ortsdaten.json"
+        self.ortsdaten = json.loads(od_path.read_text(encoding="utf-8")) if od_path.exists() else {}
         self.ratgeber = d["ratgeber"]
         self.rechtliches = d["rechtliches"]
         self.bilder = d["bilder"]
@@ -242,6 +253,8 @@ class Site:
         """False für Umland-Seiten, die nicht in umland_im_index stehen, und für Seiten „Leistung in einem
         Bezirk“, die nicht in leistung_orte_im_index stehen (die bekommen noindex)."""
         art = self.kind.get(slug)
+        if slug in self.generiert:
+            return self.generiert_im_index == "alle" or slug in self.generiert_im_index
         if art == "umland" and self.umland_im_index is not None:
             return slug in self.umland_im_index
         if art == LEISTUNG_ORT and self.lo_im_index is not None:
@@ -589,6 +602,21 @@ class Ctx:
 
     def pages(self, items):
         return [x for x in items if self.has(x["slug"])]
+
+    def umland_pages(self):
+        """Umland-Seiten mit Inhalt (zwischengespeichert, für weitere_orte bei vielen Orten)."""
+        if getattr(self, "_umland", None) is None:
+            self._umland = self.pages(self.site.umland)
+            self.umland_pos = {u["slug"]: i for i, u in enumerate(self._umland)}
+            self._gruppen = {}
+            for u in self._umland:
+                self._gruppen.setdefault(("kreis", u["kreis"]), []).append(u)
+                self._gruppen.setdefault(("land", u["land"]), []).append(u)
+        return self._umland
+
+    def umland_gruppe(self, art, wert):
+        self.umland_pages()
+        return self._gruppen.get((art, wert), [])
 
     def lo_pages(self, leistung=None, bezirk=None):
         """Vorhandene Seiten „Leistung in einem Bezirk“, Reihenfolge wie Leistungen/Bezirke in site.json."""
@@ -1012,15 +1040,19 @@ def stadtteil_page(ctx, bezirk_slug, name):
     return None
 
 
-def _nachbarn(liste, entry):
-    """Andere Einträge der Liste, von entry aus abwechselnd der nächste und der vorige, im Kreis herum."""
+def _nachbarn(liste, entry, limit=None):
+    """Andere Einträge der Liste, von entry aus abwechselnd der nächste und der vorige, im Kreis herum
+    (höchstens limit Stück, sonst alle)."""
     n = len(liste)
-    i = next(k for k, x in enumerate(liste) if x["slug"] == entry["slug"])
-    out = []
+    i = next((k for k, x in enumerate(liste) if x["slug"] == entry["slug"]), 0)
+    out, seen = [], {entry["slug"]}
     for d in range(1, n):
         for x in (liste[(i + d) % n], liste[(i - d) % n]):
-            if x["slug"] != entry["slug"] and x not in out:
+            if x["slug"] not in seen:
+                seen.add(x["slug"])
                 out.append(x)
+                if limit and len(out) >= limit:
+                    return out
     return out
 
 
@@ -1031,19 +1063,145 @@ def weitere_orte(ctx, entry):
     abwechselnd danach und davor, im Kreis herum. So verlinkt jede Seite andere Orte, und jede Seite wird gleich
     oft verlinkt (in Kreisen mit mehr als MAX_WEITERE_ORTE Seiten genau MAX_WEITERE_ORTE-mal) – nicht nur die
     ersten Orte eines Kreises."""
-    alle = ctx.pages(ctx.site.umland)
-    if entry not in alle:
+    alle = ctx.umland_pages()
+    if entry["slug"] not in ctx.umland_pos:
         alle = alle + [entry]
-    kreis = [u for u in alle if u["kreis"] == entry["kreis"]]
-    land = [u for u in alle if u["land"] == entry["land"]]
-    out = []
+    kreis = ctx.umland_gruppe("kreis", entry["kreis"])
+    land = ctx.umland_gruppe("land", entry["land"])
+    out, seen = [], set()
     for gruppe in (kreis, land, alle):
-        for u in _nachbarn(gruppe, entry):
-            if len(out) < MAX_WEITERE_ORTE and u not in out:
+        for u in _nachbarn(gruppe, entry, MAX_WEITERE_ORTE):
+            if len(out) < MAX_WEITERE_ORTE and u["slug"] not in seen:
+                seen.add(u["slug"])
                 out.append(u)
-    rank = lambda u: (0 if u["kreis"] == entry["kreis"] else 1 if u["land"] == entry["land"] else 2, alle.index(u))
+    pos = ctx.umland_pos
+    rank = lambda u: (0 if u["kreis"] == entry["kreis"] else 1 if u["land"] == entry["land"] else 2, pos.get(u["slug"], 0))
     return sorted(out, key=rank)
 
+
+
+# ---------- Amtliche Zahlen je Ort (src/ortsdaten.json) ----------
+QUELLE_GV = ("Statistisches Bundesamt (Destatis): Gemeindeverzeichnis, Gebietsstand 31.12.2025",
+             "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile&v=2")
+QUELLE_ZENSUS = ("Zensus 2022: Gebäude und Wohnungen, Stichtag 15.05.2022 (Regionaltabelle)",
+                 "https://www.destatis.de/static/DE/zensus/gitterdaten/Regionaltabelle_Gebaeude_Wohnungen.xlsx")
+QUELLE_HH = ("Statistikamt Nord: Hamburger Stadtteil-Profile, Berichtsjahr 2024",
+             "https://www.statistik-nord.de/fileadmin/user_upload/Stadtteilprofile2025.xlsx")
+BAUJAHR_KLASSEN = ("vor 1919", "1919–1949", "1950–1959", "1960–1969", "1970–1979", "1980–1989",
+                   "1990–1999", "2000–2009", "2010–2015", "ab 2016")
+
+
+def de_zahl(x, nachkomma=0):
+    """1234.5 -> '1.234,5' (deutsche Schreibweise)."""
+    s = f"{x:,.{nachkomma}f}"
+    return s.replace(",", "§").replace(".", ",").replace("§", ".")
+
+
+def de_prozent(teil, ganz):
+    return de_zahl(100 * teil / ganz) + " %" if ganz else None
+
+
+def zahlen_gebiet(g):
+    """Kennzahlen (Liste aus (Bezeichnung, Wert, Zusatz)) und Baujahr-Tabelle eines Gebiets aus ortsdaten.json."""
+    zeilen, bj = [], None
+    if g["art"] == "gemeinde":
+        if g.get("ew"):
+            zeilen.append(("Einwohner", de_zahl(g["ew"]), "31.12.2025"))
+        if g.get("flaeche"):
+            zeilen.append(("Fläche", de_zahl(g["flaeche"], 2) + " km²", ""))
+        if g.get("dichte"):
+            zeilen.append(("Einwohner je km²", de_zahl(g["dichte"]), ""))
+        z = g.get("zensus") or {}
+        if z.get("gebaeude"):
+            zeilen.append(("Gebäude mit Wohnraum", de_zahl(z["gebaeude"]), "Zensus 2022"))
+        if z.get("wohnungen"):
+            zeilen.append(("Wohnungen", de_zahl(z["wohnungen"]), "Zensus 2022"))
+        b = z.get("baujahr")
+        if b:
+            s = sum(b)
+            zeilen.append(("vor 1990 gebaut", de_prozent(sum(b[:6]), s), "der Gebäude"))
+            zeilen.append(("ab 2000 gebaut", de_prozent(sum(b[7:]), s), "der Gebäude"))
+            bj = [(k, n, 100 * n / s) for k, n in zip(BAUJAHR_KLASSEN, b)]
+        ty = z.get("typ")
+        if ty and sum(ty):
+            s = sum(ty)
+            zeilen.append(("frei stehende Häuser", de_prozent(ty[0], s), "der Gebäude"))
+            if ty[1] / s >= .05:
+                zeilen.append(("Doppelhaushälften", de_prozent(ty[1], s), "der Gebäude"))
+            if ty[2] / s >= .05:
+                zeilen.append(("Reihenhäuser", de_prozent(ty[2], s), "der Gebäude"))
+        wz = z.get("wz")
+        if wz and sum(wz):
+            zeilen.append(("mit 1 oder 2 Wohnungen", de_prozent(wz[0] + wz[1], sum(wz)), "der Gebäude"))
+        if z.get("leer_abriss"):
+            zeilen.append(("leer wegen geplantem Abriss oder Rückbau", de_zahl(z["leer_abriss"]), "Wohnungen"))
+    elif g["art"] == "hh":
+        h = g["hh"]
+        for key, label, fmt, zusatz in (("ew", "Einwohner", 0, "31.12.2024"), ("flaeche", "Fläche", 1, "km²"),
+                                        ("dichte", "Einwohner je km²", 0, ""), ("wohngebaeude", "Wohngebäude", 0, "2024"),
+                                        ("wohnungen", "Wohnungen", 0, "2024"),
+                                        ("anteil_efh", "in Ein- und Zweifamilienhäusern", 1, "der Wohnungen"),
+                                        ("bezugsfertig", "neu bezugsfertige Wohnungen", 0, "im Jahr 2024"),
+                                        ("whg_groesse", "Ø Wohnungsgröße", 1, "m²"),
+                                        ("preis_grund", "Ø Grundstückspreis", 0, "€/m², Januar 2025"),
+                                        ("preis_efh", "Ø Preis Ein- und Zweifamilienhaus", 0, "€/m², Januar 2025"),
+                                        ("preis_etw", "Ø Preis Eigentumswohnung", 0, "€/m², Januar 2025")):
+            v = h.get(key)
+            if isinstance(v, (int, float)):
+                wert = de_zahl(v, fmt if isinstance(v, float) and v != int(v) else 0)
+                if key == "anteil_efh":
+                    wert += " %"
+                zeilen.append((label, wert, zusatz))
+    return zeilen, bj
+
+
+def ortsdaten_section(ctx, slug):
+    d = ctx.site.ortsdaten.get(slug)
+    if not d or not d.get("gebiete"):
+        return ""
+    gebiete = d["gebiete"]
+    name = d["name"]
+    if d["typ"] == "ortsteil":
+        g0 = gebiete[0]["titel"]
+        h2 = f"{g0} in Zahlen"
+        intro = (f"{name} gehört zur {g0}. Die amtliche Statistik weist die Zahlen für die ganze Gemeinde aus, "
+                 "nicht für einzelne Ortsteile.")
+    elif d["typ"] == "bezirk":
+        h2 = f"Bezirk {name} in Zahlen"
+        intro = "Amtliche Zahlen des Statistikamts Nord für den Bezirk" + (" und den gleichnamigen Stadtteil." if len(gebiete) > 1 else ".")
+    else:
+        h2 = f"{name} in Zahlen"
+        intro = {"hh": "Amtliche Zahlen des Statistikamts Nord.",
+                 "gemeinde": "Amtliche Zahlen aus dem Gemeindeverzeichnis und dem Zensus 2022."}[gebiete[0]["art"]]
+        if gebiete[0]["titel"].startswith("Stadtteile "):
+            intro += " " + gebiete[0]["titel"].replace(" (gemeinsam ausgewiesen)", "") + " weist die Statistik gemeinsam aus."
+    teile, quellen = [], []
+    for g in gebiete:
+        zeilen, bj = zahlen_gebiet(g)
+        if not zeilen:
+            continue
+        kopf = f'\n      <h3>{esc(g["titel"])}</h3>' if len(gebiete) > 1 else ""
+        dl = "".join(f'<div><dt>{esc(a)}</dt><dd>{esc(b)}{f" <small>{esc(c)}</small>" if c else ""}</dd></div>'
+                     for a, b, c in zeilen)
+        tab = ""
+        if bj:
+            m = max(p for _, _, p in bj) or 1
+            rows = "".join(f'<tr><th scope="row">{esc(k)}</th><td class="n">{de_zahl(n)}</td>'
+                           f'<td class="balken"><span style="width:{max(p / m * 72, 1):.0f}%"></span>{de_zahl(p)} %</td></tr>'
+                           for k, n, p in bj)
+            tab = (f'\n      <table class="bj"><caption>Gebäude mit Wohnraum nach Baujahr ({esc(g["titel"])}, Zensus 2022)</caption>'
+                   f'<thead><tr><th scope="col">Baujahr</th><th scope="col" class="n">Gebäude</th><th scope="col">Anteil</th></tr></thead>'
+                   f'<tbody>{rows}</tbody></table>')
+        teile.append(f'{kopf}\n      <dl class="kz">{dl}</dl>{tab}')
+        for q in ((QUELLE_GV, QUELLE_ZENSUS) if g["art"] == "gemeinde" else (QUELLE_HH,)):
+            if q not in quellen:
+                quellen.append(q)
+    if not teile:
+        return ""
+    qtext = "; ".join(f'<a href="{esc(u)}" rel="noopener">{esc(t)}</a>' for t, u in quellen)
+    hinweis = " Zensus-Werte sind durch das Geheimhaltungsverfahren leicht verändert, Anteile gerundet." if QUELLE_ZENSUS in quellen else ""
+    return (f'<section class="ortszahlen" id="ortszahlen">\n      <h2>{esc(h2)}</h2>\n      <p>{esc(intro)}</p>'
+            + "".join(teile) + f'\n      <p class="quelle">Quellen: {qtext}.{hinweis}</p>\n    </section>')
 
 WAHL_MARKER = "leistungswahl"  # Marker im Anfrageformular von index.html für die Ankreuzliste der Leistungen
 
@@ -1430,7 +1588,7 @@ def render_content_page(ctx, c):
         ld.append(dict(service, serviceType=lo_le["name"],
                        areaServed={"@type": "AdministrativeArea", "name": lo_bz["gebiet"]}, url=url))
     elif kind == "stadtteil":
-        ld.append(dict(service, areaServed={"@type": "Place", "name": "Hamburg-" + entry["name"],
+        ld.append(dict(service, areaServed={"@type": "Place", "name": entry["name"] if entry["name"].startswith("Hamburg-") else "Hamburg-" + entry["name"],
                                             "containedInPlace": {"@type": "AdministrativeArea", "name": bezirk["gebiet"]}},
                        url=url))
     elif kind == "umland":
@@ -1488,6 +1646,10 @@ def render_content_page(ctx, c):
             secs.append(f'<section{attr}>\n      <h2>{esc(sec["h2"])}</h2>\n      {ctx.content_html(sec["html"].strip())}{cta}\n    </section>')
     if sprung:
         secs.insert(0, '<nav class="chips kombi-nav" aria-label="Kombinationen auf dieser Seite">' + "".join(sprung) + '</nav>')
+    if kind in ORTSTYPEN:  # amtliche Zahlen: erzeugte Seiten oben, von Hand geschriebene nach dem ersten Abschnitt
+        zahlen = ortsdaten_section(ctx, slug)
+        if zahlen:
+            secs.insert(0 if slug in s.generiert else min(1, len(secs)), zahlen)
     if kind == "leistung":
         zus = zusammen_section(ctx, entry)
         if zus:
@@ -1979,7 +2141,7 @@ def render_index(ctx):
                                        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
                                        "opens": "08:00", "closes": "20:00"}],
         "areaServed": [{"@type": "AdministrativeArea", "name": b["gebiet"]} for b in s.bezirke]
-                      + [{"@type": "City", "name": u["name"]} for u in ctx.pages(s.umland)],
+                      + [{"@type": "City", "name": u["name"]} for u in ctx.pages(s.umland) if u["slug"] not in s.generiert],
     }
     if f.get("profile"):  # belegte Einträge (Google, Branchenbücher), sobald sie online sind
         business["sameAs"] = f["profile"]
@@ -2352,6 +2514,8 @@ def _vp_ortsnamen(site, contents):
     bekannt = {w for n in alle for w in re.findall(r"[A-Za-zÄÖÜäöüß]+", n)}
     namen = {"Hamburg"}
     for it in site.bezirke + site.stadtteile + site.umland:
+        if it["slug"] in site.generiert:  # erzeugte Ortsseiten: Namen wie „Nieder …“, „Boden“, „Heide“ wären nur Fehlalarme
+            continue
         namen |= {w for w in re.split(r"[ ()\-]+", it["name"]) if len(w) >= 5 and w[0].isupper() and w not in ("Mitte", "Klein")}
     return namen, bekannt
 
@@ -2405,7 +2569,7 @@ def vorlage_check_orte(site, contents, warn):
     bez_by_name = {}
     for b in site.bezirke:
         bez_by_name[b["name"]] = bez_by_name[b.get("gebiet") or b["name"]] = b
-    seiten_orte = {it["name"] for it in site.bezirke + site.umland}
+    seiten_orte = {it["name"] for it in site.bezirke + site.umland if it["slug"] not in site.generiert}  # erzeugte: gleichnamige Dörfer anderswo
     for slug, c in contents.items():
         kind, where = c["type"], slug + ".json"
         if kind not in ORTSTYPEN and kind != LEISTUNG_ORT:
@@ -2427,8 +2591,8 @@ def vorlage_check_orte(site, contents, warn):
         else:
             own = e if kind == "bezirk" else site.bezirk_of(e) if kind == "stadtteil" else None
             ns = _vp_slug(e["name"])
-            if not any((i == 0 or slug[i - 1] == "-") and (ns == slug[i:] or ns.startswith(slug[i:] + "-"))
-                       for i in range(len(slug))):
+            if slug not in site.generiert and not any((i == 0 or slug[i - 1] == "-") and (ns == slug[i:] or ns.startswith(slug[i:] + "-"))
+                       for i in range(len(slug))):  # erzeugte Seiten: gleichnamige Orte bekommen Kreis/Gemeinde im Slug
                 warn(f"{where}: Slug passt nicht zum Ortsnamen '{e['name']}'")
         short = re.split(r"[ (]", e["name"])[0]
         for k in ("h1", "title", "description", "menu", "form_ort"):
@@ -2658,7 +2822,8 @@ def main(argv=None):
         has = lambda items: [x["slug"] for x in ctx.pages(items)]
         slugs = (has(site.leistungen) + [x["slug"] for x in ctx.lo_pages() if site.im_index(x["slug"])]
                  + has(site.bezirke + site.ratgeber)
-                 + [UEBERSICHT] + has(site.stadtteile) + [x for x in has(site.umland) if site.im_index(x)])
+                 + [UEBERSICHT] + [x for x in has(site.stadtteile) if site.im_index(x)]
+                 + [x for x in has(site.umland) if site.im_index(x)])
         bilder = {x: eigene_fotos(files.get(f"{x}.html")) for x in slugs}
         bilder[None] = eigene_fotos(files.get("index.html") or home_src)
         files["sitemap.xml"] = sitemap(site, slugs, today, lastmod_daten(ctx, slugs), bilder)
