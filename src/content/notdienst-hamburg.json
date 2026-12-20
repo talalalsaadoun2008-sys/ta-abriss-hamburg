@@ -2,23 +2,27 @@
   "slug": "notdienst-hamburg",
   "type": "ratgeber",
   "menu": "24/7 Notdienst",
-  "title": "24/7 Notdienst Hamburg: Rückbau & Räumung im Notfall | T&A",
-  "description": "Notfall in Hamburg? Wir sind rund um die Uhr erreichbar: Rückbau nach Wasser-, Brand- und Sturmschaden, kurzfristige Räumung und Schuttabfuhr.",
+  "title": "Notdienst Hamburg 24/7: Entrümpelung, Räumung & Rückbau | T&A",
+  "description": "24/7 Notdienst in Hamburg: Entrümpelung und Firmenräumung auch am Sonntag, Schuttabfuhr und Rückbau nach Wasser-, Brand- und Sturmschaden. Jetzt anrufen.",
   "label": "Notdienst · 24/7 erreichbar",
-  "h1": "24/7 Notdienst in Hamburg",
-  "lead": "Wasserschaden, Brand oder Sturm: Wenn es schnell gehen muss, sind wir rund um die Uhr erreichbar, auch nachts, am Wochenende und an Feiertagen. Ein Anruf genügt, alles Weitere klären wir sofort am Telefon.",
+  "h1": "24/7 Notdienst in Hamburg: Entrümpelung & Rückbau",
+  "lead": "Eine Räumung, die nicht bis Montag warten kann, ein Wasserschaden, Brand oder Sturm: Wir sind rund um die Uhr erreichbar, auch nachts, am Wochenende und an Feiertagen. Ein Anruf genügt, alles Weitere klären wir sofort am Telefon.",
   "facts": [
     "Rund um die Uhr erreichbar",
-    "Preis vor Beginn",
-    "Hamburg und Umgebung"
+    "Auch sonntags und feiertags",
+    "Preis vor Beginn"
   ],
   "image": "schutt",
-  "form_leistung": "Rückbau nach Wasserschaden",
+  "form_leistung": "Entrümpelung",
   "form_ort": "",
   "sections": [
     {
-      "h2": "Wobei wir im Notfall helfen",
-      "html": "<ul><li><strong>Wasserschaden</strong> Nasse Trockenbauwände, Böden und Dämmung raus, damit die Räume trocknen können. <a href=\"rueckbau-nach-wasserschaden-hamburg.html\">Mehr zum Rückbau nach Wasserschaden</a></li><li><strong>Brandschaden</strong> Verbrannte und verrußte Bauteile ausbauen und den Brandschutt abfahren, sobald die Feuerwehr die Räume freigegeben hat.</li><li><strong>Sturmschaden</strong> Umgestürzte Bäume, abgerissene Äste, zerstörte Gartenhäuser und Carports wegräumen.</li><li><strong>Kurzfristige Räumung</strong> Wohnung, Keller oder Lager müssen schnell leer werden, etwa vor einer Übergabe.</li><li><strong>Schutt muss sofort weg</strong> Schutt und Abfall auf der Baustelle, im Hof oder vor dem Haus abholen und entsorgen.</li></ul>"
+      "h2": "Notfall-Entrümpelung und Räumung in Hamburg",
+      "html": "<ul><li><strong>Firma oder Büro räumen</strong> Büro, Laden oder Lager müssen über Nacht oder am Sonntag leer sein, damit Ihr Betrieb weiterläuft? Wir kommen auch dann. <a href=\"hausverwaltung-gewerbe-hamburg.html\">Mehr für Firmen und Hausverwaltungen</a></li><li><strong>Wohnung vor der Übergabe</strong> Morgen ist Übergabe und die Wohnung ist noch voll? Wir räumen kurzfristig, auf Wunsch besenrein. <a href=\"wohnung-besenrein-uebergeben-hamburg.html\">Mehr zur besenreinen Übergabe</a></li><li><strong>Haushaltsauflösung mit Frist</strong> Nach einem Todesfall setzt der Vermieter oft eine kurze Frist. Wir räumen die Wohnung schnell und mit Rücksicht. <a href=\"wohnung-aufloesen-todesfall-hamburg.html\">Mehr zur Wohnungsauflösung</a></li><li><strong>Keller, Dachboden und Garage</strong> Schnell leer räumen, etwa nach einem Wasserschaden oder vor einer Begehung.</li><li><strong>Für Hausverwaltungen</strong> Zurückgelassene Möbel und Müll nach einem Auszug, Sperrmüll im Hof oder im Treppenhaus: Wir räumen nach Freigabe durch die Verwaltung.</li><li><strong>Sperrmüll und Möbel sofort weg</strong> Möbel, Sperrmüll und Hausrat abholen und entsorgen, wenn es nicht warten kann. <a href=\"entruempelung-hamburg.html\">Mehr zur Entrümpelung</a></li></ul>"
+    },
+    {
+      "h2": "Rückbau nach Wasserschaden, Brandschaden und Sturmschaden",
+      "html": "<ul><li><strong>Wasserschaden</strong> Nasse Trockenbauwände, Böden und Dämmung raus, damit die Räume trocknen können. <a href=\"rueckbau-nach-wasserschaden-hamburg.html\">Mehr zum Rückbau nach Wasserschaden</a></li><li><strong>Brandschaden</strong> Verbrannte und verrußte Bauteile ausbauen und den Brandschutt abfahren, sobald die Feuerwehr die Räume freigegeben hat.</li><li><strong>Sturmschaden</strong> Umgestürzte Bäume, abgerissene Äste, zerstörte Gartenhäuser und Carports wegräumen.</li><li><strong>Bad oder Küche muss raus</strong> Die Handwerker sind schon gebucht und der Rückbau fehlt noch? Wir bauen kurzfristig aus. <a href=\"bad-rausreissen-hamburg.html\">Mehr zum Bad-Rückbau</a></li><li><strong>Schutt muss sofort weg</strong> Schutt und Abfall auf der Baustelle, im Hof oder vor dem Haus abholen und entsorgen. <a href=\"schuttabholung-hamburg.html\">Mehr zur Schuttabholung</a></li></ul>"
     },
     {
       "h2": "So läuft ein Notfall-Einsatz ab",
@@ -26,13 +30,17 @@
     },
     {
       "h2": "Was Sie bis zu unserer Ankunft tun können",
-      "html": "<ul><li><strong>Wasser abstellen</strong> Beim Wasserschaden den Haupthahn schließen, meist im Keller oder am Wasserzähler.</li><li><strong>Strom ausschalten</strong> Die Sicherung für den betroffenen Bereich ausschalten, wenn Sie gefahrlos herankommen.</li><li><strong>Fotos machen</strong> Den Schaden fotografieren, bevor etwas weggeräumt wird. Das hilft auch bei der Versicherung.</li><li><strong>Versicherung informieren</strong> Melden Sie den Schaden möglichst früh bei Ihrer Versicherung.</li><li><strong>Nichts Tragendes entfernen</strong> Wände, Balken und Stützen nicht selbst entfernen. Bei Einsturzgefahr Abstand halten und 112 rufen.</li></ul>"
+      "html": "<ul><li><strong>Wasser abstellen</strong> Beim Wasserschaden den Haupthahn schließen, meist im Keller oder am Wasserzähler.</li><li><strong>Strom ausschalten</strong> Die Sicherung für den betroffenen Bereich ausschalten, wenn Sie gefahrlos herankommen.</li><li><strong>Fotos machen</strong> Den Schaden fotografieren, bevor etwas weggeräumt wird. Das hilft auch bei der Versicherung.</li><li><strong>Versicherung informieren</strong> Melden Sie den Schaden möglichst früh bei Ihrer Versicherung.</li><li><strong>Nichts Tragendes entfernen</strong> Wände, Balken und Stützen nicht selbst entfernen. Bei Einsturzgefahr Abstand halten und 112 rufen.</li><li><strong>Wichtiges beiseitelegen</strong> Vor einer Räumung Dokumente, Schlüssel und Wertsachen sichern, damit nichts verloren geht.</li></ul>"
     }
   ],
   "faq": [
     {
       "q": "Sind Sie wirklich rund um die Uhr erreichbar?",
       "a": "Ja. Sie erreichen uns Tag und Nacht, auch am Wochenende und an Feiertagen, unter 0176 32896617 oder per WhatsApp."
+    },
+    {
+      "q": "Entrümpeln Sie auch am Sonntag?",
+      "a": "Ja. Wenn Büro, Laden, Lager oder Wohnung kurzfristig leer sein müssen und es nicht bis Montag warten kann, kommen wir auch am Sonntag, nachts oder an Feiertagen. Den Preis nennen wir Ihnen vorher."
     },
     {
       "q": "Wie schnell sind Sie vor Ort?",

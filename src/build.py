@@ -1385,13 +1385,28 @@ def page_head(ctx, *, title, description, canonical=None, og=None, ld=(), noinde
     return "\n".join(out)
 
 
-ND_ICONS = [  # Karten „Wobei wir im Notfall helfen“ in dieser Reihenfolge: Wasser, Feuer, Sturm, Räumen, Schutt
-    '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',
-    '<path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 2 1.5 3 2.5 3 0-3-1-5 0-8z"/>',
-    '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8"/>',
-    '<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
-    '<path d="M3 16V8h11v8M14 11h4l3 3v2h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
-]
+ND_ICONS = {  # Symbole der Notdienst-Karten, gewählt nach Stichwort im Kartentitel (erstes Stichwort gewinnt)
+    "tropfen": '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',
+    "flamme": '<path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 2 1.5 3 2.5 3 0-3-1-5 0-8z"/>',
+    "wind": '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8"/>',
+    "kiste": '<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
+    "laster": '<path d="M3 16V8h11v8M14 11h4l3 3v2h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
+    "gebaeude": '<path d="M4 21V5l8-2v18M12 9h8v12M2 21h20"/><path d="M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/>',
+    "haus": '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+    "hammer": '<path d="M14 4l6 6-3 3-6-6z"/><path d="M12 8l-8 8 3 3 8-8"/>',
+    "uhr": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+}
+ND_STICHWORTE = [("wasser", "tropfen"), ("brand", "flamme"), ("sturm", "wind"), ("schutt", "laster"), ("sperrmüll", "laster"),
+                 ("firma", "gebaeude"), ("büro", "gebaeude"), ("verwaltung", "gebaeude"), ("wohnung", "haus"),
+                 ("haushalt", "haus"), ("keller", "kiste"), ("bad", "hammer"), ("küche", "hammer")]
+
+
+def _nd_icon(titel):
+    t = titel.lower()
+    name = next((icon for wort, icon in ND_STICHWORTE if wort in t), "uhr")
+    return f'<svg viewBox="0 0 24 24" aria-hidden="true">{ND_ICONS[name]}</svg>'
+
+
 
 
 def _nd_items(html):
@@ -1405,7 +1420,7 @@ def _nd_items(html):
 
 def render_notdienst(ctx, c):
     """24/7-Notdienst: großer Anrufknopf oben, Einsatzbereiche als Karten, Ablauf, Tipps bis zur Ankunft, Fragen,
-    Anfrageformular. Inhalte aus src/content/notdienst-hamburg.json (sections[0] Karten, [1] Ablauf, [2] Tipps)."""
+    Anfrageformular. Inhalte aus src/content/notdienst-hamburg.json (Abschnitte vor dem <ol>-Ablauf = Karten, danach Tipps)."""
     s, f = ctx.site, ctx.site.firma
     slug = c["slug"]
     entry = s.entry[slug]
@@ -1413,7 +1428,15 @@ def render_notdienst(ctx, c):
     firma_ref = ld_firma(s)
     ld = [breadcrumb_ld([("Startseite", s.base), (entry["name"], url)]),
           {"@context": "https://schema.org", "@type": "WebPage", "name": c["h1"], "url": url,
-           "description": c["description"], "about": firma_ref, "inLanguage": "de-DE"}]
+           "description": c["description"], "about": firma_ref, "inLanguage": "de-DE"},
+          {"@context": "https://schema.org", "@type": "Service", "@id": url + "#notdienst", "name": entry["name"],
+           "serviceType": "Notdienst: Entrümpelung, Räumung und Rückbau", "description": c["description"],
+           "provider": firma_ref, "areaServed": {"@type": "City", "name": "Hamburg"}, "url": url,
+           "availableChannel": {"@type": "ServiceChannel", "servicePhone": {"@type": "ContactPoint",
+                                "telephone": f["telefon_schema"], "contactType": "Notdienst", "availableLanguage": "de"}},
+           "hoursAvailable": {"@type": "OpeningHoursSpecification", "dayOfWeek": [
+               "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+               "opens": "00:00", "closes": "23:59"}}]
     faq = [(x["q"], ctx.drop_dead_links(inline_html(x["a"]))) for x in c["faq"]]
     if faq:
         ld.append(faq_jsonld(s, [(x["q"], ctx.drop_dead_links(x["a"])) for x in c["faq"]]))
@@ -1441,26 +1464,29 @@ def render_notdienst(ctx, c):
     <p class="nd-112"><span aria-hidden="true">⚠</span><span><b>Gefahr für Leib und Leben?</b> Rufen Sie zuerst den Notruf 112.</span></p>
   </aside>
 </div></section>'''
-    labels = ["Einsatzbereiche", "Ablauf", "Bis wir da sind"]
+    # Abschnitte vor dem Ablauf (<ol>) = Karten, der Ablauf = Schritte auf dunklem Band, danach = Tipps
+    i_ablauf = next((i for i, sec in enumerate(c["sections"]) if sec["html"].lstrip().startswith("<ol>")), len(c["sections"]))
     secs = []
     for i, sec in enumerate(c["sections"]):
         html = ctx.content_html(sec["html"].strip())
         items = _nd_items(html)
-        if i == 0 and items:
+        band = ""
+        if i < i_ablauf and items:
+            label = ["Entrümpelung & Räumung", "Rückbau & Schäden"][i] if i < 2 else "Einsatzbereiche"
             inner = '<div class="nd-faelle">' + "".join(
-                f'<article class="nd-fall"><span class="i"><svg viewBox="0 0 24 24" aria-hidden="true">'
-                f'{ND_ICONS[j % len(ND_ICONS)]}</svg></span><h3>{t}</h3><p>{x}</p></article>'
-                for j, (t, x) in enumerate(items)) + "</div>"
-        elif i == 1 and items:
+                f'<article class="nd-fall"><span class="i">{_nd_icon(t)}</span><h3>{t}</h3><p>{x}</p></article>'
+                for t, x in items) + "</div>"
+        elif i == i_ablauf and items:
+            label, band = "Ablauf", " band"
             inner = '<div class="nd-schritte">' + "".join(
                 f'<div class="nd-schritt"><h3>{t}</h3><p>{x}</p></div>' for t, x in items) + "</div>"
-        elif i == 2 and items:
+        elif items:
+            label = "Bis wir da sind"
             inner = '<ul class="nd-tipps">' + "".join(
                 f'<li>{CHECK_SVG}<span><b>{t}</b><span>{x}</span></span></li>' for t, x in items) + "</ul>"
         else:
+            label = "Notdienst"
             inner = f'<div class="prose">{html}</div>'
-        band = " band" if i == 1 else ""
-        label = labels[i] if i < len(labels) else "Notdienst"
         secs.append(f'''<section class="nd-sec{band}"><div class="wrap">
   <div class="head"><p class="label">{label}</p><h2>{esc(sec["h2"])}</h2></div>
   {inner}
