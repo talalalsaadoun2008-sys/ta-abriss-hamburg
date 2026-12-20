@@ -780,3 +780,78 @@ nav.links a{white-space:nowrap}
 .stimmen-note a,.stimme figcaption a{color:inherit;text-decoration:none}
 .stimmen-note a:hover,.stimme figcaption a:hover{text-decoration:underline}
 .gmap-stimmen{aspect-ratio:21/9;margin-top:1.4rem}@media (max-width:600px){.gmap-stimmen{aspect-ratio:4/5}}
+
+/* 24/7-Notdienst (Entwurf 20.12.2026): rundes Siegel im Hero der Startseite, verlinkt auf notdienst-hamburg.html */
+.siegel-247{position:absolute;z-index:3;top:clamp(.9rem,2.2vw,1.6rem);right:max(16px,calc((100% - 70rem)/2 + 16px));width:clamp(88px,10vw,128px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#fff;background:radial-gradient(circle at 34% 28%,#f37a43 0%,var(--accent-photo) 46%,#a53c10 100%);box-shadow:0 16px 36px -12px rgba(226,87,28,.8),inset 0 0 0 3px rgba(255,255,255,.16);transition:transform .35s var(--ease-out);animation:rise .8s .5s var(--ease-out) both}
+.siegel-247::before{content:"";position:absolute;inset:-7px;border-radius:50%;border:2px solid var(--accent-photo);animation:siegel-puls 2.4s ease-out infinite}
+.siegel-247::after{content:"";position:absolute;inset:11%;border-radius:50%;border:1px solid rgba(255,255,255,.35)}
+.siegel-ring{position:absolute;inset:0;width:100%;height:100%;transform-origin:50% 50%;animation:siegel-dreh 22s linear infinite}
+.siegel-ring text{font-family:var(--f-mono);font-size:9.6px;font-weight:600;letter-spacing:.14em;fill:rgba(255,255,255,.95)}
+.siegel-kern{position:relative;display:grid;justify-items:center;line-height:1}
+.siegel-zahl{font-family:var(--f-display);font-weight:800;font-size:clamp(1.6rem,2.5vw,2.35rem);letter-spacing:.01em}
+.siegel-wort{font-family:var(--f-mono);font-size:clamp(.5rem,.75vw,.62rem);letter-spacing:.16em;text-transform:uppercase;margin-top:.25rem}
+.siegel-247:hover{transform:scale(1.07) rotate(-5deg)}
+.siegel-247:focus-visible{outline:3px solid #fff;outline-offset:6px}
+@keyframes siegel-puls{0%{transform:scale(.94);opacity:.85}100%{transform:scale(1.28);opacity:0}}
+@keyframes siegel-dreh{to{transform:rotate(360deg)}}
+@media (max-width:719px){.hero .wrap{padding-top:6.75rem}}
+@media (prefers-reduced-motion:reduce){.siegel-247,.siegel-247::before,.siegel-ring{animation:none}}
+
+/* Notdienst-Seite */
+.nd-hero{position:relative;isolation:isolate;overflow:hidden;background:#12171a;color:#fff}
+.nd-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60rem 30rem at 85% -10%,rgba(226,87,28,.38),transparent 60%),radial-gradient(40rem 24rem at -10% 110%,rgba(226,87,28,.16),transparent 60%)}
+.nd-hero .wrap{padding-block:clamp(2.75rem,7vw,5.5rem);display:grid;gap:clamp(1.75rem,4vw,3.5rem);align-items:center}
+@media (min-width:960px){.nd-hero .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
+.nd-kicker{display:inline-flex;align-items:center;gap:.55rem;font-family:var(--f-mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);padding:.35rem .8rem;border-radius:999px}
+.nd-punkt{width:9px;height:9px;border-radius:50%;background:#3ccf6e;box-shadow:0 0 0 0 rgba(60,207,110,.6);animation:nd-blink 1.8s ease-out infinite}
+@keyframes nd-blink{0%{box-shadow:0 0 0 0 rgba(60,207,110,.6)}100%{box-shadow:0 0 0 10px rgba(60,207,110,0)}}
+.nd-hero h1{font-size:clamp(2.6rem,7vw,4.9rem);font-weight:800;text-transform:uppercase;margin-top:1.1rem;max-width:15ch}
+.nd-hero h1 em{font-style:normal;color:var(--accent-photo)}
+.nd-hero .lead{margin-top:1.1rem;max-width:36rem;font-size:1.18rem;color:rgba(255,255,255,.86)}
+.nd-karte{background:#fff;color:#1c2328;border-radius:16px;padding:clamp(1.35rem,3vw,2rem);box-shadow:0 30px 70px -20px rgba(0,0,0,.6);display:grid;gap:.9rem;position:relative}
+.nd-karte::before{content:"24/7";position:absolute;top:-18px;right:20px;font-family:var(--f-display);font-weight:800;font-size:1.25rem;color:#fff;background:var(--accent-photo);padding:.3rem .8rem;border-radius:999px;box-shadow:0 10px 24px -8px rgba(226,87,28,.8)}
+.nd-karte .label{color:#5b656c}
+.nd-karte h2{font-size:1.9rem;text-transform:uppercase}
+.nd-anruf{display:flex;align-items:center;gap:.9rem;text-decoration:none;color:#fff;background:var(--accent);border-radius:12px;padding:1rem 1.15rem;transition:transform .25s var(--ease-out),box-shadow .25s var(--ease-out)}
+.nd-anruf:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px var(--accent)}
+.nd-anruf .ico{width:30px;height:30px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nd-anruf small{display:block;font-size:.8rem;opacity:.9;letter-spacing:.04em}
+.nd-anruf strong{display:block;font-family:var(--f-display);font-size:1.85rem;line-height:1;letter-spacing:.02em}
+.nd-karte .btn{justify-content:center}
+.nd-112{display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:#5b656c;border-top:1px solid #e6e9e6;padding-top:.85rem}
+.nd-112 b{color:#b3261e}
+.nd-sec{padding-block:clamp(3rem,7vw,5rem)}
+.nd-sec .head{display:grid;gap:.6rem;margin-bottom:clamp(1.5rem,3vw,2.25rem);max-width:44rem}
+.nd-sec .head p{color:var(--muted)}
+.nd-faelle{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+.nd-fall{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.35rem;display:grid;gap:.55rem;align-content:start;transition:transform .3s var(--ease-out),box-shadow .3s var(--ease-out),border-color .3s}
+.nd-fall:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.nd-fall .i{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent)}
+.nd-fall .i svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nd-fall h3{font-size:1.4rem}
+.nd-fall p{color:var(--muted);font-size:.98rem}
+.nd-fall a{color:var(--accent);font-weight:600;font-size:.95rem}
+.nd-schritte{display:grid;gap:1rem;counter-reset:nd;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.nd-schritt{counter-increment:nd;border-top:3px solid var(--accent-photo);padding-top:1rem;display:grid;gap:.4rem}
+.nd-schritt::before{content:"0" counter(nd);font-family:var(--f-display);font-weight:800;font-size:2.4rem;line-height:1;color:var(--accent-photo)}
+.nd-schritt h3{font-size:1.35rem}
+.band .nd-schritt p{color:color-mix(in srgb,var(--band-ink) 75%,transparent)}
+.nd-tipps{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));list-style:none;margin:0;padding:0}
+.nd-tipps li{display:flex;gap:.75rem;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem}
+.nd-tipps li svg{width:22px;height:22px;flex:none;margin-top:.1rem;fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.nd-tipps b{display:block}
+.nd-tipps span{color:var(--muted);font-size:.95rem}
+.nd-faq{display:grid;gap:.6rem;max-width:48rem}
+.nd-faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem}
+.nd-faq summary{font-weight:700;cursor:pointer}
+.nd-faq details p{margin-top:.6rem;color:var(--muted)}
+.nd-schluss{background:var(--accent);color:#fff}
+.nd-schluss .wrap{padding-block:clamp(2.5rem,6vw,4rem);display:flex;flex-wrap:wrap;gap:1.25rem 2rem;align-items:center;justify-content:space-between}
+.nd-schluss h2{font-size:clamp(2rem,4.5vw,2.9rem)}
+.nd-schluss p{opacity:.92;margin-top:.4rem}
+.nd-schluss .btn{background:#fff;color:#1c2328}
+.nd-schluss .btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.8)}
+@media (prefers-reduced-motion:reduce){.nd-punkt{animation:none}}
+.nd-facts{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:1.25rem;font-size:.95rem;color:rgba(255,255,255,.88)}
+.nd-facts span{display:inline-flex;align-items:center;gap:.45rem}
+.nd-facts svg{width:18px;height:18px;fill:none;stroke:var(--accent-photo);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}

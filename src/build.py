@@ -69,7 +69,8 @@ UEBERSICHT = "einsatzgebiet"  # erzeugte Übersichtsseite einsatzgebiet.html
 ABOUT = "ueber-uns"  # Über-uns-Seite: läuft als ratgeber, aber mit AboutPage-Daten und ohne Quellen-Pflicht
 KOMBI = "kombi-pakete"  # Kombi-Pakete „Alles aus einer Hand“: ratgeber ohne Quellen-Pflicht, WebPage-Daten, unter Leistungen
 ARBEITEN = "unsere-arbeiten"  # Fotos aus echten Aufträgen: ratgeber ohne Quellen-Pflicht, Galerie-Seite, neben „Über uns“
-SONDERSEITEN = (ABOUT, KOMBI, ARBEITEN)  # stehen in site.json unter ratgeber, sind aber keine Ratgeber (Menü, Fußzeile, llms.txt)
+NOTDIENST = "notdienst-hamburg"  # 24/7-Notdienst: läuft als ratgeber (Sonderseite), eigenes Layout in render_notdienst
+SONDERSEITEN = (ABOUT, KOMBI, ARBEITEN, NOTDIENST)  # stehen in site.json unter ratgeber, sind aber keine Ratgeber (Menü, Fußzeile, llms.txt)
 ZUSAMMEN_MIN, ZUSAMMEN_MAX = 2, 4  # Einträge in „Oft zusammen gebucht“ je Leistung
 SECTION_TAGS = {"p", "ul", "ol", "li", "strong", "em", "h3", "a"}
 INLINE_TAGS = {"strong", "em", "a"}
@@ -801,7 +802,7 @@ def render_footer(ctx, current, on_home, fab_href):
     bez = "".join(li(x) for x in ctx.pages(s.bezirke))
     rat_alle = [x for x in ctx.pages(s.ratgeber) if x["slug"] not in SONDERSEITEN]
     rat = [x for x in rat_alle if x["slug"] in s.fusszeile_ratgeber] if s.fusszeile_ratgeber else rat_alle
-    rest = "".join(li(x) for x in ctx.pages([s.entry[x] for x in (ABOUT, ARBEITEN) if x in s.entry]) + s.rechtliches)
+    rest = "".join(li(x) for x in ctx.pages([s.entry[x] for x in (NOTDIENST, ABOUT, ARBEITEN) if x in s.entry]) + s.rechtliches)
     uml ="".join(li(s.entry[x]) for x in s.menue_umland if ctx.has(x))  # kurze Ortsliste, Linktext = Ortsname
     alle = mehr(f"{UEBERSICHT}.html", "Alle Orte im Einsatzgebiet", current == UEBERSICHT)
     ids = home_ids(ctx.home_src)
@@ -1384,7 +1385,111 @@ def page_head(ctx, *, title, description, canonical=None, og=None, ld=(), noinde
     return "\n".join(out)
 
 
+ND_ICONS = [  # Karten „Wobei wir im Notfall helfen“ in dieser Reihenfolge: Wasser, Feuer, Sturm, Räumen, Schutt
+    '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',
+    '<path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 2 1.5 3 2.5 3 0-3-1-5 0-8z"/>',
+    '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8"/>',
+    '<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
+    '<path d="M3 16V8h11v8M14 11h4l3 3v2h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
+]
+
+
+def _nd_items(html):
+    """<li><strong>Titel</strong> Text</li> → [(Titel, Text-HTML)] für die Bausteine der Notdienst-Seite."""
+    out = []
+    for li in re.findall(r"<li>(.*?)</li>", html, re.S):
+        m = re.match(r"\s*<strong>(.*?)</strong>\s*(.*)", li, re.S)
+        out.append((m.group(1).strip(), m.group(2).strip()) if m else ("", li.strip()))
+    return out
+
+
+def render_notdienst(ctx, c):
+    """24/7-Notdienst: großer Anrufknopf oben, Einsatzbereiche als Karten, Ablauf, Tipps bis zur Ankunft, Fragen,
+    Anfrageformular. Inhalte aus src/content/notdienst-hamburg.json (sections[0] Karten, [1] Ablauf, [2] Tipps)."""
+    s, f = ctx.site, ctx.site.firma
+    slug = c["slug"]
+    entry = s.entry[slug]
+    url = s.url(slug)
+    firma_ref = ld_firma(s)
+    ld = [breadcrumb_ld([("Startseite", s.base), (entry["name"], url)]),
+          {"@context": "https://schema.org", "@type": "WebPage", "name": c["h1"], "url": url,
+           "description": c["description"], "about": firma_ref, "inLanguage": "de-DE"}]
+    faq = [(x["q"], ctx.drop_dead_links(inline_html(x["a"]))) for x in c["faq"]]
+    if faq:
+        ld.append(faq_jsonld(s, [(x["q"], ctx.drop_dead_links(x["a"])) for x in c["faq"]]))
+    og = [("type", "website"), ("locale", "de_DE"), ("site_name", f["name"]), ("title", c["title"]),
+          ("description", c["description"]), *s.og_bild(c["image"]), ("url", url)]
+    head = page_head(ctx, title=c["title"], description=c["description"], canonical=url, og=og, ld=ld,
+                     noindex=not s.im_index(slug))
+    tel = esc(f["telefon_link"])
+    wa = (f'https://wa.me/{esc(f["whatsapp"])}?text=' +
+          "Notfall%3A%20Hallo%20T%26A%2C%20ich%20brauche%20schnell%20Hilfe.%20Fotos%20und%20Adresse%20schicke%20ich%20gleich%3A%20")
+    h1 = esc(c["h1"]).replace("24/7", "<em>24/7</em>", 1)
+    facts = "".join(f"<span>{CHECK_SVG}{esc(x)}</span>" for x in c["facts"])
+    hero = f'''<section class="nd-hero"><div class="wrap">
+  <div>
+    <span class="nd-kicker"><span class="nd-punkt" aria-hidden="true"></span>{esc(c["label"])}</span>
+    <h1>{h1}</h1>
+    <p class="lead">{esc(c["lead"])}</p>
+    <div class="nd-facts">{facts}</div>
+  </div>
+  <aside class="nd-karte" aria-labelledby="nd-karte-h">
+    <p class="label">Notfall-Termin</p>
+    <h2 id="nd-karte-h">Direkt anrufen</h2>
+    <a class="nd-anruf" href="tel:{tel}">{PHONE_SVG}<span><small>Rund um die Uhr erreichbar</small><strong>{esc(f["telefon"])}</strong></span></a>
+    <a class="btn alt" href="{wa}" target="_blank" rel="noopener">{CHAT_SVG}Fotos per WhatsApp senden</a>
+    <p class="nd-112"><span aria-hidden="true">⚠</span><span><b>Gefahr für Leib und Leben?</b> Rufen Sie zuerst den Notruf 112.</span></p>
+  </aside>
+</div></section>'''
+    labels = ["Einsatzbereiche", "Ablauf", "Bis wir da sind"]
+    secs = []
+    for i, sec in enumerate(c["sections"]):
+        html = ctx.content_html(sec["html"].strip())
+        items = _nd_items(html)
+        if i == 0 and items:
+            inner = '<div class="nd-faelle">' + "".join(
+                f'<article class="nd-fall"><span class="i"><svg viewBox="0 0 24 24" aria-hidden="true">'
+                f'{ND_ICONS[j % len(ND_ICONS)]}</svg></span><h3>{t}</h3><p>{x}</p></article>'
+                for j, (t, x) in enumerate(items)) + "</div>"
+        elif i == 1 and items:
+            inner = '<div class="nd-schritte">' + "".join(
+                f'<div class="nd-schritt"><h3>{t}</h3><p>{x}</p></div>' for t, x in items) + "</div>"
+        elif i == 2 and items:
+            inner = '<ul class="nd-tipps">' + "".join(
+                f'<li>{CHECK_SVG}<span><b>{t}</b><span>{x}</span></span></li>' for t, x in items) + "</ul>"
+        else:
+            inner = f'<div class="prose">{html}</div>'
+        band = " band" if i == 1 else ""
+        label = labels[i] if i < len(labels) else "Notdienst"
+        secs.append(f'''<section class="nd-sec{band}"><div class="wrap">
+  <div class="head"><p class="label">{label}</p><h2>{esc(sec["h2"])}</h2></div>
+  {inner}
+</div></section>''')
+    if faq:
+        qa = "\n    ".join(f'<details><summary>{esc(q)}</summary><p>{ctx.fix_home_links(a)}</p></details>' for q, a in faq)
+        secs.append(f'''<section class="nd-sec" id="fragen" style="padding-top:0"><div class="wrap">
+  <div class="head"><p class="label">Fragen</p><h2>Häufige Fragen zum Notdienst</h2></div>
+  <div class="nd-faq">
+    {qa}
+  </div>
+</div></section>''')
+    secs.append(f'''<section class="nd-schluss"><div class="wrap">
+  <div><h2>Notfall? Wir sind erreichbar.</h2><p>Tag und Nacht, auch am Wochenende und an Feiertagen.</p></div>
+  <div class="ctas" style="display:flex;gap:.75rem;flex-wrap:wrap"><a class="btn" href="tel:{tel}">{PHONE_SVG}{esc(f["telefon"])}</a><a class="btn line" href="{wa}" target="_blank" rel="noopener">{CHAT_SVG}WhatsApp</a></div>
+</div></section>''')
+    secs.append(contact_section(ctx, c["form_leistung"], c["form_ort"], c["menu"].strip()))
+    crumbs = crumbs_html([("Startseite", ctx.home), (entry["name"], None)])
+    body = "\n\n".join([
+        render_header(ctx, slug, False, "#anfrage"),
+        '<main id="start">\n' + crumbs + "\n" + hero + "\n\n" + "\n\n".join(secs) + "\n</main>",
+        render_footer(ctx, slug, False, "#anfrage"),
+    ])
+    return doc(head, body, f"{ctx.content_rel}/{slug}.json")
+
+
 def render_content_page(ctx, c):
+    if c["slug"] == NOTDIENST:
+        return render_notdienst(ctx, c)
     s, f = ctx.site, ctx.site.firma
     slug, kind = c["slug"], c["type"]
     entry = s.entry[slug]

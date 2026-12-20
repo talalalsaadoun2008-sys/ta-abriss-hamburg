@@ -1,0 +1,50 @@
+{
+  "slug": "notdienst-hamburg",
+  "type": "ratgeber",
+  "menu": "24/7 Notdienst",
+  "title": "24/7 Notdienst Hamburg: Rückbau & Räumung im Notfall | T&A",
+  "description": "Notfall in Hamburg? Wir sind rund um die Uhr erreichbar: Rückbau nach Wasser-, Brand- und Sturmschaden, kurzfristige Räumung und Schuttabfuhr.",
+  "label": "Notdienst · 24/7 erreichbar",
+  "h1": "24/7 Notdienst in Hamburg",
+  "lead": "Wasserschaden, Brand oder Sturm: Wenn es schnell gehen muss, sind wir rund um die Uhr erreichbar, auch nachts, am Wochenende und an Feiertagen. Ein Anruf genügt, alles Weitere klären wir sofort am Telefon.",
+  "facts": [
+    "Rund um die Uhr erreichbar",
+    "Preis vor Beginn",
+    "Hamburg und Umgebung"
+  ],
+  "image": "schutt",
+  "form_leistung": "Rückbau nach Wasserschaden",
+  "form_ort": "",
+  "sections": [
+    {
+      "h2": "Wobei wir im Notfall helfen",
+      "html": "<ul><li><strong>Wasserschaden</strong> Nasse Trockenbauwände, Böden und Dämmung raus, damit die Räume trocknen können. <a href=\"rueckbau-nach-wasserschaden-hamburg.html\">Mehr zum Rückbau nach Wasserschaden</a></li><li><strong>Brandschaden</strong> Verbrannte und verrußte Bauteile ausbauen und den Brandschutt abfahren, sobald die Feuerwehr die Räume freigegeben hat.</li><li><strong>Sturmschaden</strong> Umgestürzte Bäume, abgerissene Äste, zerstörte Gartenhäuser und Carports wegräumen.</li><li><strong>Kurzfristige Räumung</strong> Wohnung, Keller oder Lager müssen schnell leer werden, etwa vor einer Übergabe.</li><li><strong>Schutt muss sofort weg</strong> Schutt und Abfall auf der Baustelle, im Hof oder vor dem Haus abholen und entsorgen.</li></ul>"
+    },
+    {
+      "h2": "So läuft ein Notfall-Einsatz ab",
+      "html": "<ol><li><strong>Anrufen</strong> Sie erreichen uns rund um die Uhr unter 0176 32896617. Schildern Sie kurz, was passiert ist.</li><li><strong>Fotos schicken</strong> Per WhatsApp ein paar Bilder und die Adresse. So können wir den Aufwand sofort einschätzen.</li><li><strong>Preis und Termin</strong> Sie erfahren den Preis, bevor wir anfangen, und wann wir bei Ihnen sein können.</li></ol>"
+    },
+    {
+      "h2": "Was Sie bis zu unserer Ankunft tun können",
+      "html": "<ul><li><strong>Wasser abstellen</strong> Beim Wasserschaden den Haupthahn schließen, meist im Keller oder am Wasserzähler.</li><li><strong>Strom ausschalten</strong> Die Sicherung für den betroffenen Bereich ausschalten, wenn Sie gefahrlos herankommen.</li><li><strong>Fotos machen</strong> Den Schaden fotografieren, bevor etwas weggeräumt wird. Das hilft auch bei der Versicherung.</li><li><strong>Versicherung informieren</strong> Melden Sie den Schaden möglichst früh bei Ihrer Versicherung.</li><li><strong>Nichts Tragendes entfernen</strong> Wände, Balken und Stützen nicht selbst entfernen. Bei Einsturzgefahr Abstand halten und 112 rufen.</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Sind Sie wirklich rund um die Uhr erreichbar?",
+      "a": "Ja. Sie erreichen uns Tag und Nacht, auch am Wochenende und an Feiertagen, unter 0176 32896617 oder per WhatsApp."
+    },
+    {
+      "q": "Wie schnell sind Sie vor Ort?",
+      "a": "So schnell wie möglich. Wann genau wir bei Ihnen sein können, sagen wir Ihnen direkt am Telefon."
+    },
+    {
+      "q": "Was kostet ein Notfall-Einsatz?",
+      "a": "Das hängt vom Schaden und vom Aufwand ab. Den Preis nennen wir Ihnen, bevor wir mit der Arbeit beginnen."
+    },
+    {
+      "q": "Was mache ich bei Gefahr für Menschen?",
+      "a": "Rufen Sie zuerst den Notruf 112. Feuerwehr und Rettungsdienst haben immer Vorrang. Wir kommen danach für Rückbau, Räumung und Entsorgung."
+    }
+  ]
+}

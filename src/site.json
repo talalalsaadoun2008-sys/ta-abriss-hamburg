@@ -407,7 +407,8 @@
     {"slug": "wohnung-besenrein-uebergeben-hamburg", "name": "Wohnung besenrein übergeben"},
     {"slug": "kombi-pakete", "name": "Kombi-Pakete"},
     {"slug": "ueber-uns", "name": "Über uns"},
-    {"slug": "unsere-arbeiten", "name": "Unsere Arbeiten"}
+    {"slug": "unsere-arbeiten", "name": "Unsere Arbeiten"},
+    {"slug": "notdienst-hamburg", "name": "24/7 Notdienst"}
   ],
   "erfahrung": {
     "hinweis": "Satz zur Erfahrung im Kopf der Ortsseiten. Grundlage: Talal am 26.11.2026 (fast alle Hamburger Stadtteile, vor allem Entrümpelung, Gartenarbeit, Abriss; Abriss oft in Dörfern rund um Hamburg). Einzelne Seiten können im Inhalt mit \"erfahrung\" abweichen.",
