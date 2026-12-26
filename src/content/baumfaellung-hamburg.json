@@ -3,12 +3,12 @@
   "type": "leistung",
   "menu": "Baumfällung",
   "title": "Baumfällung Hamburg ✓ ab 300 € ✓ Genehmigung | T&A",
-  "description": "Baum fällen lassen in Hamburg: Wir klären vorher die Genehmigungsfrage und fahren Holz und Äste ab.",
+  "description": "Baum fällen lassen in Hamburg: Wir helfen beim Fällantrag und fahren Holz und Äste ab.",
   "label": "Leistung · Baumfällung",
   "h1": "Baum fällen lassen in Hamburg",
   "lead": "Ein Baum im Garten soll weg, weil er zu groß geworden ist, krank ist oder einem Bauvorhaben im Weg steht? T&A Abriss, Rückbau & Entrümpelung fällt Bäume in Hamburg und im Umland und fährt Holz und Äste ab. Vor der Fällung klären wir mit Ihnen, ob eine Genehmigung nötig ist.",
   "facts": [
-    "Genehmigungsfrage vorher geklärt",
+    "Hilfe beim Fällantrag",
     "Holz und Äste werden abgefahren",
     "Festpreis nach Besichtigung"
   ],
@@ -25,16 +25,24 @@
       "html": "<p>Zuständig ist die Naturschutzabteilung des Bezirksamts, in dem der Baum steht. Den Antrag stellen Sie über das Serviceportal Hamburg. Antragsberechtigt sind die Eigentümer, im Kleingarten auch der Kleingartenverein. Gründe für eine Ausnahme sind zum Beispiel:</p><ul><li>der Baum ist stark geschädigt, abgestorben oder nicht mehr standsicher,</li><li>er steht einem genehmigten Bauvorhaben im Weg,</li><li>er beeinträchtigt die Nutzung der Wohnung unzumutbar.</li></ul><p>Laut hamburg.de kostet die Genehmigung zwischen 25 und 2.000 Euro Gebühr. Sie wird in der Regel mit Auflagen erteilt, etwa einer Ersatzpflanzung oder einer Ausgleichsabgabe. Die Bearbeitung kann mehrere Wochen dauern, die Genehmigung gilt meist drei Jahre. Sie muss vorliegen, bevor gefällt wird.</p><p>Ob ein Baum ausnahmsweise ohne Genehmigung weg darf, entscheidet die Naturschutzbehörde des Bezirks. Bei akuter Gefahr darf sofort gehandelt werden. Die Lage muss dann mit Fotos festgehalten und der Behörde danach gemeldet werden.</p><p><strong>Unser Teil:</strong> Bei der Besichtigung messen wir den Stamm und sagen Ihnen, ob der Baum nach unserer Einschätzung unter die Verordnung fällt. Gefällt wird erst, wenn die Genehmigung vorliegt oder klar ist, dass keine nötig ist.</p>"
     },
     {
+      "h2": "Fällantrag: Was hineingehört und wobei wir helfen",
+      "html": "<p>Der Antrag läuft online über das Serviceportal Hamburg. Damit das Bezirksamt ihn zügig bearbeiten kann, sollten diese Angaben dabei sein:</p><ul><li><strong>Fotos:</strong> der ganze Baum, der Stamm und das, worum es geht, also Schäden, Risse oder das geplante Bauvorhaben. Laut hamburg.de sollten Fotos möglichst immer beiliegen. Reichen sie nicht aus, macht die Behörde einen Ortstermin, für den Gebühren anfallen.</li><li><strong>Standort:</strong> die Adresse und wo genau der Baum auf dem Grundstück steht.</li><li><strong>Begründung:</strong> warum der Baum weg soll, etwa weil er krank oder nicht mehr standsicher ist oder einem zulässigen Bauvorhaben im Weg steht.</li><li><strong>Vollmacht:</strong> Wer nicht selbst Eigentümer ist, legt eine Vollmacht des Eigentümers bei.</li><li><strong>Bei Bauvorhaben:</strong> zusätzlich einen Gehölzbestandsplan.</li></ul><p><strong>Wobei wir helfen:</strong> Bei der Besichtigung messen wir den Stammumfang, sagen Ihnen, welche Fotos und Angaben in den Antrag gehören, und helfen beim Ausfüllen. Abgeschickt wird der Antrag vom Eigentümer oder mit dessen Vollmacht. Den Bescheid mit seinen Auflagen sehen wir uns gemeinsam an, bevor wir den Fälltermin festlegen.</p>"
+    },
+    {
+      "h2": "Was ohne Genehmigung erlaubt ist und was nicht",
+      "html": "<p>Laut der Baumschutz-Checkliste des NABU Hamburg sind nach der Baumschutzverordnung einige Arbeiten ohne Genehmigung erlaubt, zum Beispiel abgestorbene Äste herausschneiden, umgestürzte Bäume wegräumen und Hecken um den jährlichen Zuwachs zurückschneiden. Steht ein Baum noch, ist aber abgestorben oder krank, fragen Sie vor der Fällung beim Bezirksamt nach.</p><p>Wer einen geschützten Baum ohne Genehmigung fällt, begeht eine Ordnungswidrigkeit nach § 12 der Baumschutzverordnung. Unabhängig davon gilt der Artenschutz: Sind Nester, Baumhöhlen oder Spuren von Fledermäusen am Baum, braucht es laut NABU eine eigene Genehmigung vom Artenschutzreferat der Umweltbehörde (BUKEA). Diese steckt nicht in der Fällgenehmigung.</p><h3>Baum an der Straße oder im Park</h3><p>Straßenbäume und Bäume in öffentlichen Grünanlagen betreut das Bezirksamt, Fachamt Management des öffentlichen Raumes. Steht so ein Baum schief oder ragen Äste auf Ihr Grundstück, melden Sie das dort. Fällen dürfen weder Sie noch wir einen städtischen Baum. Für Bäume im Wald sind die Revierförstereien zuständig.</p>"
+    },
+    {
       "h2": "Schonzeit vom 1. März bis 30. September",
       "html": "<p>Nach § 39 Abs. 5 Bundesnaturschutzgesetz dürfen in dieser Zeit Hecken, Gebüsche und andere Gehölze nicht beseitigt oder auf den Stock gesetzt werden. Für Bäume gilt das Verbot außerhalb von Wald und gärtnerisch genutzten Grundflächen. Ausnahmen gibt es unter anderem, wenn ein Baum die Verkehrssicherheit gefährdet.</p><p>Unabhängig von der Jahreszeit sind Nester und Höhlen geschützter Tiere geschützt, etwa von Vögeln oder Fledermäusen (§ 44 Bundesnaturschutzgesetz). Am einfachsten planen Sie eine Fällung deshalb zwischen Oktober und Ende Februar. Muss es im Sommer sein, klären wir vorher, ob das zulässig ist.</p>"
     },
     {
       "h2": "So läuft eine Baumfällung ab",
-      "html": "<ol><li><strong>Fotos schicken:</strong> den ganzen Baum, den Stamm mit Maßband in 130 cm Höhe und die Umgebung, also Haus, Zaun, Leitungen und Nachbargrundstück.</li><li><strong>Kostenlose Besichtigung:</strong> Wir sehen uns Baum, Standort und Weg für den Abtransport an, vor Ort oder per Video. Ob und wie wir einen Baum fällen können, hängt von Größe und Standort ab. Das sagen wir Ihnen bei der Besichtigung.</li><li><strong>Genehmigung klären:</strong> Ist der Baum geschützt, stellen Sie den Antrag beim Bezirksamt. Wir warten mit der Fällung, bis die Genehmigung da ist.</li><li><strong>Festpreis:</strong> Sie bekommen einen Festpreis. Abtransport und Entsorgung von Holz und Ästen sind enthalten.</li><li><strong>Fällen und abfahren:</strong> Nach der Fällung laden wir Stamm, Äste und Laub und fahren alles ab. Ob der Baumstumpf bleibt, klären wir vorher.</li></ol><p>Auf Ihre Anfrage melden wir uns innerhalb eines Werktags. Termine sind auch abends und samstags möglich.</p>"
+      "html": "<ol><li><strong>Fotos schicken:</strong> den ganzen Baum, den Stamm mit Maßband in 130 cm Höhe und die Umgebung, also Haus, Zaun, Leitungen und Nachbargrundstück.</li><li><strong>Kostenlose Besichtigung:</strong> Wir sehen uns Baum, Standort und Weg für den Abtransport an, vor Ort oder per Video. Ob und wie wir einen Baum fällen können, hängt von Größe und Standort ab. Das sagen wir Ihnen bei der Besichtigung.</li><li><strong>Genehmigung klären:</strong> Ist der Baum geschützt, braucht es einen Antrag beim Bezirksamt. Wir helfen dabei und warten mit der Fällung, bis die Genehmigung da ist.</li><li><strong>Festpreis:</strong> Sie bekommen einen Festpreis. Abtransport und Entsorgung von Holz und Ästen sind enthalten.</li><li><strong>Fällen und abfahren:</strong> Nach der Fällung laden wir Stamm, Äste und Laub und fahren alles ab. Ob der Baumstumpf bleibt oder ausgefräst wird, klären wir vorher.</li></ol><p>Auf Ihre Anfrage melden wir uns innerhalb eines Werktags. Termine sind auch abends und samstags möglich.</p>"
     },
     {
       "h2": "Wovon der Preis abhängt",
-      "html": "<p>Einen Preis pro Baum nennen wir nicht, dafür sind Bäume und Standorte zu verschieden. Nach der Besichtigung bekommen Sie einen Festpreis. Diese Punkte fließen ein:</p><ul><li><strong>Größe:</strong> Höhe, Kronenbreite und Stammdurchmesser.</li><li><strong>Standort:</strong> wie nah Haus, Zaun, Leitungen oder Nachbargrundstück sind.</li><li><strong>Menge:</strong> wie viel Holz, Äste und Laub abgefahren werden.</li><li><strong>Weg:</strong> ob ein Fahrzeug nah herankommt oder alles getragen werden muss.</li><li><strong>Baumstumpf:</strong> ob er stehen bleibt.</li></ul><p>Die Gebühr für die Genehmigung stellt das Bezirksamt Ihnen gesondert in Rechnung. Auch eine Ersatzpflanzung oder Ausgleichsabgabe aus der Genehmigung ist nicht Teil unseres Festpreises.</p>"
+      "html": "<p>Richtpreise nach Baumhöhe stehen weiter unten in der Preistabelle. Verbindlich ist der Festpreis, den Sie nach der kostenlosen Besichtigung bekommen. In ihn fließen diese Punkte ein:</p><ul><li><strong>Größe:</strong> Höhe, Kronenbreite und Stammdurchmesser.</li><li><strong>Standort:</strong> wie nah Haus, Zaun, Leitungen oder Nachbargrundstück sind.</li><li><strong>Menge:</strong> wie viel Holz, Äste und Laub abgefahren werden.</li><li><strong>Weg:</strong> ob ein Fahrzeug nah herankommt oder alles getragen werden muss.</li><li><strong>Baumstumpf:</strong> ob er stehen bleibt oder ausgefräst wird.</li></ul><p>Die Gebühr für die Genehmigung stellt das Bezirksamt Ihnen gesondert in Rechnung. Auch eine Ersatzpflanzung oder Ausgleichsabgabe aus der Genehmigung ist nicht Teil unseres Festpreises.</p>"
     },
     {
       "h2": "Kleingarten und Umland",
@@ -54,6 +62,14 @@
     {
       "q": "Wer stellt den Antrag, und was kostet er?",
       "a": "Den Antrag stellen die Eigentümer bei der Naturschutzabteilung des Bezirksamts, im Kleingarten auch der Verein. Die Gebühr liegt laut hamburg.de zwischen 25 und 2.000 Euro. Oft kommt eine Ersatzpflanzung oder Ausgleichsabgabe dazu."
+    },
+    {
+      "q": "Welche Unterlagen brauche ich für den Fällantrag?",
+      "a": "Vor allem aussagekräftige Fotos von Baum und Stamm, die genaue Lage auf dem Grundstück und eine Begründung. Ohne Eigentum am Grundstück kommt eine Vollmacht dazu, bei Bauvorhaben ein Gehölzbestandsplan. Wir helfen Ihnen beim Zusammenstellen."
+    },
+    {
+      "q": "Wer ist für einen Baum an der Straße zuständig?",
+      "a": "Straßenbäume und Bäume in Grünanlagen gehören der Stadt. Ansprechpartner ist das Bezirksamt mit seinem Fachamt Management des öffentlichen Raumes. Private Firmen fällen solche Bäume nicht im Auftrag von Anwohnern."
     },
     {
       "q": "Wir haben einen Baum im Kleingarten. Was müssen wir beachten?",
@@ -86,6 +102,10 @@
       "url": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/themen/umwelt-natur-klima/naturschutz-baumschutz-969618"
     },
     {
+      "title": "NABU Hamburg: Checkliste Baumschutz (Stand 2023) – ohne Genehmigung erlaubte Arbeiten nach § 5 BaumSchVO, Zuständigkeiten (Privatgrund, Straßen und Grünanlagen, Wald), Artenschutz-Genehmigung bei der BUKEA nicht in der Fällgenehmigung enthalten, Verstöße als Ordnungswidrigkeit nach § 12",
+      "url": "https://hamburg2014.nabu.de/imperia/md/content/hamburg/geschaeftsstelle/baumschutz/nabu_baumschutz-checkliste_2023.pdf"
+    },
+    {
       "title": "§ 39 Abs. 5 BNatSchG (1. März bis 30. September; Bäume außerhalb von Wald und gärtnerisch genutzten Grundflächen, Hecken, Gebüsche; schonende Form- und Pflegeschnitte zulässig; Ausnahmen Satz 2), lexetius",
       "url": "https://lexetius.com/BNatSchG/39"
     },
@@ -95,6 +115,7 @@
     }
   ],
   "notes_for_review": [
+    "26.12.2026 (Typ B): Top-Ergebnisse für „baumfällung hamburg“ (hamburg.de Serviceseite, NABU-Checkliste 2023, BUND-Fließschema, hamburg-magazin.de) verglichen. Ergänzt: Fällantrag-Unterlagen (Fotos, sonst gebührenpflichtiger Ortstermin; Vollmacht; Gehölzbestandsplan bei Bauvorhaben) und Hilfe beim Fällantrag, genehmigungsfreie Arbeiten, Ordnungswidrigkeit, Artenschutz-Genehmigung, Straßenbäume. Widerspruch behoben: Text sagte „Preis pro Baum nennen wir nicht“, die Seite zeigt aber Richtpreise aus preise.json. Wortlaut BaumSchVO §§ 5, 6, 12 konnte heute nicht direkt abgerufen werden; Angaben stützen sich auf NABU-Checkliste und hamburg.de.",
     "Entwurf 26.10.2026. Leistung laut Auftrag. Bewusst KEINE Aussagen zu Seilklettertechnik, Hubsteiger, Zertifikaten, Versicherung, Stubbenfräse oder Brennholz (unbekannt).",
     "Bitte klären: Bis zu welcher Baumgröße fällt T&A selbst? Wird der Baumstumpf entfernt (womit)? Hilft T&A beim Antrag ans Bezirksamt? Kann der Kunde Holz als Brennholz behalten?",
     "Schonzeit: § 39 Abs. 5 Satz 1 Nr. 2 BNatSchG nimmt Bäume auf gärtnerisch genutzten Grundflächen aus, Hecken und Gebüsche nicht. Der Text sagt das so und empfiehlt Oktober bis Februar; hamburg.de formuliert das Verbot für Gehölze allgemein.",
