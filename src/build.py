@@ -67,6 +67,13 @@ TYPES = ("leistung", "bezirk", "stadtteil", "umland", "ratgeber", LEISTUNG_ORT)
 ORTSTYPEN = ("bezirk", "stadtteil", "umland")
 UEBERSICHT = "einsatzgebiet"  # erzeugte Übersichtsseite einsatzgebiet.html
 ABOUT = "ueber-uns"  # Über-uns-Seite: läuft als ratgeber, aber mit AboutPage-Daten und ohne Quellen-Pflicht
+# ShowMeLocal-Abzeichen (Bestätigung des Verzeichnis-Eintrags): nur auf der Über-uns-Seite. Das Bild liegt lokal in img/,
+# beim Aufruf der Seite geht keine Anfrage an ShowMeLocal. Entfernt man es, verliert der Eintrag dort die Bestätigung.
+SHOWMELOCAL = ('<div><span class="label">Firmenverzeichnis</span><a href="https://global.showmelocal.com/'
+               '40667459-ta-abriss-rückbau-entrümpelung-demolition-contractor-hamburg" target="_blank" rel="noopener" '
+               'style="justify-self:start;margin-top:.3rem"><img src="img/showmelocal-member-40667459.png" '
+               'alt="T&amp;A Abriss, Rückbau &amp; Entrümpelung ist Mitglied im Firmenverzeichnis ShowMeLocal" '
+               'width="92" height="94" loading="lazy" decoding="async" style="display:block;border-radius:8px"></a></div>')
 KOMBI = "kombi-pakete"  # Kombi-Pakete „Alles aus einer Hand“: ratgeber ohne Quellen-Pflicht, WebPage-Daten, unter Leistungen
 ARBEITEN = "unsere-arbeiten"  # Fotos aus echten Aufträgen: ratgeber ohne Quellen-Pflicht, Galerie-Seite, neben „Über uns“
 NOTDIENST = "notdienst-hamburg"  # 24/7-Notdienst: läuft als ratgeber (Sonderseite), eigenes Layout in render_notdienst
@@ -1080,7 +1087,7 @@ def contact_vorlage(ctx):
     return ctx.anfrage
 
 
-def contact_section(ctx, form_leistung, form_ort, data_page):
+def contact_section(ctx, form_leistung, form_ort, data_page, verzeichnis=False):
     sec = contact_vorlage(ctx)
 
     def need(old, new):
@@ -1094,6 +1101,8 @@ def contact_section(ctx, form_leistung, form_ort, data_page):
         need(f'name="leistung" value="{esc(form_leistung)}"', f'name="leistung" value="{esc(form_leistung)}" checked')
     if form_ort.strip():
         need('<input id="ort" name="ort"', f'<input id="ort" name="ort" value="{esc(form_ort.strip())}"')
+    if verzeichnis:
+        need('<div class="slot" aria-live="polite">', SHOWMELOCAL + '\n      <div class="slot" aria-live="polite">')
     return sec
 
 
@@ -1748,7 +1757,7 @@ def render_content_page(ctx, c):
     preise = preis_section(ctx, slug, entry["name"]) if kind == "leistung" else None
     if preise:
         after.append(preise)
-    after.append(contact_section(ctx, c["form_leistung"], c["form_ort"], data_page))
+    after.append(contact_section(ctx, c["form_leistung"], c["form_ort"], data_page, verzeichnis=slug == ABOUT))
 
     def nav_section(label, h2, chips, extra=""):
         return f'''<section><div class="wrap">
