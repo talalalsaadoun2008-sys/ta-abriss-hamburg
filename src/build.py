@@ -68,10 +68,12 @@ ORTSTYPEN = ("bezirk", "stadtteil", "umland")
 UEBERSICHT = "einsatzgebiet"  # erzeugte Übersichtsseite einsatzgebiet.html
 ABOUT = "ueber-uns"  # Über-uns-Seite: läuft als ratgeber, aber mit AboutPage-Daten und ohne Quellen-Pflicht
 # ShowMeLocal-Abzeichen (Bestätigung des Verzeichnis-Eintrags): nur auf der Über-uns-Seite. Das Bild liegt lokal in img/,
-# beim Aufruf der Seite geht keine Anfrage an ShowMeLocal. Entfernt man es, verliert der Eintrag dort die Bestätigung.
+# beim Aufruf der Seite geht keine Anfrage an ShowMeLocal; data-original nennt nur die Quelle und lädt nichts.
+# Entfernt man das Abzeichen, verliert der Eintrag dort die Bestätigung.
 SHOWMELOCAL = ('<div><span class="label">Firmenverzeichnis</span><a href="https://global.showmelocal.com/'
                '40667459-ta-abriss-rückbau-entrümpelung-demolition-contractor-hamburg" target="_blank" rel="noopener" '
                'style="justify-self:start;margin-top:.3rem"><img src="img/showmelocal-member-40667459.png" '
+               'data-original="https://www.showmelocal.com/showmelocal-member-40667459" '
                'alt="T&amp;A Abriss, Rückbau &amp; Entrümpelung ist Mitglied im Firmenverzeichnis ShowMeLocal" '
                'width="92" height="94" loading="lazy" decoding="async" style="display:block;border-radius:8px"></a></div>')
 KOMBI = "kombi-pakete"  # Kombi-Pakete „Alles aus einer Hand“: ratgeber ohne Quellen-Pflicht, WebPage-Daten, unter Leistungen
