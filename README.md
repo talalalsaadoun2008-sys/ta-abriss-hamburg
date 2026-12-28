@@ -4,11 +4,12 @@ Webseite von T&A Abriss & Rückbau, Inh. Talal Alsaadoun, Hamburg.
 Live unter https://ta-abriss-hamburg.de (GitHub Pages).
 
 ## Aufbau
-- `index.html` – Startseite (von Hand gepflegt). Kopfzeile, Menü, Footer, der Umland-Satz im Einsatzgebiet, die Ankreuzliste der Leistungen im Anfrageformular und die Einbindung von CSS/JS/JSON-LD stehen zwischen den Markern `<!-- @head -->`, `<!-- @header -->`, `<!-- @umland -->`, `<!-- @leistungswahl -->`, `<!-- @footer -->` und werden vom Build ersetzt – dort nichts von Hand ändern. Der Kontaktbereich `id="anfrage"` ist die Vorlage für das Formular auf allen Seiten.
+- `index.html` – Startseite (von Hand gepflegt). Kopfzeile, Menü, Footer, der Umland-Satz im Einsatzgebiet, die Ankreuzliste der Leistungen im Anfrageformular und die Einbindung von CSS/JS/JSON-LD stehen zwischen den Markern `<!-- @head -->`, `<!-- @header -->`, `<!-- @umland -->`, `<!-- @leistungswahl -->`, `<!-- @footer -->` und werden vom Build ersetzt – dort nichts von Hand ändern. Eigenes Aussehen „Straße von oben“ in `assets/start/`, Anleitung in `src/start/README.md`.
+- `src/kontakt.html` – Kontaktbereich mit Formular, Vorlage für alle Unterseiten (die Startseite hat ihren eigenen in `index.html`)
 - `<slug>.html` – Unterseiten (Leistungen, Bezirke, Stadtteile, Umland, Ratgeber), erzeugt aus `src/content/<slug>.json`
 - `einsatzgebiet.html` – Übersicht aller Bezirke, Stadtteile und Umland-Orte, erzeugt aus `src/site.json`
 - `impressum.html`, `datenschutz.html` – erzeugt aus `src/legal/*.html`
-- `assets/site.css`, `assets/site.js` – gemeinsames Design und Skript aller Seiten
+- `assets/site.css`, `assets/site.js` – gemeinsames Design und Skript der Unterseiten (`site.js` auch auf der Startseite: Formular, Karte, Klickzähler)
 - `assets/fonts*` – Schriften (lokal, SIL Open Font License)
 - `img/` – Fotos
 - `src/site.json` – feste Seitenliste (Menü, Footer, Firmendaten); `kernleistungen` = Leistungskarten der Ortsseiten und Leistungen in der Fußzeile, `fusszeile_ratgeber` = Ratgeber in der Fußzeile (das Menü zeigt immer alle); `leistungen[].zusammen` = „Oft zusammen gebucht“ auf der Leistungsseite (2–4 andere Leistungen mit kurzer Frage); `formular_leistungen` (Gruppen) und `formular_unklar` = Ankreuzliste im Anfrageformular

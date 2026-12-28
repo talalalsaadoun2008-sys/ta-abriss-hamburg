@@ -43,9 +43,13 @@ Alles aus einer Hand:
   und Leistung-im-Bezirk-Seiten „Aus einer Hand dazu: …“ aus denselben zusammen-Daten (im Bezirk mit Links auf die
   Seiten im selben Bezirk, wo es sie gibt), Ortsseiten „Alles aus einer Hand in <Ort>“ über den Leistungskarten,
   Google-Beschreibung mit Häkchen „Alles aus einer Hand“ (meta_suffix).
-Anfrageformular: Die Kontaktsektion id="anfrage" in index.html ist die Quelle für alle Seiten. Die Ankreuzliste
-  der Leistungen (Marker @leistungswahl) kommt aus site.json „formular_leistungen“ (Gruppen) und „formular_unklar“;
-  form_leistung einer Seite wird dort vorangekreuzt.
+Anfrageformular: src/kontakt.html (Kontaktbereich id="anfrage") ist die Quelle für alle Unterseiten; die Startseite hat
+  einen eigenen Kontaktbereich in index.html mit denselben Feldern. Die Ankreuzliste der Leistungen (Marker
+  @leistungswahl) kommt aus site.json „formular_leistungen“ (Gruppen) und „formular_unklar“; form_leistung einer
+  Seite wird dort vorangekreuzt.
+Startseite „Straße von oben“ (seit 28.12.2026): eigenes Aussehen mit assets/start/ (start.css, start.js, strasse.js,
+  bild/, strasse/), Kopf, Menü und Fuß kommen aus render_header_start und render_footer_start. Quellen der beiden
+  Skripte und Bauanleitung: src/start/. Die Unterseiten nutzen weiter assets/site.css.
 """
 import argparse
 import datetime
@@ -61,6 +65,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
+KONTAKT = SRC / "kontakt.html"  # Kontaktbereich der Unterseiten
 
 LEISTUNG_ORT = "leistung_ort"  # Leistung in einem Bezirk, ohne Eintrag in site.json (siehe Kopf)
 TYPES = ("leistung", "bezirk", "stadtteil", "umland", "ratgeber", LEISTUNG_ORT)
@@ -639,6 +644,23 @@ def head_assets(ctx, extra_noindex=False):
         '<script src="assets/site.js" defer></script>',
         '<noscript><style>button.burger{display:none}.menu:target{display:block}</style></noscript>',
     ]
+    return out + head_zusatz(ctx, extra_noindex)
+
+
+def head_assets_start(ctx, extra_noindex=False):
+    """Startseite: eigene Schrift, eigenes CSS und Skript; site.js liefert Formular, Karte, Termin und Klickzähler."""
+    out = [
+        '<link rel="preload" href="assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>',
+        '<link rel="stylesheet" href="assets/start/start.css">',
+        '<script src="assets/site.js" defer></script>',
+        '<script src="assets/start/start.js" defer></script>',
+        '<noscript><style>button.menue,.zeig,.hinweis,.abspielen{display:none}</style></noscript>',
+    ]
+    return out + head_zusatz(ctx, extra_noindex)
+
+
+def head_zusatz(ctx, extra_noindex=False):
+    out = []
     # Klickzähler GoatCounter (ohne Cookies), nur wenn site.json "goatcounter" einen Code enthält und nicht in der Vorschau.
     gc = ctx.site.raw.get("goatcounter", "")
     if gc and not ctx.preview:
@@ -677,15 +699,7 @@ def render_header(ctx, current, on_home, contact_href):
     bars = '<span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>'
     sub = "<small>Abbruchbetrieb aus Hamburg-Altona</small>"  # nur ab 601 px sichtbar (site.css); Profil statt Leistungszahl
     marke = s.firma["name"].removeprefix("T&A").strip()  # Schriftzug neben „T&A“, aus site.json
-    out = []
-    if ctx.preview:
-        out.append('<div class="draft" role="note"><div class="wrap">Vorschau – noch nicht online</div></div>')
-    # Zeitlich begrenzte Aktion aus site.json "aktion": {"text", "bis": "JJJJ-MM-TT"}; nach dem Enddatum nicht mehr gebaut,
-    # zusätzlich blendet site.js die Leiste nach dem Enddatum aus (falls nicht rechtzeitig neu gebaut wird).
-    ak = s.raw.get("aktion")
-    if ak and datetime.date.today().isoformat() <= ak["bis"]:
-        out.append(f'<div class="aktion" role="note" data-bis="{esc(ak["bis"])}"><div class="wrap">{esc(ak["text"])} '
-                   f'<a href="{esc(contact_href)}">Jetzt anfragen {ARR}</a></div></div>')
+    out = render_balken(ctx, contact_href)
     out.append(f'''<header class="top"><div class="wrap">
   <a class="brand" href="{esc(brand)}"><b><i>T&amp;A</i><i aria-hidden="true">T&amp;A</i></b><span>{esc(marke)}</span>{sub}</a>
   <nav class="links" aria-label="Hauptnavigation">
@@ -700,6 +714,60 @@ def render_header(ctx, current, on_home, contact_href):
 </div></header>''')
     out.append(render_menu(ctx, current, on_home, contact_href))
     return "\n".join(out)
+
+
+def render_balken(ctx, contact_href):
+    """Schmale Leisten ganz oben: Hinweis in der Vorschau, zeitlich begrenzte Aktion."""
+    s, out = ctx.site, []
+    if ctx.preview:
+        out.append('<div class="draft" role="note"><div class="wrap">Vorschau – noch nicht online</div></div>')
+    # Zeitlich begrenzte Aktion aus site.json "aktion": {"text", "bis": "JJJJ-MM-TT"}; nach dem Enddatum nicht mehr gebaut,
+    # zusätzlich blendet site.js die Leiste nach dem Enddatum aus (falls nicht rechtzeitig neu gebaut wird).
+    ak = s.raw.get("aktion")
+    if ak and datetime.date.today().isoformat() <= ak["bis"]:
+        out.append(f'<div class="aktion" role="note" data-bis="{esc(ak["bis"])}"><div class="wrap">{esc(ak["text"])} '
+                   f'<a href="{esc(contact_href)}">Jetzt anfragen {ARR}</a></div></div>')
+    return out
+
+
+TEL_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" '
+           'aria-hidden="true"><path d="M5 3.5h3.6l1.9 4.8-2.4 1.6a12 12 0 0 0 6 6l1.6-2.4 4.8 1.9V19a1.6 1.6 0 0 1-1.7 1.6A16.2 16.2 0 0 1 '
+           '3.4 5.2 1.6 1.6 0 0 1 5 3.5z"/></svg>')
+WA_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" '
+          'aria-hidden="true"><path d="M12 3.6c-5 0-9 3.5-9 7.9 0 2 .8 3.8 2.2 5.2L4 20.4l4.3-1.2c1.1.4 2.4.6 3.7.6 5 0 9-3.7 9-8.2S17 3.6 12 3.6z"/>'
+          '<path d="M8.3 11.5h.01M12 11.5h.01M15.7 11.5h.01"/></svg>')
+START_LOGO = "assets/start/bild/logo.svg"
+
+
+def render_header_start(ctx, contact_href):
+    """Kopf der Startseite: liegt über dem Startbild; „fest“ ist die Leiste, die nach dem Startbild oben erscheint."""
+    s, f = ctx.site, ctx.site.firma
+    marke = s.firma["name"].removeprefix("T&A").strip().split(" & ")
+    marke = esc(marke[0]) + "<br>&amp; " + esc(" & ".join(marke[1:])) if len(marke) > 1 else esc(marke[0])
+    items = [("#preise", "Preise")]
+    for k in s.kopfzeile:
+        if k.get("seite"):
+            if ctx.has(k["seite"]):
+                items.append((k["seite"] + ".html", k["text"]))
+        else:
+            items.append((ctx.home_link(k["anker"], True), k["text"]))
+    nav = "".join(f'<a href="{esc(h)}">{esc(t)}</a>' for h, t in items)
+    ruf = (f'<a class="ruf" href="tel:{esc(f["telefon_link"])}">{TEL_SVG}<span><small>Jetzt anrufen</small>'
+           f'<b>{esc(f["telefon"])}</b></span></a>')
+    knopf = ('<button class="menue" type="button" data-menu aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i>Menü</button>')
+    not247 = f'<a class="notdienst" href="{NOTDIENST}.html"><i></i>Notdienst 24/7</a>' if ctx.has(NOTDIENST) else ""
+    menu = render_menu(ctx, "index", True, contact_href).replace(
+        '<nav id="menu" class="menu" aria-label="Menü">',
+        f'<nav id="menu" class="menu" aria-label="Menü">\n  <div class="menu-kopf"><img src="{START_LOGO}" alt="" width="66" height="32">'
+        '<button class="menu-zu" type="button">Schließen</button></div>', 1)
+    menu = menu.replace('aria-current="page">Startseite</a></li>',
+                        'aria-current="page">Startseite</a></li>\n      <li><a href="#preise">Preise</a></li>', 1)
+    return "\n".join(render_balken(ctx, contact_href) + [f'''<div class="kopf-halter"><header class="kopf">
+  <a class="marke" href="#start" aria-label="{esc(f["name"])}, Startseite"><img src="{START_LOGO}" alt="" width="58" height="28"><span>{marke}</span></a>
+  <nav class="pille" aria-label="Hauptnavigation">{nav}</nav>
+  <div class="kopf-r">{not247}{ruf}{knopf}<noscript><a class="menue" href="#menu"><i aria-hidden="true"></i>Menü</a></noscript></div>
+</header></div>
+<div class="fest" inert><a class="fest-logo" href="#start" aria-label="Nach oben"><img src="{START_LOGO}" alt="" width="66" height="32"></a><nav aria-label="Kurzwege">{nav}<a href="{esc(contact_href)}">Anfrage</a></nav>{ruf}{knopf}</div>''', menu])
 
 
 def menu_list(items, cls=""):
@@ -799,7 +867,7 @@ def maps_li(f):
     return out
 
 
-def render_footer(ctx, current, on_home, fab_href):
+def render_footer(ctx, current, on_home, fab_href, leiste=True):
     """Kurze Fußzeile: wichtigste Leistungen und Ratgeber mit Link „Alle …“, Bezirke, kurze Umland-Liste,
     Über uns und Rechtliches. Vollständige Listen stehen im Menü und auf der Startseite."""
     s, f = ctx.site, ctx.site.firma
@@ -839,6 +907,8 @@ def render_footer(ctx, current, on_home, fab_href):
     <ul><li><a href="tel:{esc(f["telefon_link"])}">Telefon: {esc(f["telefon"])}</a></li><li><a href="mailto:{esc(f["email"])}">{esc(f["email"])}</a></li>{maps_li(f)}</ul>{social_row(f)}{eh}
   </div>
 ''' + "\n".join(cols) + '\n</div></footer>']
+    if not leiste:
+        return "".join(out)
     # Kontaktleiste auf jeder Seite und jeder Bildschirmgröße, immer sichtbar: Anrufen, WhatsApp, Anfrage.
     # Seiten ohne eigenes Formular verlinken „Anfrage“ auf das Formular der Startseite.
     req = fab_href or ctx.home_link("anfrage", on_home)
@@ -848,6 +918,13 @@ def render_footer(ctx, current, on_home, fab_href):
                f'<a class="btn alt fab-wa" href="{esc(wa_link(f))}" target="_blank" rel="noopener" aria-label="WhatsApp: {esc(f["telefon"])}">{CHAT_SVG}WhatsApp</a>'
                f'<a class="btn fab-req" href="{esc(req)}">Anfrage {ARR}</a></div></div>')
     return "".join(out)
+
+
+def render_footer_start(ctx, contact_href):
+    """Fuß der Startseite: gleiche Links wie überall, am Handy unten die Leiste mit Nummer und WhatsApp."""
+    f = ctx.site.firma
+    return (render_footer(ctx, "index", True, contact_href, leiste=False)
+            + f'''\n<div class="unten-leiste"><a class="ul-ruf" href="tel:{esc(f["telefon_link"])}">{TEL_SVG}<span class="ul-wort">Anrufen</span><b class="ul-nr">{esc(f["telefon"])}</b></a><a class="ul-wa" href="{esc(wa_link(f))}" target="_blank" rel="noopener">{WA_SVG}<span>WhatsApp</span></a></div>''')
 
 
 def facts_html(facts):
@@ -1055,7 +1132,7 @@ def weitere_orte(ctx, entry):
     return sorted(out, key=rank)
 
 
-WAHL_MARKER = "leistungswahl"  # Marker im Anfrageformular von index.html für die Ankreuzliste der Leistungen
+WAHL_MARKER = "leistungswahl"  # Marker im Anfrageformular (index.html und src/kontakt.html) für die Ankreuzliste der Leistungen
 
 
 def form_wahl(site):
@@ -1080,11 +1157,11 @@ def form_wahl(site):
 
 
 def contact_vorlage(ctx):
-    """Kontaktbereich aus index.html mit frisch erzeugter Ankreuzliste (einmal je Build)."""
+    """Kontaktbereich der Unterseiten aus src/kontakt.html mit frisch erzeugter Ankreuzliste (einmal je Build)."""
     if ctx.anfrage is None:
-        m = re.findall(r'<section class="band" id="anfrage">.*?</section>', ctx.home_src, re.S)
+        m = re.findall(r'<section class="band" id="anfrage">.*?</section>', KONTAKT.read_text(encoding="utf-8"), re.S)
         if len(m) != 1:
-            raise BuildError('index.html: Kontaktbereich <section class="band" id="anfrage"> nicht eindeutig gefunden')
+            raise BuildError('src/kontakt.html: Kontaktbereich <section class="band" id="anfrage"> nicht eindeutig gefunden')
         ctx.anfrage = fill_marker(m[0], WAHL_MARKER, form_wahl(ctx.site))
     return ctx.anfrage
 
@@ -1095,7 +1172,7 @@ def contact_section(ctx, form_leistung, form_ort, data_page, verzeichnis=False):
     def need(old, new):
         nonlocal sec
         if sec.count(old) != 1:
-            raise BuildError(f"index.html: im Kontaktbereich fehlt '{old}'")
+            raise BuildError(f"src/kontakt.html: im Kontaktbereich fehlt '{old}'")
         sec = sec.replace(old, new)
 
     need('data-page="Startseite"', f'data-page="{esc(data_page)}"')
@@ -2144,14 +2221,14 @@ def render_index(ctx):
                "name": f.get("website_name") or f["name"], "url": s.base, "publisher": {"@id": s.base + "#firma"}}
     if f.get("auch_genannt"):
         website["alternateName"] = [f["name"]] + [x for x in f["auch_genannt"] if x != website["name"]]
-    head = head_assets(ctx, extra_noindex=True) + [jsonld(website), jsonld(business),
+    head = head_assets_start(ctx, extra_noindex=True) + [jsonld(website), jsonld(business),
                                                    jsonld(faq_jsonld(s, home_faq_pairs(src)))]
     out = fill_marker(src, "head", "\n".join(head))
-    out = fill_marker(out, "header", render_header(ctx, "index", True, "#anfrage"))
+    out = fill_marker(out, "header", render_header_start(ctx, "#anfrage"))
     out = fill_marker(out, WAHL_MARKER, form_wahl(s))
     out = fill_marker(out, "umland", home_umland(ctx))
     out = fill_marker(out, "zahlen", home_zahlen(ctx))
-    out = fill_marker(out, "footer", render_footer(ctx, "index", True, "#anfrage"))
+    out = fill_marker(out, "footer", render_footer_start(ctx, "#anfrage"))
     return out
 
 
@@ -2193,11 +2270,12 @@ def check_stadtteil_chips(site, contents, warn):
 
 def check_nap(site, home_src, contents, warn):
     """NAP (Name, Adresse, Telefon): überall genau die Schreibweise aus src/site.json.
-    Von Hand gepflegte Kopien (index.html: Beschreibung und Kontaktbereich, der auf jede Seite kommt;
+    Von Hand gepflegte Kopien (index.html; src/kontakt.html: Kontaktbereich, der auf jede Unterseite kommt;
     src/legal/*.html; assets/site.js) und die Inhaltstexte werden gegen site.json geprüft,
     damit z. B. eine neue Telefonnummer nicht nur an einem Teil der Stellen ankommt."""
     f = site.firma
     hand = {"index.html": re.sub(r"<!-- @(\w+) -->.*?<!-- /@\1 -->|<title>.*?</title>", "", home_src, flags=re.S)}
+    hand["src/kontakt.html"] = KONTAKT.read_text(encoding="utf-8")
     for p in sorted((SRC / "legal").glob("*.html")):
         hand[f"src/legal/{p.name}"] = p.read_text(encoding="utf-8")
     js = ROOT / "assets" / "site.js"
@@ -2229,7 +2307,7 @@ def check_nap(site, home_src, contents, warn):
         bad |= {m.group(0) for m in re.finditer(r"\bT(?:\s+[&+]\s*|[&+]\s+|\+)A\b", t)}
         for x in sorted(bad):
             warn(f"{where}: Schreibweise '{x}' weicht von src/site.json ab (NAP: Name, Adresse, Telefon, E-Mail)")
-    need = {"index.html": ("telefon", "email", "adresse"),
+    need = {"index.html": ("telefon", "email", "adresse"), "src/kontakt.html": ("telefon", "email", "adresse"),
             "src/legal/impressum.html": ("name", "inhaber", "strasse", "plz_ort", "telefon", "email", "ust_id"),
             "src/legal/datenschutz.html": ("name", "inhaber", "adresse", "telefon", "email")}
     werte = dict(f, adresse=f"{f['strasse']}, {f['plz']} {f['ort']}", plz_ort=f"{f['plz']} {f['ort']}")
