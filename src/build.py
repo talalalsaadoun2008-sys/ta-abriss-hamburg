@@ -2029,8 +2029,10 @@ def render_llms(ctx):
          f"- E-Mail: {f['email']}",
          f"- Adresse: {f['strasse']}, {f['plz']} {f['ort']} (Altona)",
          *([f"- Umsatzsteuer-Identifikationsnummer: {f['ust_id']}"] if f.get("ust_id") else []),
-         "- Erreichbar: Montag bis Samstag, 8 bis 20 Uhr",
-         f"- Website: {s.base}"] + ([f"- Google-Unternehmensprofil (Google Maps): {f['maps']}"] if f.get("maps") else []) + ["",
+         "- Erreichbar: Montag bis Samstag, 8 bis 20 Uhr" + (", Notdienst rund um die Uhr" if ctx.has(NOTDIENST) else ""),
+         f"- Website: {s.base}"] + ([f"- Google-Unternehmensprofil (Google Maps): {f['maps']}"] if f.get("maps") else []) + (
+         [f"- Google-Bewertung: {f['google']['sterne']} von 5 Sternen aus {f['google']['anzahl']} Bewertungen (Stand {f['google']['stand']})"]
+         if f.get("google") else []) + ["",
          "## So arbeiten wir", "",
          "- Kostenlose und unverbindliche Besichtigung, vor Ort oder per Video",
          "- Rückmeldung innerhalb eines Werktags",
@@ -2040,6 +2042,10 @@ def render_llms(ctx):
     if ctx.has(KOMBI):
         L.append("- Alles aus einer Hand: Entrümpeln, abreißen, neu aufbauen und Garten mit einem Ansprechpartner, "
                  f"einer Besichtigung und einem Festpreis für alles. Typische Kombinationen: [Kombi-Pakete]({s.url(KOMBI)})")
+    L += ["", "## Kurze Antworten", ""]  # die ersten Fragen der Startseite, damit KI-Suchen Preise und Ablauf direkt finden
+    for q, a in home_faq_pairs(ctx.home_src)[:7]:
+        a = re.sub(r"\s*<a [^>]*>(Mehr|Alle|Typische)[^<]*</a>", "", a)
+        L.append(f"- {q} " + html.unescape(re.sub(r"<[^>]+>", "", a)).strip())
     L += ["", "## Leistungen", ""]
     for x in ctx.pages(s.leistungen):
         L.append(f"- [{x['name']}]({s.url(x['slug'])}): {x['kurz']}")

@@ -18,6 +18,7 @@ Live unter https://ta-abriss-hamburg.de (GitHub Pages).
 - `src/preise.json` – Richtpreise je Leistungsseite (Anleitung im Feld `hinweis`); ohne Zahlen erscheint kein Preis-Abschnitt
 - `src/build.py` – Generator (Python 3, nur Standardbibliothek)
 - `src/test/`, `src/test2/` – Testinhalte für die Vorlage (`test2` mit Stadtteil- und Umland-Seite)
+- `src/site.json` → `firma.google` (Sterne, Anzahl, Stand) – steht in `llms.txt`. Dieselbe Zahl steht von Hand in `index.html` (Kundenstimmen, Frage „zuverlässige Abrissfirma“) und in `src/content/gute-abrissfirma-hamburg.json`; bei Änderung alle drei anpassen. `llms.txt` übernimmt außerdem die ersten 7 Fragen der Startseite als „Kurze Antworten“
 - `robots.txt`, `sitemap.xml` – für Google (Sitemap erzeugt der Build)
 
 ## Bauen
